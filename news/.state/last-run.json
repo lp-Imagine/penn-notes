@@ -1,34 +1,47 @@
 {
-  "at": "2026-11-28T04:38:20.569Z",
+  "at": "2026-11-28T23:02:28.471Z",
   "type": "daily",
-  "date": "2026-11-27",
-  "candidates": 109,
+  "date": "2026-11-28",
+  "candidates": 77,
   "search": {
-    "ok": true,
-    "queries": 22,
+    "ok": false,
+    "queries": 17,
     "totalQueries": 22,
     "items": 24,
-    "failures": []
+    "failures": [
+      {
+        "query": "AI coding agent",
+        "error": "Status 429"
+      },
+      {
+        "query": "生成式AI",
+        "error": "Status 429"
+      },
+      {
+        "query": "大模型融资",
+        "error": "Status 429"
+      }
+    ]
   },
-  "editorial": 15,
+  "editorial": 16,
   "sections": {
     "业界": 3,
     "产品": 3,
-    "模型": 4,
-    "开源": 2,
-    "开发者工具": 1,
-    "前端": 2
+    "模型": 3,
+    "开源": 0,
+    "开发者工具": 3,
+    "前端": 4
   },
   "rss": {
     "ok": 67,
     "failed": 1,
     "failures": [
       {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
+        "id": "hn-mcp",
+        "name": "Hacker News MCP",
         "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-11/ai-news-2026-11-27.md"
+  "output": "news/2026-11/ai-news-2026-11-28.md"
 }
