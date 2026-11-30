@@ -1,52 +1,57 @@
 {
-  "at": "2026-11-29T23:02:24.566Z",
+  "at": "2026-11-30T23:02:34.689Z",
   "type": "daily",
-  "date": "2026-11-29",
-  "candidates": 75,
+  "date": "2026-11-30",
+  "candidates": 120,
   "search": {
     "ok": false,
-    "queries": 15,
+    "queries": 16,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "推理模型",
+        "query": "React Next.js frontend",
         "error": "Status 429"
       },
       {
-        "query": "TypeScript Vite",
+        "query": "智能体",
         "error": "Status 429"
       },
       {
-        "query": "人工智能",
+        "query": "artificial intelligence",
         "error": "Status 429"
       }
     ]
   },
-  "editorial": 17,
+  "editorial": 15,
   "sections": {
-    "业界": 4,
-    "产品": 1,
-    "模型": 5,
+    "业界": 3,
+    "产品": 3,
+    "模型": 2,
     "开源": 2,
-    "开发者工具": 3,
-    "前端": 2
+    "开发者工具": 2,
+    "前端": 3
   },
   "rss": {
-    "ok": 66,
-    "failed": 2,
+    "ok": 65,
+    "failed": 3,
     "failures": [
       {
-        "id": "hn-mcp",
-        "name": "Hacker News MCP",
-        "error": "Status code 502"
+        "id": "cloudflare-blog",
+        "name": "Cloudflare Blog",
+        "error": "Status code 403"
       },
       {
         "id": "hn-ai-agent",
         "name": "Hacker News AI Agent",
         "error": "Status code 502"
+      },
+      {
+        "id": "hn-mcp",
+        "name": "Hacker News MCP",
+        "error": "fetch failed"
       }
     ]
   },
-  "output": "news/2026-11/ai-news-2026-11-29.md"
+  "output": "news/2026-11/ai-news-2026-11-30.md"
 }
