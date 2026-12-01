@@ -1,46 +1,28 @@
 {
-  "at": "2026-11-30T23:02:34.689Z",
+  "at": "2026-12-01T16:24:05.432Z",
   "type": "daily",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "candidates": 120,
   "search": {
-    "ok": false,
-    "queries": 16,
+    "ok": true,
+    "queries": 22,
     "totalQueries": 22,
     "items": 24,
-    "failures": [
-      {
-        "query": "React Next.js frontend",
-        "error": "Status 429"
-      },
-      {
-        "query": "智能体",
-        "error": "Status 429"
-      },
-      {
-        "query": "artificial intelligence",
-        "error": "Status 429"
-      }
-    ]
+    "failures": []
   },
-  "editorial": 15,
+  "editorial": 12,
   "sections": {
-    "业界": 3,
+    "业界": 5,
     "产品": 3,
     "模型": 2,
-    "开源": 2,
+    "开源": 0,
     "开发者工具": 2,
-    "前端": 3
+    "前端": 0
   },
   "rss": {
-    "ok": 65,
-    "failed": 3,
+    "ok": 64,
+    "failed": 4,
     "failures": [
-      {
-        "id": "cloudflare-blog",
-        "name": "Cloudflare Blog",
-        "error": "Status code 403"
-      },
       {
         "id": "hn-ai-agent",
         "name": "Hacker News AI Agent",
@@ -49,9 +31,19 @@
       {
         "id": "hn-mcp",
         "name": "Hacker News MCP",
+        "error": "Status code 502"
+      },
+      {
+        "id": "quantumbit",
+        "name": "量子位",
+        "error": "fetch failed"
+      },
+      {
+        "id": "geekpark",
+        "name": "极客公园",
         "error": "fetch failed"
       }
     ]
   },
-  "output": "news/2026-11/ai-news-2026-11-30.md"
+  "output": "news/2026-12/ai-news-2026-12-01.md"
 }
