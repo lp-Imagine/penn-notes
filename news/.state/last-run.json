@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T16:24:05.432Z",
+  "at": "2026-12-02T21:49:31.534Z",
   "type": "daily",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "candidates": 120,
   "search": {
     "ok": true,
@@ -10,18 +10,18 @@
     "items": 24,
     "failures": []
   },
-  "editorial": 12,
+  "editorial": 19,
   "sections": {
-    "业界": 5,
-    "产品": 3,
-    "模型": 2,
-    "开源": 0,
+    "业界": 4,
+    "产品": 5,
+    "模型": 5,
+    "开源": 3,
     "开发者工具": 2,
     "前端": 0
   },
   "rss": {
-    "ok": 64,
-    "failed": 4,
+    "ok": 66,
+    "failed": 2,
     "failures": [
       {
         "id": "hn-ai-agent",
@@ -32,18 +32,8 @@
         "id": "hn-mcp",
         "name": "Hacker News MCP",
         "error": "Status code 502"
-      },
-      {
-        "id": "quantumbit",
-        "name": "量子位",
-        "error": "fetch failed"
-      },
-      {
-        "id": "geekpark",
-        "name": "极客公园",
-        "error": "fetch failed"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-01.md"
+  "output": "news/2026-12/ai-news-2026-12-02.md"
 }
