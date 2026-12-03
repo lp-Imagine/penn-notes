@@ -1,39 +1,44 @@
 {
-  "at": "2026-12-02T21:49:31.534Z",
+  "at": "2026-12-03T22:03:06.665Z",
   "type": "daily",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "candidates": 120,
   "search": {
-    "ok": true,
-    "queries": 22,
+    "ok": false,
+    "queries": 21,
     "totalQueries": 22,
     "items": 24,
-    "failures": []
+    "failures": [
+      {
+        "query": "OpenAI",
+        "error": "Status 429"
+      }
+    ]
   },
-  "editorial": 19,
+  "editorial": 17,
   "sections": {
-    "业界": 4,
+    "业界": 5,
     "产品": 5,
-    "模型": 5,
+    "模型": 0,
     "开源": 3,
-    "开发者工具": 2,
-    "前端": 0
+    "开发者工具": 1,
+    "前端": 3
   },
   "rss": {
     "ok": 66,
     "failed": 2,
     "failures": [
       {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
+        "id": "hn-mcp",
+        "name": "Hacker News MCP",
         "error": "Status code 502"
       },
       {
-        "id": "hn-mcp",
-        "name": "Hacker News MCP",
+        "id": "hn-ai-agent",
+        "name": "Hacker News AI Agent",
         "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-02.md"
+  "output": "news/2026-12/ai-news-2026-12-03.md"
 }
