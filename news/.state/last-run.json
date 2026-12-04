@@ -1,28 +1,36 @@
 {
-  "at": "2026-12-03T22:03:06.665Z",
+  "at": "2026-12-04T23:02:17.632Z",
   "type": "daily",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "candidates": 120,
   "search": {
     "ok": false,
-    "queries": 21,
+    "queries": 17,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
         "query": "OpenAI",
         "error": "Status 429"
+      },
+      {
+        "query": "前端 框架",
+        "error": "Status 429"
+      },
+      {
+        "query": "Anthropic Claude",
+        "error": "Status 429"
       }
     ]
   },
-  "editorial": 17,
+  "editorial": 13,
   "sections": {
-    "业界": 5,
-    "产品": 5,
-    "模型": 0,
-    "开源": 3,
+    "业界": 2,
+    "产品": 2,
+    "模型": 4,
+    "开源": 2,
     "开发者工具": 1,
-    "前端": 3
+    "前端": 2
   },
   "rss": {
     "ok": 66,
@@ -40,5 +48,5 @@
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-03.md"
+  "output": "news/2026-12/ai-news-2026-12-04.md"
 }
