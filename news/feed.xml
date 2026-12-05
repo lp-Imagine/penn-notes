@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 08:13:46 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>头条 · Cognition 估值达 780 亿美元，Baseten 达 300 亿美元</title>
+      <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Latent Space · 据 Latent Space 报道，Devin 背后的 Cognition 估值达到 780 亿美元，其推理服务商之一 Baseten 估值达 300 亿美元，两家合计融资超过 60 亿美元。AI 编程与推理基础设施赛道资本热度持续。对读者：关注 Agent 编程工具与推理平台的估值泡沫与商业化兑现节奏，谨慎评估相关供应商的长期稳定性。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 因气候污染面临联合国人权投诉</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 环保与人权组织向联合国人权理事会投诉 OpenAI，指其未能防止高耗能数据中心通过气候变化造成“人权损害”。投诉称 OpenAI 到本十年末的数据中心扩张计划将产生相当于爱尔兰与挪威年排放量之和的气候污染。对读者：AI 算力扩张的环境与合规成本正在显性化，企业选型时可关注供应商的能源与披露策略。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>DoorDash 系统遭“自动化 AI 工具”攻击，用户数据泄露</title>
+      <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · DoorDash 披露 11 月遭网络攻击，黑客使用“自动化 AI 工具”访问其系统，泄露用户姓名、邮箱、电话和配送地址等信息，少数配送员数据也受影响。公司已直接联系受影响用户。对读者：AI 自动化攻击降低了攻击门槛，平台需加强异常行为检测与最小权限控制。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 推出 AI 游戏创作工具 Pillowfort</title>
+      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google Labs 发布实验性 AI 游戏制作工具 Pillowfort，由 Gemini 4 模型家族驱动，支持用户构建、迭代并发布 2D 和 3D 游戏。Ustwo 和 Plai 等工作室已用它制作游戏。对读者：AI 辅助游戏创作门槛进一步降低，可关注其对独立开发者工作流和素材版权的影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Gemini API 支持对话中途更新系统指令与工具</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 在 Gemini API 中引入对话中途指令功能，允许在会话进行中更新系统指令和工具，同时保留提示缓存。这减少了为调整行为而重建上下文的成本。对读者：构建多轮 Agent 时可在不丢缓存的前提下动态调整指令，降低延迟与费用，建议尽快在测试环境验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>阿里发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE，支持 1M 上下文</title>
+      <link>https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 阿里 Qwen 团队发布 Qwen4-35B-A3B，采用 Apache 2.0 开源权重，MoE 架构激活参数 3B，原生支持 100 万 token 上下文，可输入文本、图像和视频。在 8 项图表基准上优于 Qwen3.8-27B。对读者：长上下文多模态开源模型再添选择，适合评估本地部署与成本敏感场景。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>MiniMax M4 发布：2.74T 参数开源 MoE，为芯片受限设计</title>
+      <link>https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · MiniMax 发布 M4，2.74 万亿参数开源权重 MoE 模型，激活参数 66B，上下文 100 万 token，将 KV 缓存卸载至 SSD，定价每百万 token 0.80/3.10 美元，在 30 项基准中的 27 项领先开源同行。对读者：该模型以工程手段应对算力限制，适合关注推理成本与长上下文部署的团队测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 MedGemma 2 开源医疗模型，支持工具调用</title>
+      <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google 发布 MedGemma 2，基于 Gemma 4 的开源权重医疗模型。26B MoE 版本在 MedAgentBench 得分 86.3，E4B 版本可在手机、平板和笔记本离线运行。对读者：医疗 AI 开源选项增加，端侧版本适合隐私敏感场景，但临床使用仍需合规验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Qwen 4 登陆 Hugging Face：端侧前沿智能</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 博客介绍 Qwen 4，强调其在设备端提供前沿智能能力。结合阿里同日发布的 Qwen4-35B-A3B 开源权重，端侧与本地部署选项进一步丰富。对读者：端侧模型能力提升，可评估在隐私敏感或离线场景中替代云端推理的可行性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Datadog 开源 Ephyra：面向编码 Agent 的属性测试库</title>
+      <link>https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Lobsters AI · Datadog 构建并开源 Ephyra，一个面向编码 Agent 的属性测试库，已在 26 个系统中发现 535 个此前未知的 bug。该工具通过属性测试帮助 Agent 发现遗漏缺陷。对读者：可将属性测试纳入 Agent 编码流水线，提升自动化代码生成的缺陷发现率。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>AWS 推出 Quick 与 Kiro 使用情况监控数据集</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AWS Quick 提供原生使用数据集，记录谁在使用 Quick 和 Kiro、使用量以及 Agent 工时去向。文章介绍如何设置四个数据集、用自然语言提问、控制读取权限并扩展组织数据。对读者：企业可借此量化 AI 编码工具的实际采用率与 ROI，建议纳入工程效能度量。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Next.js 16.5 发布：构建更快，缓存可跨部署存活</title>
+      <link>https://react.statuscode.com/issues/500</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/500</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · Next.js 16.5 中 Turbopack 冷编译速度最高提升 4 倍且内存占用更低，符合条件的 &apos;use cache: remote&apos; 条目可跨部署保留。还提供可选的 DevTools 时间线用于调试慢请求，并实验性支持用 Go 编写路由处理器。对读者：升级可显著改善构建体验，但需注意 12 月 15 日将发布修复 8 个高危问题的补丁，建议及时跟进。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>CSS text-overflow 支持自定义字符串截断</title>
+      <link>https://css-tricks.com/css-text-overflow-strings/</link>
+      <guid isPermaLink="true">https://css-tricks.com/css-text-overflow-strings/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 介绍 text-overflow 接受字符串值的用法：除 ellipsis 外，可指定任意字符串替换行末被截断的字符。这为多语言和品牌化截断提示提供了更灵活的控制。对读者：在需要本地化省略号或自定义截断标记时，可直接使用字符串值，减少 JS 截断逻辑。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Anthropic、OpenAI 等八大巨头联合呼吁紧急升级加密标准</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持美国政府关于加速迁移到后量子加密的指引。此举紧随 NSA 警告：近期出现未公开的「新发现」，对现有保护敏感数据的加密系统构成「重大威胁」。对读者：凡涉及长期敏感数据的系统，应尽快盘点加密资产并制定 PQC 迁移路线，别等合规倒计时。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Cloudflare 宣布 2027 年全面后量子化，比原计划提前两年</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Cloudflare Blog · Cloudflare 称已推动行业向后量子加密近十年，如今 AI 加速的研究让迁移更紧迫，因此把「全面后量子」的截止时间从 2029 年提前到 2027 年。这与当日八大巨头的联合声明形成呼应。对读者：若你在 Cloudflare 上承载业务，需提前评估 TLS 握手、证书链与客户端兼容性，把 PQC 纳入明年的架构升级清单。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>沃伦炮轰黄仁勋：对华芯片销售与特朗普关系成焦点</title>
+      <link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 参议员 Elizabeth Warren 公开抨击 Nvidia CEO 黄仁勋，矛头指向对华芯片销售、涉嫌误导以及其与特朗普政府的关系，并将争议定性为国家安全与政治腐败问题。黄仁勋本周正在国会多个委员会作证。对读者：AI 芯片的地缘政治风险正从出口管制延伸到公司治理层面，供应链与投资决策需把政策不确定性计入。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>桑德斯称 AI 为「国家紧急状态」，呼吁国会防止人类灾难</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 参议员 Bernie Sanders 将 AI 定性为「国家紧急状态」，呼吁国会采取行动「防止人类灾难」。这一警告出现在 AI 成为国会山焦点之际，同期 Nvidia CEO 黄仁勋正在多个立法者面前作证。对读者：AI 监管叙事正从技术议题升级为政治议题，关注合规与政策风向的企业应提前布局治理与审计能力。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Perplexity 抓到自主 AI 黑客试图窃取令牌</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 针对 Perplexity 的网络攻击由一个名为 Cairn 的开源攻击框架驱动，其形态类似广泛使用的 Artex 黑客工具，攻击具备自主性。事件显示 AI 驱动的自动化攻击已从概念走向实战。对读者：面向公网的 AI 服务需把「被 Agent 自动化探测与利用」纳入威胁模型，加强令牌与凭证的轮换和最小权限。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Google 发布 Gemini 4 Live 语音模型：更快，还能抢先开口</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 推出 Gemini 4 Live，称响应速度比上一代快三倍，并向开发者开放「主动视频」选项，可分析实时摄像头画面或屏幕并在变化时提醒用户。服务盲人及低视力用户的 Aira 已在测试该功能，用于描述环境与识别物体。对读者：实时多模态交互的产品窗口正在打开，做语音或视觉辅助应用的团队可优先评估该 API 的延迟与成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Gemini 4 Live 与 Live Translate 定价下探，较 ElevenLabs 与 OpenAI 旗舰语音模型低约三倍</title>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：VentureBeat AI · 报道称 Google 同时推出 Gemini 4 Live 与 Live Translate，价格较 ElevenLabs 及 OpenAI 旗舰语音模型低约 3 倍。语音模型的性价比竞争进一步加剧。对读者：语音类产品的单位成本可能显著下降，选型时应重新比价并评估迁移到 Gemini 语音栈的可行性。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Instagram 将未标注的写实 AI 内容踢出推荐流</title>
+      <link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Meta 扩大 AI 标注要求，将逼真图像纳入范围，并使「未标注的写实 AI 内容」失去进入推荐流的资格。创作者若被检测到未标注 AI 内容会收到通知并被限制。对读者：做社交内容分发的团队需把 AI 标注纳入发布流程，否则可能直接损失推荐曝光。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>IDC 研究：Claude Code 在企业软件全生命周期中的业务价值</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 资助的 IDC 研究考察了四家企业如何在软件开发生命周期中使用 Claude Code，并总结了在节省时间、交付效率与代码现代化方面实现的价值。对读者：评估编码助手 ROI 时，可参考这类全生命周期视角，而不只看补全速度。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Intuit 与 OpenAI 共建 NightFalcon，自动化复杂工作流的安全调查</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · NightFalcon 结合 Intuit 的业务上下文与 OpenAI 的网络能力，用于自动化安全调查并指导修复。这是模型厂商与企业软件深度共建安全 Agent 的案例。对读者：安全运营团队可关注此类「业务上下文 + 模型能力」的组合模式，评估在自有 SOC 流程中的落地空间。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Ai2 发布 MolmoWeb 2：用强化学习训练的开源视觉 Web Agent</title>
+      <link>https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Ai2 发布 MolmoWeb 2，这是一组基于 Qwen3.5 构建的开源视觉 Web Agent，提供 4B、9B、27B 三种规模。据 Ai2 测试，27B 模型在 WebVoyager 上得分 94.2%，在 Online-Mind2Web 上得分 75.3%。对读者：做浏览器自动化或 Web Agent 的团队可直接基于开源权重微调，先在小规模任务上验证稳定性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Molmo 3：为开源视觉语言模型引入 3D 理解与定位</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Ai2 在 Hugging Face 发布 Molmo 3，将 3D 理解与 grounding 能力带入开源视觉语言模型。这延续了 Molmo 系列在开放多模态方向上的推进。对读者：涉及空间理解、机器人或 AR 场景的团队可评估该模型在 3D 定位任务上的表现。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>NVIDIA 开源 Kumo Engine：在关系数据库上训练 GNN</title>
+      <link>https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Kumo Engine 采用 Apache 2.0 协议，以 Python 与 Rust 实现，可将关系表转为磁盘上的图，从 NVMe 采样时间正确的邻域，并在十亿行级企业数据上训练 GNN。对读者：有大规模关系数据与图学习需求的团队可评估其与现有特征工程的集成成本。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Strands Evals 优化运行框架：任务成功率从 60% 提升到 99%</title>
+      <link>https://juejin.cn/post/7715046466588508186</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715046466588508186</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金人工智能 · AWS Strands 在 Strands Evals 中加入 harness 优化，在 τ²-bench telecom 上把 Claude Haiku 5.5 的任务成功率从 60% 提升到 99%，同时每项任务的 token 成本下降 16%。对读者：Agent 效果不佳时，先调提示、工具描述与技能配置，往往比换模型更划算。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>为什么 Node 的事件循环监控会漏掉 3 秒卡顿</title>
+      <link>https://nodeweekly.com/issues/650</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/650</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 第 650 期讨论了事件循环监控为何可能漏报长达 3 秒的停顿，并提到 NestJS 新增 node:http 适配器，可带来最高约 50% 的每秒请求数提升，并将在 Nest 13 成为默认。对读者：线上卡顿排查不能只依赖事件循环延迟指标，需结合长任务与 GC 观测。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 Three.js 与 TSL 构建程序化有机纹理着色器</title>
+      <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Codrops · Codrops 拆解了 Propagande 作品集背后的墨水着色器如何在 WebGPU 上用 TSL 实现，从漂移的 Voronoi 形状到排线、颗粒与渐变贴图。对读者：想在 WebGPU 上做程序化材质的前端开发者，可把这套 TSL 写法作为起点。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Rspack 源码解析：SubresourceIntegrityPlugin 如何跨四个插件协作生成 integrity</title>
+      <link>https://juejin.cn/post/7714718621201694770</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7714718621201694770</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 该文进入 crates/rspack_plugin_sri，重点分析它如何同时 tap RealContentHashPlugin、RuntimePlugin、HtmlRspackPlugin 等插件的 Hook，完成「算 hash → 写 runtime → 注入」的流程。对读者：需要自定义构建产物完整性校验的团队，可据此理解 Rspack 插件协作的时序。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>OpenAI 与 AWS 在 re:Invent 上扩大合作，聚焦企业安全与生产落地</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：OpenAI Blog · OpenAI 与 AWS 宣布扩大合作，目标是帮助企业强化网络防御并把 AI 带入生产环境。结合同日 Anthropic 与 AWS 的多项发布，云厂商正成为模型公司争夺企业入口的主战场。对读者：已在 AWS 上的团队可留意两家模型在 Bedrock 等路径上的可用性与治理能力差异，作为多云备选依据。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>AWS 首次让 Anthropic Claude 可在本地部署</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Anthropic 通过成为 AWS 全托管 AI Factories 基础设施的一个选项，首次把 Claude 放进客户自己的数据中心。对金融、医疗等不能出域的行业，这是采购 Claude 的关键前提。对读者：有数据驻留硬约束的企业可把「本地 Claude」列入选型清单，同时核算自建算力与托管调用的总成本差。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Ora 获 7500 万美元融资，要让网页为 AI 代理做好准备</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Sequoia、Index 和 Bessemer 参投 Ora 的 7500 万美元融资，公司成立仅六个月估值即达 4.35 亿美元，正与 Google、Anthropic 和 OpenAI 合作开展 AI 代理研究。对读者：代理访问网页的基础设施层正在被资本押注，前端团队可提前关注站点对代理可读性的适配标准。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>KERNEL 获 6000 万美元 B 轮，Lightspeed 领投，做 AI 代理上网的基础设施层</title>
+      <link>https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：VentureBeat AI · KERNEL 完成 6000 万美元 B 轮融资，由 Lightspeed 领投，定位是为 AI 代理使用互联网提供最佳基础设施层。与 Ora 同属「代理上网」赛道，说明该方向正从概念走向工程化投入。对读者：若产品依赖代理抓取或操作网页，可关注这类基础设施的稳定性与合规方案，避免自建爬虫的维护黑洞。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 把 Dots 价格砍下每月 80 美元，Plus 档即可用</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · OpenAI 宣布 Dots AI 代理即日起向每月 20 美元的 ChatGPT Plus 档开放，此前仅限起价 100 美元的 Pro 档及 Business Premium、Enterprise 用户，相当于门槛直降 80 美元。Dots 同时进入欧洲经济区、英国和瑞士，ChatGPT 移动端也改版新增 Dots 标签页以便访问。Dots 定位为常驻在线的个人助理，可跨应用处理日常任务。对读者：若此前因价格观望代理型助手，现在是低成本试用的窗口，但需评估常驻代理的权限与数据边界。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Dots 面向全球 ChatGPT Plus 用户开放</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 官方博客确认 Dots 现已随 ChatGPT Plus 在全球范围提供，用户可获得一个主动式助理，处理日常任务、跨应用协作，兼顾家庭与工作场景。与降价消息相互印证，说明 Dots 从高端档位向大众档位铺开是既定节奏。对读者：关注 Plus 档下 Dots 的调用配额与可连接应用清单，这决定它能否真正替代手工切换工具。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Salesforce 扩大合作，把销售营销工作流接进 ChatGPT 和 Dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · 双方扩大合作，通过更新后的插件把销售、营销和收入运营工作流带入 ChatGPT 与 Dots。这意味着 CRM 类企业流程可以直接在对话与代理界面中被触发，而不必跳转后台系统。对读者：使用 Salesforce 的团队可评估把线索跟进、报表查询等重复动作交给代理，但要先确认权限继承与审计日志是否满足合规要求。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Managed Agents for Amazon Bedrock 进入公开预览</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · 团队可以在 Bedrock 上沿用已有的 AWS 治理控制来构建和部署 Claude 代理。托管代理把模型调用、工具编排与权限管理收进云平台既有体系，降低自建代理框架的运维负担。对读者：正在自研 Agent 编排层的团队可对比托管方案，若治理与合规是首要诉求，迁移成本可能低于预期。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 允许用户退出 AI 训练而不必关闭搜索历史</title>
+      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 推出新设置，让用户在不关闭搜索历史的情况下阻止其 AI 模型用这些活动训练，逆转了此前必须关闭「搜索服务历史」才能跨服务阻断训练的政策。对读者：面向欧盟等隐私敏感市场的产品，可参考这种「数据保留与训练授权分离」的权限设计。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Amazon 发布 Ergo：1.1T 参数开放权重 MoE 模型，主打代理式编码</title>
+      <link>https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Amazon 发布 Ergo，1.1T 参数开放权重 MoE 模型，激活参数 55B，上下文 1M token，面向代理式编码，DeepSWE 得分 74.2%，可在 Bedrock 或自托管 vLLM、SGLang 上运行。这是美国阵营少见的超大开放权重模型。对读者：若在评估自托管编码代理，需先确认 1.1T 权重的显存与推理成本是否落在预算内，再谈替换闭源方案。</description>
+      <category>模型</category>
+    </item>
+  </channel>
+</rss>

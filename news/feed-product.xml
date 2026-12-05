@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 产品</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 08:13:46 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>DoorDash 系统遭“自动化 AI 工具”攻击，用户数据泄露</title>
+      <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · DoorDash 披露 11 月遭网络攻击，黑客使用“自动化 AI 工具”访问其系统，泄露用户姓名、邮箱、电话和配送地址等信息，少数配送员数据也受影响。公司已直接联系受影响用户。对读者：AI 自动化攻击降低了攻击门槛，平台需加强异常行为检测与最小权限控制。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 推出 AI 游戏创作工具 Pillowfort</title>
+      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google Labs 发布实验性 AI 游戏制作工具 Pillowfort，由 Gemini 4 模型家族驱动，支持用户构建、迭代并发布 2D 和 3D 游戏。Ustwo 和 Plai 等工作室已用它制作游戏。对读者：AI 辅助游戏创作门槛进一步降低，可关注其对独立开发者工作流和素材版权的影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · Google 发布 Gemini 4 Live 语音模型：更快，还能抢先开口</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 推出 Gemini 4 Live，称响应速度比上一代快三倍，并向开发者开放「主动视频」选项，可分析实时摄像头画面或屏幕并在变化时提醒用户。服务盲人及低视力用户的 Aira 已在测试该功能，用于描述环境与识别物体。对读者：实时多模态交互的产品窗口正在打开，做语音或视觉辅助应用的团队可优先评估该 API 的延迟与成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Gemini 4 Live 与 Live Translate 定价下探，较 ElevenLabs 与 OpenAI 旗舰语音模型低约三倍</title>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：VentureBeat AI · 报道称 Google 同时推出 Gemini 4 Live 与 Live Translate，价格较 ElevenLabs 及 OpenAI 旗舰语音模型低约 3 倍。语音模型的性价比竞争进一步加剧。对读者：语音类产品的单位成本可能显著下降，选型时应重新比价并评估迁移到 Gemini 语音栈的可行性。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Instagram 将未标注的写实 AI 内容踢出推荐流</title>
+      <link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Meta 扩大 AI 标注要求，将逼真图像纳入范围，并使「未标注的写实 AI 内容」失去进入推荐流的资格。创作者若被检测到未标注 AI 内容会收到通知并被限制。对读者：做社交内容分发的团队需把 AI 标注纳入发布流程，否则可能直接损失推荐曝光。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>IDC 研究：Claude Code 在企业软件全生命周期中的业务价值</title>
+      <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 资助的 IDC 研究考察了四家企业如何在软件开发生命周期中使用 Claude Code，并总结了在节省时间、交付效率与代码现代化方面实现的价值。对读者：评估编码助手 ROI 时，可参考这类全生命周期视角，而不只看补全速度。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Intuit 与 OpenAI 共建 NightFalcon，自动化复杂工作流的安全调查</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · NightFalcon 结合 Intuit 的业务上下文与 OpenAI 的网络能力，用于自动化安全调查并指导修复。这是模型厂商与企业软件深度共建安全 Agent 的案例。对读者：安全运营团队可关注此类「业务上下文 + 模型能力」的组合模式，评估在自有 SOC 流程中的落地空间。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 把 Dots 价格砍下每月 80 美元，Plus 档即可用</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · OpenAI 宣布 Dots AI 代理即日起向每月 20 美元的 ChatGPT Plus 档开放，此前仅限起价 100 美元的 Pro 档及 Business Premium、Enterprise 用户，相当于门槛直降 80 美元。Dots 同时进入欧洲经济区、英国和瑞士，ChatGPT 移动端也改版新增 Dots 标签页以便访问。Dots 定位为常驻在线的个人助理，可跨应用处理日常任务。对读者：若此前因价格观望代理型助手，现在是低成本试用的窗口，但需评估常驻代理的权限与数据边界。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Dots 面向全球 ChatGPT Plus 用户开放</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 官方博客确认 Dots 现已随 ChatGPT Plus 在全球范围提供，用户可获得一个主动式助理，处理日常任务、跨应用协作，兼顾家庭与工作场景。与降价消息相互印证，说明 Dots 从高端档位向大众档位铺开是既定节奏。对读者：关注 Plus 档下 Dots 的调用配额与可连接应用清单，这决定它能否真正替代手工切换工具。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Salesforce 扩大合作，把销售营销工作流接进 ChatGPT 和 Dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · 双方扩大合作，通过更新后的插件把销售、营销和收入运营工作流带入 ChatGPT 与 Dots。这意味着 CRM 类企业流程可以直接在对话与代理界面中被触发，而不必跳转后台系统。对读者：使用 Salesforce 的团队可评估把线索跟进、报表查询等重复动作交给代理，但要先确认权限继承与审计日志是否满足合规要求。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Managed Agents for Amazon Bedrock 进入公开预览</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · 团队可以在 Bedrock 上沿用已有的 AWS 治理控制来构建和部署 Claude 代理。托管代理把模型调用、工具编排与权限管理收进云平台既有体系，降低自建代理框架的运维负担。对读者：正在自研 Agent 编排层的团队可对比托管方案，若治理与合规是首要诉求，迁移成本可能低于预期。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 允许用户退出 AI 训练而不必关闭搜索历史</title>
+      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 推出新设置，让用户在不关闭搜索历史的情况下阻止其 AI 模型用这些活动训练，逆转了此前必须关闭「搜索服务历史」才能跨服务阻断训练的政策。对读者：面向欧盟等隐私敏感市场的产品，可参考这种「数据保留与训练授权分离」的权限设计。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Valve 因 AI 内容泛滥取消 Steam Next Fest  indie 展示活动</title>
+      <link>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</link>
+      <guid isPermaLink="true">https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Valve 取消了原定 2027 年 2 月举行的 Steam Next Fest，原因是「游戏及相关内容大幅增加」，审核流程难以跟上，转而确保 2027 年 6 月的场次顺利进行。该活动历来是独立开发者展示试玩版的重要窗口。对读者：依赖平台曝光的小团队应准备替代发行节奏，并把素材质量与合规审查前置。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Steam Next Fest 二月场取消：Valve 被 AI 内容淹没</title>
+      <link>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</link>
+      <guid isPermaLink="true">https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Ars Technica AI · Ars Technica 从平台侧印证了同一事件：Valve 的审核流程无法应对「近期游戏数量的显著增长」，因此取消 2 月的 Next Fest。报道将成因直接指向 AI 生成内容的洪流。对读者：平台审核能力正成为分发瓶颈，开发者应更重视可验证的品质信号与社区口碑积累。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>英伟达发布为 SpaceX 卫星设计的 AI 服务器，明年发射</title>
+      <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 英伟达称与 SpaceX 共同设计了 Kyber Galaxy AI 服务器方案，可在太空连接 72 块英伟达 Rubin GPU 与 36 颗 Vera CPU，把地面服务器的算力密度压缩到约三分之一空间，采用无缆、抗辐射设计，并以液冷回路与可展开散热器向真空排热。该系统将服务于 SpaceX 的 Starmind 计划。对读者：轨道数据中心从概念走向工程样机，值得关注其对算力成本与散热技术的长期影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>亚马逊推出 AI 原生办公套件 Quick Docs、Sheets、Slides，正面挑战微软与 Google</title>
+      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · AWS 发布 Quick Docs、Quick Sheets 与 Quick Slides，加入其 AI 原生工作空间 AWS Quick，主打「人与 Agent 在云端协作」的 agent-first 架构，并称传统办公软件只是「外挂式」AI 体验。工具内置名为 Quick 的 AI Agent，可主动参与文档处理。对读者：若团队重度依赖 Office 生态，可先小范围验证其 Agent 协作能力与迁移成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>苹果与多家新闻出版方达成授权合作，提升 Siri AI 回答质量</title>
+      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 苹果宣布与包括美联社、BBC、CNN、《华盛顿邮报》、康泰纳仕在内的多家全球新闻出版方达成「商业合作」，使 Siri AI 的回答可引用来自这些机构的过往与实时报道，以提供「准确、及时的网络信息」。在同行因使用新闻内容频遭诉讼之际，苹果选择了授权路径。对读者：内容与数据合作正在成为 AI 产品差异化的合规抓手，可留意授权范围对引用与溯源设计的影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Projects 在 Team 与 Enterprise 套餐开启 Beta</title>
+      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude Projects 现已在 Team 与 Enterprise 套餐进入 Beta，成员可借助 Claude 承接从调研、文档到代码的更大规模项目，一次对话即可让 Claude 在并行的多个线程中推进工作。对读者：企业团队可试用并行线程能力重构多任务协作流程，同时留意 Beta 阶段的权限与数据边界。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Grok Connectors 清单：Grok 可接入的应用一览</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uRkRMenhWTEM1eGFHdHVLMzlhN3A4R2p3OS1CNWZYbDZfRHdQN0tKUzVGZ1F4YkV3ck1yWUdxM21NbWtpX2RhUG1WaFI?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uRkRMenhWTEM1eGFHdHVLMzlhN3A4R2p3OS1CNWZYbDZfRHdQN0tKUzVGZ1F4YkV3ck1yWUdxM21NbWtpX2RhUG1WaFI?oc=5</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Fello AI · 一份 2026 年清单梳理了 Grok 通过 Connectors 能够触达的应用范围，反映其从对话助手向可调用外部工具的平台演进。对读者：若在评估多模型 Agent 方案，可对照该清单判断 Grok 的生态连接度是否满足业务系统集成需求。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>谷歌 Tibo 亲授 Gemini 4 Neon 用法：第一步删光旧规则</title>
+      <link>https://www.qbitai.com/2026/11/513555.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513555.html</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：量子位 · Philipp Schmid 分享 Gemini 4 Neon 的内部使用建议，称用户应清理过时、重复的规则，避免旧指令与现有指令冲突、消耗额外 token 并影响输出；针对长上下文压缩降智，建议每个阶段结束时让模型记下目标、关键决定与文件路径再开新会话，工具调用中可删掉示例让模型直接按接口规则操作。对读者：升级模型时同步做一次配置清理，往往比调 prompt 更见效。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>南非部长 Buthelezi 推出 Batho Pele AI 聊天机器人</title>
+      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPak92blltc29yMGtXT3liaXozVW40dFh1VE13X19lRi1JNEpBNnBpZTA0MVYycU9EempsV295QldqSmowUkVmc2s4NG8xOFRNcjFqM1lOMkxzOU1OVkl0LU0tcjRyTkhKUE1iUWxta21XTk9zZERTWlBOYkp2OVJNbWwwS3BWNV9FWXI2dTMtVUoxMk1sVFdSdGQtUV9VTE04bVc1c3JoeVBJZWlKa3ZMMVhCMlRJSi1Vc2c?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiugFBVV95cUxPak92blltc29yMGtXT3liaXozVW40dFh1VE13X19lRi1JNEpBNnBpZTA0MVYycU9EempsV295QldqSmowUkVmc2s4NG8xOFRNcjFqM1lOMkxzOU1OVkl0LU0tcjRyTkhKUE1iUWxta21XTk9zZERTWlBOYkp2OVJNbWwwS3BWNV9FWXI2dTMtVUoxMk1sVFdSdGQtUV9VTE04bVc1c3JoeVBJZWlKa3ZMMVhCMlRJSi1Vc2c?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：DPSA · 南非公共服务与行政部长 Buthelezi 正式发布 Batho Pele AI 聊天机器人，面向公共服务场景提供对话式入口。对读者：政务类 AI 产品的落地节奏正在加快，可关注其多语言支持与数据合规设计。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Android「Create My Widget」上手：DIY小组件的vibe-coding乐趣</title>
+      <link>https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google推出Create My Widget工具，让用户用自然语言把Android主屏变成高度可定制的小组件面板。The Verge实测后认为它确实好玩，但能力有限——作者想要的实时公交到站小组件并未实现。这代表一类新交互：把生成式能力塞进系统级小组件，而不是另开一个聊天App。对读者：若在做移动端产品，可评估把AI生成结果直接落到小组件/卡片这类「一眼可见」的界面，而非要求用户主动打开应用。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>DeepSeek网页与App上线聊天账单，显示Token用量与金额</title>
+      <link>https://www.qbitai.com/2026/11/513305.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513305.html</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：量子位 · DeepSeek在网页端和App端的回复下方新增硬币图标，点开可看到本轮消耗额度、输入（缓存命中/未命中）与输出Token单价、用量、金额，以及上下文占用进度圈。目前聊天仍然免费，但结合此前免费用户限额的讨论，外界普遍猜测这是为后续收费做铺垫。对读者：Token级成本可视化会逐渐成为AI产品标配，做应用时提前把用量与计费埋点设计进去，比事后补账更省事。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>支付宝车载助手3.0发布：从「对话智能」走向「行动智能」</title>
+      <link>https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html</link>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：雷锋网 AI · 广州车展期间，支付宝发布AI原生车载智能体「支付宝车载助手3.0」，具备车主意图体系、智能服务互联、APASS可信授权、声纹支付、Agentic端云一体五大能力，并与车企座舱主智能体协同。产品把停车缴费、加油充电、高速通行、智能外卖点单等高频服务接入座舱，主打「车内发起、车外交付」。对读者：Agent商业化的关键卡点正在从模型能力转向授权与支付闭环，值得关注可信授权这类基础设施的演进。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Meta 宣布 70 万美元 AI 资助与学习中心，覆盖四个非洲国家</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWxydjVPQmN0YnptenJ3ejlCdVljYmFHQlZnS1lRWVprMXNwcS1hUl84MVRrYXBaRE1BODFhNmZEdXhvQ2UxVUF1M2ZjSUczd1JLVEZYdXBxUkZIbWRxSzFLX09CVkl0OWkxTWg0TmpKYkplRmI0TTZVR05ZM1ZIUUVUREhTZFhzQk5mNmw2d1ZPZ1U4a240NDQ3NjZ4RC16YUE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWxydjVPQmN0YnptenJ3ejlCdVljYmFHQlZnS1lRWVprMXNwcS1hUl84MVRrYXBaRE1BODFhNmZEdXhvQ2UxVUF1M2ZjSUczd1JLVEZYdXBxUkZIbWRxSzFLX09CVkl0OWkxTWg0TmpKYkplRmI0TTZVR05ZM1ZIUUVUREhTZFhzQk5mNmw2d1ZPZ1U4a240NDQ3NjZ4RC16YUE?oc=5</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：iAfrica.com · Meta 公布 70 万美元 AI 资助计划并设立学习中心，覆盖四个非洲国家，用于支持当地 AI 技能与生态建设。对读者：出海团队可留意这类区域生态项目带来的开发者社区与本地合作机会。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>42 州总检察长联手阻止 Character.AI 出售用户聊天记录</title>
+      <link>https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 42 位州总检察长组成联盟，试图阻止 Character.AI 在破产程序中出售用户数据，称其计划拍卖超过 2100 万个美国账户的私密聊天历史，其中逾 210 万个注册为未成年人，且缺乏保障措施。对读者：涉及用户对话数据的产品应尽早明确数据资产边界与破产场景下的处置条款，隐私政策里写不清的部分，监管会替你写。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 合并 Chat 与 Work，重度用户可能更早触达用量上限</title>
+      <link>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：TechCrunch AI · OpenAI 将把 ChatGPT 的 Chat 与 Work 体验合并，并引入统一的用量计量表，这意味着重度用户可能比过去更早触及限额。对读者：把 ChatGPT 深度嵌入日常流程的团队应重新核算额度消耗，提前准备降级模型或备用通道，避免统一计量后成本与中断风险同时上升。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>FCC 批准 SpaceX 最多部署 100 万颗数据中心卫星</title>
+      <link>https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers</link>
+      <guid isPermaLink="true">https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · FCC 批准 SpaceX 的「Starmind」计划，允许其部署最多 100 万颗搭载 AI 芯片的卫星，这是该机构首次批准完整的 AI 卫星星座；要求 2033 年前至少部署一颗，2040 年达到 100 万颗里程碑。对读者：太空算力从概念进入许可阶段，长期看将改变推理基础设施的地理分布，值得关注其对延迟敏感型应用与能源约束的潜在影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Nothing 公布 AI 耳机 Ear Note 与可录音充电盒</title>
+      <link>https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal</link>
+      <guid isPermaLink="true">https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Nothing 在 12 月 8 日发布前展示 Ear Note 耳机细节：耳机可录制通话，充电盒可录制、转写并总结对话，盒上新增「Record」按钮，另有「Talk」按钮录制本人语音。对读者：会议记录类硬件正把转写与摘要下沉到配件层，评估此类产品时应重点确认录音合规提示与数据存储位置。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>亚马逊据报正谈判解除对 Meta AI 购物 Agent Muse 的封锁</title>
+      <link>https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 据 Fortune 报道，亚马逊已就允许 Meta 的 AI 购物 Agent Muse 在其电商平台上购物展开谈判，可能结束持续两个月的封锁。分歧集中在 Muse 推荐哪些商品，以及 AI 代购对亚马逊广告收入的潜在冲击——平台广告依赖真人浏览。亚马逊还担心 Muse 的商品搜索结果质量。对读者：Agent 代购正在重写电商流量与广告逻辑，商家应提前评估被 Agent 筛选时的曝光策略。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Tidal 将于下月起封禁 AI 生成音乐，删除约 2900 万首</title>
+      <link>https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban</link>
+      <guid isPermaLink="true">https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Tidal 宣布自 12 月 9 日起正式封禁 AI 生成音乐，将删除约 2900 万首 AI 曲目，并预计每天拒收 8 万至 8.5 万首。音乐负责人 Robert Andersen 称，过去 90 天分发到平台的曲目中 AI 音乐占比达 43%，因此需要采取更「激烈」的措施。此前 Tidal 已开始标注并对 100% AI 生成曲目取消分成。对读者：AI 内容平台的政策正从标注走向清退，做生成式音频产品的团队需提前设计溯源与合规路径。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>MCP 服务器可在 Claude 中分发技能、执行任务</title>
+      <link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude 的 Skills over MCP 进入公测，MCP 服务器可在提供工具的同时分发技能；Tasks 与 Elicitation 正式可用，File Uploads 即将推出。这让 MCP 从工具连接协议扩展为能力分发层。对读者：维护 MCP 服务器的团队可评估把常用工作流封装为技能，降低客户端集成成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 工件可变成 Mac 和 Windows 应用</title>
+      <link>https://claude.com/resources/articles/install-as-app</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/install-as-app</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude 在 Mac 与 Windows 桌面端推出 beta 功能，用户可把常用工件像普通应用一样打开，并让它们在电脑上执行更多操作。这模糊了对话产物与本地应用的边界。对读者：若用工件做内部小工具，可关注其权限边界与数据留存策略。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Ship发布：提PR后由AI评审、修复并按策略批准</title>
+      <link>https://claude.com/resources/articles/introducing-claude-ship</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/introducing-claude-ship</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic推出Claude Ship，可对拉取请求进行评审、直接修复问题，并在团队策略允许的范围内自动批准，目标是让开发者「提完PR就回去干活」。这把编码Agent从补全推进到合并流程。对读者：可先在低风险仓库试点自动批准策略，同时明确哪些路径必须人工复核，避免策略配置成为新的风险点。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude企业级前沿防护进入公测，兼容零数据保留</title>
+      <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Enterprise Frontier Safeguards开启公开测试，可在保持零数据保留的前提下检测复杂滥用行为。对企业而言，安全检测与数据不留存过去常难兼得，这一组合降低了合规取舍成本。对读者：正在评估企业版Claude的团队可把该能力纳入安全评审清单，重点验证检测覆盖面与审计接口。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Richpanel用GPT-6系列模型30天内自动化50%客服量</title>
+      <link>https://openai.com/business/customer-stories/richpanel-ai-customer-support</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/richpanel-ai-customer-support</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · Richpanel借助GPT-6 Astra与GPT-6.1 Sol为AI客服代理配置工具与流程，对话层使用GPT-6 Luna，官方称可在30天内帮企业自动化50%的客服工作量。这是模型分层组合落地客服场景的典型案例。对读者：多模型分工（工具调用/流程/对话）比单模型堆参数更影响成本与效果，选型时可要求供应商说明各层模型职责。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>vibe-coding 蔓延到所有硬件：用 Claude Code 改造电视和相机</title>
+      <link>https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera</link>
+      <guid isPermaLink="true">https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 的 Stepback 专栏指出，LLM 并未创造全新能力，而是让改装、越狱、调参这类原本小众的硬件 hack 变得足够简单，普通人现在可以让模型帮忙重新设计电视界面、升级相机功能。文章追问物理世界是否准备好被「Claude Code 化」。对读者：硬件产品的可编程性与开放接口将成为差异化能力，封闭固件会越来越难留住进阶用户。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Anthropic 上市后能否坚持安全优先？</title>
+      <link>https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 播客讨论 Anthropic 于上周四在纳斯达克上市后的治理问题：公司已成为全球最有价值公司之一，真正的问题是它能否在成为对股东负责的上市公司后，继续在 AI 安全上投入。节目还对比了导致黄仁勋从英伟达辞职的治理结构并不适用于 Anthropic。对读者：关注 Anthropic 上市后的安全承诺与商业化节奏是否出现张力。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 搜索首页改版：加入 AI 聊天历史，取消搜索按钮</title>
+      <link>https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Ars Technica AI · Google 搜索推出新版首页，让用户更容易在搜索页面直接访问 AI 工具，新增 AI 聊天历史入口，并移除了传统搜索按钮。这标志着搜索入口进一步向对话式 AI 倾斜。对读者：前端与产品团队可关注搜索交互范式变化对 SEO 与流量入口的影响。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Chess.com 推经典游戏中心，涵盖麻将、数独等 10 款游戏</title>
+      <link>https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai</link>
+      <guid isPermaLink="true">https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Chess.com 在推出无赌博扑克站 Gambit 后，再新增西洋双陆棋、跳棋、围棋、红心大战、麻将、将棋、数独、纸牌、象棋和类 Scrabble 的 word 共 10 款游戏，组成 Classic Games 平台，周六在 Web 及 iOS/Android 新应用上公测。对读者：垂直平台向多品类扩张是增长路径，可观察其社区运营与变现方式。</description>
+      <category>产品</category>
+    </item>
+  </channel>
+</rss>

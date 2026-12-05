@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 模型</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 08:13:46 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>Gemini API 支持对话中途更新系统指令与工具</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 在 Gemini API 中引入对话中途指令功能，允许在会话进行中更新系统指令和工具，同时保留提示缓存。这减少了为调整行为而重建上下文的成本。对读者：构建多轮 Agent 时可在不丢缓存的前提下动态调整指令，降低延迟与费用，建议尽快在测试环境验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>阿里发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE，支持 1M 上下文</title>
+      <link>https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 阿里 Qwen 团队发布 Qwen4-35B-A3B，采用 Apache 2.0 开源权重，MoE 架构激活参数 3B，原生支持 100 万 token 上下文，可输入文本、图像和视频。在 8 项图表基准上优于 Qwen3.8-27B。对读者：长上下文多模态开源模型再添选择，适合评估本地部署与成本敏感场景。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>MiniMax M4 发布：2.74T 参数开源 MoE，为芯片受限设计</title>
+      <link>https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · MiniMax 发布 M4，2.74 万亿参数开源权重 MoE 模型，激活参数 66B，上下文 100 万 token，将 KV 缓存卸载至 SSD，定价每百万 token 0.80/3.10 美元，在 30 项基准中的 27 项领先开源同行。对读者：该模型以工程手段应对算力限制，适合关注推理成本与长上下文部署的团队测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 MedGemma 2 开源医疗模型，支持工具调用</title>
+      <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google 发布 MedGemma 2，基于 Gemma 4 的开源权重医疗模型。26B MoE 版本在 MedAgentBench 得分 86.3，E4B 版本可在手机、平板和笔记本离线运行。对读者：医疗 AI 开源选项增加，端侧版本适合隐私敏感场景，但临床使用仍需合规验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Amazon 发布 Ergo：1.1T 参数开放权重 MoE 模型，主打代理式编码</title>
+      <link>https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Amazon 发布 Ergo，1.1T 参数开放权重 MoE 模型，激活参数 55B，上下文 1M token，面向代理式编码，DeepSWE 得分 74.2%，可在 Bedrock 或自托管 vLLM、SGLang 上运行。这是美国阵营少见的超大开放权重模型。对读者：若在评估自托管编码代理，需先确认 1.1T 权重的显存与推理成本是否落在预算内，再谈替换闭源方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Ergo 在 Trainium 芯片上跑出最高 2200 tokens/秒</title>
+      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：VentureBeat AI · VentureBeat 报道 Amazon 开放权重模型 Ergo 在其 Trainium 芯片上可达每秒 2200 tokens。这一数字把模型发布与自研芯片叙事绑在一起，暗示推理成本可能成为差异化卖点。对读者：关注后续第三方复现的吞吐与延迟数据，单看峰值速度不足以判断生产可用性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>GLM-5.4 首日上线 Mistral Cloud，支持 1M token 上下文</title>
+      <link>https://mistral.ai/news/glm-5-4</link>
+      <guid isPermaLink="true">https://mistral.ai/news/glm-5-4</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Mistral AI News · Mistral Cloud 在发布当天即提供 GLM-5.4，具备进阶推理、图像输入支持和 1M token 上下文窗口。第三方模型首日上架自家云，说明 Mistral 正把平台定位为多模型聚合入口而非只卖自家模型。对读者：需要长上下文多模态能力的团队可把该组合纳入比价，注意跨厂商模型在数据合规上的归属条款。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型</title>
+      <link>https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Qwen 团队发布 Qwen-Audio-3.1-Live，一款面向实时通话与任务处理的全双工语音模型，可边听边说边把工作交给后端模型，并支持自定义后端模型与既有业务代理系统。对读者：做语音客服或实时助手的团队可评估其接入方式，重点验证打断、延迟与后端工具调用的稳定性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响福祉</title>
+      <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 研究了约 2000 名 Claude 用户，发现用户接近 AI 的方式与其福祉的关联，比使用量本身更紧密；研究还涉及使用意图性与年龄的关联，以及人们对 AI 的技能变化、增强或认命等看法。对读者：产品设计上与其限制时长，不如引导有明确目的的使用路径，这可能是更有效的健康度指标。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 格密码学突破并非灾难：现有加密仍安全</title>
+      <link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MIT Tech Review · 在连续数日「AI 攻破加密」的传言后，Anthropic 公布了格密码学方向的新成果，其潜在影响集中在用于抵御量子计算攻击的后量子算法，而非今天广泛使用的加密体系。MIT Tech Review 指出，这更像一次值得关注的研究推进，而非即刻的安全危机。对读者：涉及后量子迁移的团队可跟进论文细节，但不必因此紧急更换现有加密方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 发布 Voxtral Transcribe 3：50+ 语言实时转写与说话人分离</title>
+      <link>https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive</link>
+      <guid isPermaLink="true">https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Mistral AI News · Mistral 详解 Voxtral Transcribe 3，称其在转写与说话人分离（diarization）上达到当前最优水平，支持 50 多种语言，面向全球用户提供快速、准确、实时的转写能力。官方以「Under the hood」形式披露了技术细节。对读者：多语种会议记录、客服质检类产品可将其列入候选，重点实测嘈杂环境与说话人重叠场景。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 发布多模态嵌入模型 Clipstral，1.2B 开源权重</title>
+      <link>https://mistral.ai/news/mistral-multimodal-embed</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-multimodal-embed</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Mistral AI News · Mistral 推出多模态嵌入模型 Mistral Multimodal Embed（Clipstral），为 1.2B 参数的开源权重模型，统一处理图像、视频与多语言文本，并强调部署快速灵活。对读者：做多模态检索或 RAG 的团队可将其纳入 embedding 选型对比，重点验证多语言与视频场景的召回质量。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cohere 解读 Agent Harness：协调工具、管理任务状态的关键层</title>
+      <link>https://cohere.com/blog/what-is-an-agent-harness</link>
+      <guid isPermaLink="true">https://cohere.com/blog/what-is-an-agent-harness</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Cohere Blog · Cohere 发文解释什么是 agent harness，以及它为何重要：该层负责协调工具调用、管理任务状态，并支撑 AI Agent 的可靠性。随着 Agent 从演示走向生产，harness 逐渐成为独立工程议题。对读者：自建 Agent 平台时，可把工具编排与状态管理抽象成独立层，避免与业务逻辑耦合。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>LlamaIndex 发布 OCRia-nano-1：8.1M 参数 OCR 模型，可在 CPU 运行</title>
+      <link>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · LlamaIndex 发布开源权重 OCR 模型 OCRia-nano-1，仅 8.1M 参数，运行于 LiteParse 之中并可在 CPU 上推理。它能读取文本、重建表格并恢复版面，在 ParseBench-2 上得分 59.2，每页耗时 426 ms。对读者：文档解析若受限于 GPU 成本，这类小模型是本地化 OCR 流水线的低成本候选。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Sber 发布 GigaChat 4：708B 参数，MIT 许可</title>
+      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDEzVkpsc0RNMEJXWjRhcFczV185bU9UTF8tbmh4dUJwV3g5ckNLMlFPMDh2ektVREUzREN6c3VOV1pTdF9OTm5rSHFnV3dtaXhLc2V4N2xsMWZpbGJuelM5MF9iQjR3MGo5emtkekwxQVdpclUzLXJxeHdhbHpWR0hR?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDEzVkpsc0RNMEJXWjRhcFczV185bU9UTF8tbmh4dUJwV3g5ckNLMlFPMDh2ektVREUzREN6c3VOV1pTdF9OTm5rSHFnV3dtaXhLc2V4N2xsMWZpbGJuelM5MF9iQjR3MGo5emtkekwxQVdpclUzLXJxeHdhbHpWR0hR?oc=5</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Pasquale Pillitteri · 俄罗斯 Sber 发布 GigaChat 4，参数规模 708B，并以 MIT 许可证开放。这是又一款以宽松协议发布的大参数模型，进一步扩大可商用开源权重的选择面。对读者：大参数开源模型增多，部署前需重点核算显存与推理成本，而非只看许可宽松度。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>报道称 GLM-5.5 与 Kimi K4 存在延期风险</title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG1kUEdueGlWNG5lOS1uQXlQYXhieE1EUmFHSjdOLUhJRXVXaDZKQ0lrdXpXaFBTQ0NtQXZna0VEcUM3SlhxNEhvU3lhSk11R0ZFXy1RaWNTTGNGZm1Uc2FFcGxlY0ZTX3pLb2o3RmwzSUN4bUxhb3N4YjN4M3lCS1RGTXo5WFhQeVh6WEVCSUw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG1kUEdueGlWNG5lOS1uQXlQYXhieE1EUmFHSjdOLUhJRXVXaDZKQ0lrdXpXaFBTQ0NtQXZna0VEcUM3SlhxNEhvU3lhSk11R0ZFXy1RaWNTTGNGZm1Uc2FFcGxlY0ZTX3pLb2o3RmwzSUN4bUxhb3N4YjN4M3lCS1RGTXo5WFhQeVh6WEVCSUw?oc=5</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：NeoTeo · 有报道称中国 AI 模型 GLM-5.5 与 Kimi K4 的发布存在延期风险。相关信息尚属传闻层面，未获厂商确认。对读者：若产品路线图依赖上述模型版本，建议预留备选模型与切换方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>蚂蚁开源 LingSante-3.1-flash：560B 总参数 MoE 医疗模型，每 token 激活 25B</title>
+      <link>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 蚂蚁集团 Afu 团队开源 LingSante-3.1-flash，总参数 560B、每 token 激活 25B，支持 100 万 token 上下文，采用 MIT 协议，在 InclusionMed 上位列开源模型第一。对读者：医疗等垂直场景可优先评估该权重，但需自行验证临床语境下的幻觉与合规边界。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Meta 发布超级智能团队首个 AI 模型</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlNkMWNvLVAzZW81Um1Gd0I5clAyOW5kb2t3SWVDekxlcTZpSlQ0Si1ZVVgxWHUxdldyTmVET203WUoxMVFRRUJuUjZJMVpRSkUtTTlxWlRoWHdIRVFoZ01Sb0tVNWpYaGdOYkljekltZW5mUFo1UHJOd2d6UHhTbDk2MG55TGZNeGZ2Y25aZ0hZZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlNkMWNvLVAzZW81Um1Gd0I5clAyOW5kb2t3SWVDekxlcTZpSlQ0Si1ZVVgxWHUxdldyTmVET203WUoxMVFRRUJuUjZJMVpRSkUtTTlxWlRoWHdIRVFoZ01Sb0tVNWpYaGdOYkljekltZW5mUFo1UHJOd2d6UHhTbDk2MG55TGZNeGZ2Y25aZ0hZZw?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：DD News · Meta 公布了来自其高成本超级智能团队的首个 AI 模型，具体参数与评测细节尚未在素材中展开。对读者：关注其后续技术报告与开放策略，判断 Meta 是否重回前沿模型第一梯队的正面竞争。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>谷歌发布新一代 TPU 并开源 TPU Sync，Qwen3 235B 首 token 延迟降 60%</title>
+      <link>https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：InfoQ 中文 · 谷歌开源 C++ 库 TPU Sync，用于加速 KV 缓存与模型权重在 TPU HBM、主机 DRAM、共享存储及网络间的传输；在 Prefill/Decode 解耦场景下 Qwen3 235B 的 TTFT 降低 60%，480B 模型降低 90%，64K 上下文前缀缓存下最高降 90%，提供 JAX/PyTorch 接口并兼容 vLLM、SGLang。对读者：长上下文与解耦式推理服务可跟进该库，但需注意其 API 尚不稳定。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>蚂蚁发布 LingSante-3.1-flash：560B 总参数 MoE，每 Token 激活 25B</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2s0YzMxMkMzVnRGLTJ4Q2VmaElBQ2dLaGlLakR6TDJiOTZPaGpCTEtLbmFqQkVZWlNjLWQ0Rlh2enZ3WElfMkdFRHBrTmIxaTB6eWVkSTU2RXFEVE5fSmV3WHc1VjFVNG91Z3hMdDdTM29MWm1Ud3pOTEE0azFweG5TV3pVSUZvUnJtZl8zWFRGRW5wQm9lVA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2s0YzMxMkMzVnRGLTJ4Q2VmaElBQ2dLaGlLakR6TDJiOTZPaGpCTEtLbmFqQkVZWlNjLWQ0Rlh2enZ3WElfMkdFRHBrTmIxaTB6eWVkSTU2RXFEVE5fSmV3WHc1VjFVNG91Z3hMdDdTM29MWm1Ud3pOTEE0azFweG5TV3pVSUZvUnJtZl8zWFRGRW5wQm9lVA?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 蚂蚁集团发布开放权重 MoE 模型 LingSante-3.1-flash，总参数 560B，每 Token 激活 25B。稀疏激活设计使其在保持大模型容量的同时控制单次推理算力。对读者：MoE 架构下「总参数」与「激活参数」需分开评估，后者更贴近实际推理成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Claude 推出 Skills over MCP：MCP 服务器可自带技能</title>
+      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9RQmNMbFZqazZuOE9GbkFmODUwWk81d19nbkhKbDVIZEYzenZmSTdUTVhRc3cwRlA0bDFzdl9YNXVNTjBRRGhCWXlGYWpEUmxjQXR3bG9yaTdfdWhWSG5ETnVEdlJLMFptZUk1Ynd4MlYwX0w2QUN0aHZPZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMie0FVX3lxTE9RQmNMbFZqazZuOE9GbkFmODUwWk81d19nbkhKbDVIZEYzenZmSTdUTVhRc3cwRlA0bDFzdl9YNXVNTjBRRGhCWXlGYWpEUmxjQXR3bG9yaTdfdWhWSG5ETnVEdlJLMFptZUk1Ynd4MlYwX0w2QUN0aHZPZw?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Pasquale Pillitteri · Claude 上线 Skills over MCP 能力，使 MCP 服务器能够随自身一起分发技能，而不必由客户端预先内置。这意味着工具服务器可以把「怎么做」的工作流与接口一并交付。对读者：自建 MCP 服务时可将技能与工具打包发布，降低使用方的接入配置成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Sakana AI发布Namazu Small：30B-A3B模型基于Nemotron 3 Nano</title>
+      <link>https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Sakana AI发布Sakana Namazu Small，这是一个基于NVIDIA Nemotron 3 Nano构建的30B-A3B推理模型。官方称其在25项基准上平均得分60.1，超过120B的Nemotron 3 Super的56.2。小参数、稀疏激活在评测上反超大模型，说明后训练与数据配比仍有可观空间。对读者：选型时不要只看参数量，同尺寸下的训练配方差异可能比规模差异更决定实际表现。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>腾讯开源DFly2：复用目标模型稀疏KV Cache的投机解码</title>
+      <link>https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 腾讯开源DFly2，面向稀疏注意力LLM的投机解码drafter。其每个草稿层复用目标模型的KV Cache与top-k indexer选择，不额外占用草稿KV显存，官方称可将64K上下文的服务吞吐提升最多81%。对读者：长上下文推理的成本瓶颈常在KV Cache，这类「不新增显存」的加速方案值得在自建推理服务里做小流量验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>nexos.ai推出AI Gateway：200+模型统一接入，内置预算与治理</title>
+      <link>https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · nexos.ai发布AI Adoption Platform，把200多个模型放在同一个AI Gateway之后，并内置预算限制与治理能力。多模型接入的统一网关正在成为企业采用AI的中间层，解决的不只是调用便利，还有成本可控与合规审计。对读者：若团队已在多个模型供应商之间切换，可对比自建网关与这类托管方案的运维成本，重点看预算熔断与日志留存是否满足审计要求。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>智谱辟谣GLM-5.5延期：性能Fable级，万卡昇腾进展顺利</title>
+      <link>http://www.geekpark.net/news/374546</link>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374546</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：极客公园 · 智谱高管杨昊翊公开辟谣，称此前流传的GLM-5.5跳票爆料均为假消息。此前有外媒称原计划12月发布的GLM-5.5将延期至2027年一季度，并称原因是海外厂商对蒸馏技术设限。国联民生研究报告称其参数量在2-3万亿之间、性能达Fable级别；用于前期训练的万卡昇腾950DT进展顺利，预计明年跑通。对读者：国产大模型的发布节奏信息噪音较大，评估时应以官方口径与实际可用API为准。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · Gemini 4 Neon 发布，标志 Google DeepMind 全面回归前沿实验室</title>
+      <link>https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Latent Space · Latent Space 的 AI 日报称，11 月 24 日发布的 Gemini 4 Neon 在 LiveBench 上击败 Astra 与 Fable，并把 Theo 的 TS Rust 基准运行时间缩短 48.6%。这一成绩被解读为 Google DeepMind 重新回到前沿模型第一梯队。对读者：若在做模型选型，可把 Neon 纳入编码与推理任务的对比评测，尤其关注 Rust/TS 工具链场景。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>GPT 6.2 Astra 用 22 分钟破解一桩历史悬案</title>
+      <link>https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · 历史学教授 Mark Humphries 记录了一个案例：仅用极少提示，GPT-6.2 Astra 就自主确认了耶鲁 Beinecke 图书馆所藏一本 1808 年匿名速写本的作者，全程仅 22 分钟，且只依赖公开的一手与二手资料。它还发现了一篇冷门档案文献，并预测查阅后可验证其假设，最终得到证实。对读者：这展示了长链条自主检索与假设验证的能力，可借鉴到尽调、档案整理等研究型工作流。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 搜索接入 Personal Intelligence，结果更个性化</title>
+      <link>https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 允许用户主动选择将 Wallet、Drive 与 Gemini 应用连接到 AI Mode 的 Personal Intelligence，从而获得更贴合个人情境的搜索回答。个性化与隐私的取舍被摆上台面。对读者：企业若依赖 Google 生态做客户触达，需关注用户授权范围变化对数据可见性的影响。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Z.ai 发布 GLM-5.4：750B 循环 Transformer，28 层跑两遍</title>
+      <link>https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Z.ai 推出首个循环 Transformer 旗舰 GLM-5.4，750B 规模下将 28 个 GLM-5 层运行两次以加深推理，已开放 API，开源权重待安全评估后发布。循环结构在不增加参数量的前提下提升深度。对读者：做编码类应用的团队可将其纳入评测，重点比较长任务下的稳定性与成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>GLM-5.4正式发布：补上视觉能力，主推泛Coding</title>
+      <link>https://juejin.cn/post/7711193473663991818</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7711193473663991818</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 距GLM-5.3（8月19日）三个多月后，智谱发布GLM-5.4，新增视觉能力并主打「泛Coding」。实测覆盖看图在Blender中搭建凉亭、制作技术视频、绘制可传动的自行车等跨模态任务。对读者：国产模型正从榜单竞争转向实际干活能力，建议用自己的真实任务集复测，而非只看基准分。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>英伟达发布Alpamayo 2 Edge：面向DRIVE Thor的2B推理VLA</title>
+      <link>https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 英伟达推出Alpamayo 2 Edge，这是一个2B级别的推理型视觉-语言-动作模型，可在DRIVE AGX Thor上规划驾驶轨迹并给出解释，像素到轨迹延迟为160至190毫秒。小参数加低延迟是车端部署的关键约束。对读者：端侧VLA的竞争点已转向延迟与可解释性，评估自动驾驶方案时可要求给出实车时延数据。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Meta TLX为Triton带来warp-group级GPU控制，覆盖Hopper/Blackwell/AMD</title>
+      <link>https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Meta公布TLX（Triton Low-Level Extensions），在Python Triton内核中加入warp-group、barrier、TMA与cluster控制，已用于其广告与LLM负载，覆盖Hopper、Blackwell及AMD MI350 GPU。这缩小了Triton与手写CUDA的性能差距。对读者：若在用Triton做推理优化，可评估TLX能否减少下沉到CUDA的成本，同时注意跨厂商兼容性验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Claude Opus 4.5 的四个非基准洞察：2 小时工程测试超人类候选人</title>
+      <link>https://juejin.cn/post/7710657436017442826</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710657436017442826</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 文章称 Claude Opus 4.5 不只刷新分数：在 2 小时专业工程测试中超过所有人类候选人，能走创造性路径解题，对提示注入更抗攻击，并用更少 Token 取得更好结果。这些观察指向模型在长任务、安全性与推理效率上的同步提升。对读者：评估新模型时除榜单外，应补测长时任务稳定性与注入攻击下的行为一致性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Gemini API 预览 Tool Retrieval：大工具库按需加载参数 schema</title>
+      <link>https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google 在 Gemini API 中预览 Tool Retrieval 能力：Agent 可将大型工具库常驻待命，仅在需要时加载对应工具的参数量 schema，并在单次 Interactions API 请求内完成。这针对的是工具数量膨胀后上下文成本与选择准确率的双重压力。对读者：工具数超过数十个的 Agent 应优先验证按需检索方案，可显著降低每次调用的上下文开销。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>2026 个人 AI Agent 横评：OpenClaw、Hermes、Gemini Spark 比记忆、安全与成本</title>
+      <link>https://www.marktechpost.com/2026/11/22/best-personal-ai-agents-2026/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/22/best-personal-ai-agents-2026/</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · MarkTechPost 对 Hermes Agent、OpenClaw、Gemini Spark、OpenAI dots、Meta Muse 与 Perplexity Personal Computer 等个人 Agent 进行对比，维度包括记忆能力、安全默认值与真实使用成本。评测强调「记得住」与「用得对」之间的差距。对读者：个人 Agent 选型应把安全默认值和长期记忆的可控性放在功能列表之前。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>哥伦比亚大学与 CertiK 推出 TensorLean，PTX 层形式化验证 GPU 内核</title>
+      <link>https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · TensorLean 使用 Lean 在 PTX 层面对生产级 GPU 内核做形式化验证，共检查 149 个内核实例，证明 83 个正确，并在 FlashAttention、DeepGEMM 等项目中找到 38 个 bug。这为高性能算子正确性提供了可复现的数学证据链。对读者：自研或魔改 CUDA 内核的团队可关注该工具链，把形式化验证纳入算子发布前的检查项。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-Live-1.1 语音智能体模型，闲置成本降至 0.02 美元/分钟</title>
+      <link>https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · OpenAI 在 API 中发布全双工语音模型 GPT-Live-1.1，改进多语言口音与转写能力，并新增待机模式：闲置 WebRTC 时间按每分钟 0.02 美元计费，此前为 0.05 美元。对读者：语音 Agent 的常驻成本明显下降，适合重新评估长连接语音产品的单位经济模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Thinking Machines 发布 Inkling 2 Mini：26B 循环 MoE 可在 32GB Mac 运行</title>
+      <link>https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Thinking Machines 发布 Inkling 2 Mini，26.4B 参数循环 MoE Transformer，激活参数 3.4B，可在 32GB Mac 或单台 DGX Spark 上运行，SWE-bench Verified 得分 79.2%。对读者：端侧编码模型能力提升，本地开发与隐私敏感场景可优先评估该模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>RadixArk 发布 DaisyRose-27B：纯强化学习训练的 Agent 编码模型</title>
+      <link>https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model/</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · RadixArk 发布 DaisyRose-27B，基于 Qwen3.8-27B 仅用强化学习后训练，采用 Apache 2.0 协议，Terminal Bench 4.1 pass@1 从基线提升一倍多至 12.0，可在单 GPU 运行。对读者：开源 Agent 编码模型选择增多，可对比其与闭源模型在终端任务上的性价比。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Baseten 发布 Bison-1 与 Groundhog-1，登顶决策模型指数</title>
+      <link>https://www.marktechpost.com/2026/11/20/baseten-bison-1-groundhog-1-gemma-4-decision-models/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/20/baseten-bison-1-groundhog-1-gemma-4-decision-models/</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Baseten 发布基于 Gemma 4 的开源权重决策模型 bison-1 与 groundhog-1，bison-1 在 AA Decision Index v2.1 上得分 76，两者均支持 128k 上下文和图像输入。对读者：决策类任务可关注开源权重模型的评测表现，评估替代闭源方案的可能。</description>
+      <category>模型</category>
+    </item>
+  </channel>
+</rss>
