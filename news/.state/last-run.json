@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-07T23:02:31.454Z",
+  "at": "2026-12-08T23:02:03.753Z",
   "type": "daily",
-  "date": "2026-12-07",
-  "candidates": 118,
+  "date": "2026-12-08",
+  "candidates": 120,
   "search": {
     "ok": false,
     "queries": 18,
@@ -10,7 +10,7 @@
     "items": 24,
     "failures": [
       {
-        "query": "人工智能",
+        "query": "CSS Web Platform browser",
         "error": "Status 429"
       },
       {
@@ -18,18 +18,18 @@
         "error": "Status 429"
       },
       {
-        "query": "CSS Web Platform browser",
+        "query": "AI startup funding",
         "error": "Status 429"
       }
     ]
   },
-  "editorial": 16,
+  "editorial": 17,
   "sections": {
     "业界": 5,
-    "产品": 3,
-    "模型": 3,
-    "开源": 2,
-    "开发者工具": 1,
+    "产品": 4,
+    "模型": 2,
+    "开源": 1,
+    "开发者工具": 3,
     "前端": 2
   },
   "rss": {
@@ -44,9 +44,9 @@
       {
         "id": "hn-ai-agent",
         "name": "Hacker News AI Agent",
-        "error": "fetch failed"
+        "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-07.md"
+  "output": "news/2026-12/ai-news-2026-12-08.md"
 }
