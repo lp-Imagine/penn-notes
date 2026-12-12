@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 15:02:22 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>头条 · Mozilla用GPT-6 Cyber三周找出146个Firefox漏洞</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI博客披露，Mozilla构建了基于GPT-6 Cyber的Agent工作流，在约三周测试中发现146个Firefox漏洞，随后由浏览器工程师评估并审核修复后才推送给用户。这展示了Agent式漏洞挖掘在大型C++代码库中的实际产出与人工复核流程。对读者：可评估将AI Agent引入安全测试流水线，但务必保留人工研判与修复审核环节。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Gemini Notebook升级：宣称幻觉减少93%</title>
+      <link>https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Ars Technica AI · 据Ars Technica报道，谷歌对Gemini Notebook进行模型升级，承诺在笔记本场景中提供更快更好的回答，并宣称幻觉减少93%。该数字若能在真实使用中成立，将显著改善基于个人资料问答的可靠性。对读者：把「幻觉率」纳入知识库类工具的选型对比，但应自行用业务语料做小样本验证。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>HomeView首次大更新：可对话ChatGPT、Gemini与Claude</title>
+      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 苹果随HomeView Software Version 27.3推送首个重大更新，支持第三方语音对话应用。连接运行iOS 27.3或更高版本的iPhone后，受支持的第三方语音应用会自动出现在HomeView上，点击即可进入对话，前提是手机已安装对应应用。对读者：智能家居屏正成为AI助手的入口，做语音应用的可关注这类多端分发机会。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Chrome中的Gemini可自动套用已保存的AI技能</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：TechCrunch AI · Chrome中的Gemini新增能力：可自动应用已保存的技能，用户还能通过对话创建技能，并在指令旁附加参考文件。这意味着浏览器内的AI操作从一次性提示转向可复用的「技能」资产。对读者：常做重复网页任务的团队可把流程沉淀为技能，减少每次重新描述的成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>舆论压力下Chamberlain改口：不拥有你的数据</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 车库门巨头Chamberlain此前在新版MyQ服务条款中似乎给自己授予了永久许可，可用于包括AI训练在内的任何用途，引发反弹。公司随后修改文档，明确Chamberlain Group不拥有用户内容，且对其视频进行AI训练改为选择加入，但仍保留部分条款。对读者：智能硬件用户应定期检查ToS中的数据与AI训练条款，必要时关闭默认授权。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>SynthID Detector更新：支持C2PA内容凭证并推出Verify AI API</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · 谷歌更新SynthID Detector，新增对C2PA Content Credentials的校验，并发布Verify AI API。这意味着AI生成内容的检测从单一水印扩展到与行业内容凭证标准联动，开发者可把验证能力接入自有流程。对读者：内容平台与媒体工具可评估接入Verify AI API，为合成内容标注与审核建立可追溯链路。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Zyphra开源ZAYA1.5-8B-Diffusion：1.3B激活参数，解码最高快2.1倍</title>
+      <link>https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Zyphra发布ZAYA1.5-8B-Diffusion，采用Apache 2.0协议的MoE扩散语言模型，总参数8.8B、激活参数1.3B。它在一次前向中完成草稿与验证，解码速度最高提升2.1倍。对读者：关注扩散式LLM在低延迟场景的落地，可先用小规模推理任务对比其吞吐与质量。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cloudflare开源Rust推理引擎Infire：prefill比SGLang快44%</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Cloudflare Blog · Cloudflare用Rust构建推理引擎Infire，采用基于RDMA的分离式prefill以提升GPU效率，在Kimi K2.7 Code上prefill最高比SGLang快44%。现以参考实现形式开源并分享经验。对读者：自建推理服务的团队可研究其分离式prefill设计，评估在长上下文场景的收益。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>英伟达公开Nemotron模型背后的开放数据</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · 英伟达在Hugging Face发布文章，介绍支撑Nemotron系列模型的开放数据。对希望复现或微调同类模型的团队而言，数据构成与处理方式往往比权重更关键。对读者：计划做领域微调的可先研究这批开放数据的许可与配比，再决定是否复用。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>orjson曝出未修复严重漏洞，月下载2.27亿次</title>
+      <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Trail of Bits在Python/C JSON解析库orjson中发现严重漏洞，但未能推动维护者发布修复版本。该库在PyPI排名约第155位，月下载量达2.27亿次，常用于处理不可信来源的JSON。建议彻底移除或切换到新的meteorjson分支，并检查依赖树中是否间接引入。对读者：今天就排查依赖，别让一个JSON解析库成为供应链突破口。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore新增持续洞察，追踪Agent反复失败</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AgentCore推出continuous insights能力，从首批被评估的会话开始，把反复出现的失败归组为带稳定ID的命名洞察，帮助判断问题是否被提示词、工具或模型变更修复。对读者：多Agent系统上线后，应把失败聚类纳入日常观测，而不是只盯单次调用成功率。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Databox用AgentCore Memory为AI分析师Genie加上长期记忆</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Databox为其AI分析师Genie接入Amazon Bedrock AgentCore Memory，使每次对话都能延续用户上下文。文章介绍了小团队为何选择托管记忆服务、Genie如何在每轮前加载记忆，以及面向全部用户上线后的效果。对读者：需要跨会话个性化的助手类产品，可对比自建记忆层与托管方案的成本。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub公布5月安全事件复盘：根因、影响与整改</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub完成对2026年5月安全事件的审查，公开了根因、影响范围以及将做出的改变。对依赖GitHub作为代码与CI/CD中枢的团队，这类复盘是检视自身凭据与权限模型的参照。对读者：可对照其整改项检查自家仓库的token权限、审计日志与应急流程。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>用CSS给audio和video做样式：可行边界与技巧</title>
+      <link>https://css-tricks.com/styling-audio-video-css/</link>
+      <guid isPermaLink="true">https://css-tricks.com/styling-audio-video-css/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks文章探讨用CSS为audio与video元素做样式。我们习惯用CSS处理图片，但音视频控件的原生影子DOM让定制更棘手，文章梳理了可用的伪元素与限制。对读者：做自定义播放器前先确认目标浏览器的可定制范围，避免为不可控的原生控件写无效样式。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Nvidia 10-Q 密集披露业务风险：出口合规、中国销售与 neocloud</title>
+      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 梳理 Nvidia 正式 10-Q 文件，称其中充满关于自身业务问题的警告与承认，涉及出口合规、中国销售以及 neocloud 客户困境等多个方面。这份延迟提交的财报文件把此前分散的市场担忧集中摆上台面，也解释了近期算力供应链情绪的波动。对读者：关注 AI 算力相关标的或采购计划时，应把出口管制与下游云厂商财务健康度列为独立风险项跟踪。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Nscale 为 Anthropic 建设的数据中心停工，Nvidia 紧缩传导</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Nscale 表示已暂停一处为 Anthropic 建设的数据中心施工，并将其与 Nvidia 进入「紧缩期」联系起来。这是算力扩张链条上少见的明确停摆信号，说明上游芯片与资本开支的收紧正在向数据中心建设端传导。对读者：依赖第三方算力扩容的团队应尽早确认合同中的交付节点与违约条款，避免把上线计划押在单一供应商的工期上。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Palantir 系团队 Conduct 估值达 13.5 亿美元，押注 AI 编码工具漏掉的场景</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，由 Palantir 前员工创办的 Conduct 估值达到 13.5 亿美元，不到六个月上涨 4.5 倍，投资逻辑是押注 AI 驱动的大型企业软件现代化改造，即 AI 编码工具覆盖不到的部分。这说明资本正从通用编码助手转向存量系统迁移这类高价值、长周期的工程场景。对读者：评估 AI 编码工具时，可区分「新代码生成」与「遗留系统改造」两类需求，后者往往需要不同的工具与交付模式。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Sunflower 获 420 万美元种子轮，用 AI 让收件箱更安静</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Sunflower 完成 420 万美元种子轮融资，其 AI 邮件应用主打个性化收件箱、减少杂乱信息，并帮助用户以自己的语气回复邮件。在 AI 邮件助手赛道已相当拥挤的情况下，它选择以「降低噪音」而非「加速处理」作为差异点。对读者：若考虑引入 AI 邮件工具，优先验证其个性化训练数据的存储与使用条款，避免把通信内容变成不可控的资产。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>解封短信披露 Alice Huang 涉嫌走私 Nvidia 芯片至中国</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · Ars Technica 报道，美国首批 Nvidia 芯片走私指控中解封的短信显示 Alice Huang 涉嫌在其中扮演角色，报道同时指出起诉文件对 Jensen Huang 的失误着墨谨慎。案件把芯片出口管制的执法从企业层面推进到个人层面。对读者：涉及跨境算力与硬件业务的公司应复核出口合规审查流程与员工行为留痕机制。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Claude Duet 结束研究预览，150+ 国家免等待开放</title>
+      <link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 宣布面向工作的主动式 Agent 产品 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 套餐开放，且不再设等待名单，下一步计划进入 EEA、英国和瑞士。这意味着 Claude 的产品形态从对话式助手进一步转向可主动推进任务的 Agent。对读者：若团队已在评估工作流 Agent，可先用现有套餐实测 Duet 的任务边界与权限模型，再决定是否纳入正式流程。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>ChatGPT 新增涉暴力对话干预：警告、终止会话与暂停账号</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 报道，OpenAI 为 ChatGPT 增加针对「持续且令人担忧的暴力兴趣」对话的干预措施，包括自动的会话内警告、结束对话以及暂停用户账号访问；OpenAI 称测试中启用该保护的账号被判定为「可能对他人造成伤害风险」的消息减少了 43%。消息发布前一天，加拿大 Tumbler Ridge 大规模枪击案相关诉讼出现更新文件。对读者：面向 C 端提供对话能力的产品应参考此类分级干预设计，提前定义警告、限流与封禁的触发阈值。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Moonshot 合作，在 ChatGPT 内提前干预暴力相关伤害</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 宣布与 Moonshot 合作强化 ChatGPT 的安全防护，通过会话内警告与临时暂停账号等方式，在暴力相关伤害发生前进行更早的干预。这是同一安全议题下与产品侧干预并行的合作动作，强调把干预点前移。对读者：做社区或对话产品时，可把「早期信号识别 + 轻量干预」作为默认策略，而非只依赖事后封禁。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>上手 Google 新款 AI 眼镜一周：Gemini 有进步，但竞赛远未结束</title>
+      <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 记者佩戴 Warby Parker 与 Gentle Monster 的 Android XR 眼镜一周，体验 Gemini 在导航与本地推荐上的表现，同时指出助手会在对话中不断插话打断。文章认为 Gemini 相比前代有提升，但智能眼镜的竞争远未分出胜负。对读者：评估 XR 或语音优先交互时，应把「打断时机」这类细节纳入体验指标，而不只看识别准确率。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>马自达与 OpenAI 用 Astra 重构汽车设计流程</title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：OpenAI Blog · OpenAI 介绍马自达与其合作，探索用 AI Agent 参与汽车设计，通过仿真测试碰撞部件、改进空气动力学，并为后续研究提供依据。这是 Agent 从文本办公场景走向工程仿真的一个具体案例。对读者：评估 Agent 在工程领域的价值时，重点看它能否接入既有仿真与 CAD 工具链，而非只看对话能力。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 调研 490,074 人：全球最想要更安全的 AI，低收入国家最想要更好的可及性</title>
+      <link>https://institute.anthropic.com/your-thoughts-on-ai</link>
+      <guid isPermaLink="true">https://institute.anthropic.com/your-thoughts-on-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 称 2026 年 10 月共访谈 490,074 人，询问他们希望 AI 做出哪些改变。结果显示全球范围内对 Anthropic 的首要诉求是更安全的 AI，而在低收入国家首要诉求是更好的可及性。这为 AI 产品的区域化策略提供了少见的规模化民意数据。对读者：做全球化产品时，安全与可及性的优先级应随市场收入水平调整，而非一套话术通投。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google AI Ultra 套餐可在 Amp、OpenCode 等编码 Agent 中直接使用 Gemini 4</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 宣布 AI Ultra 订阅用户可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等编码 Agent 中调用 Gemini 4 模型，且无需自备 API Key。这把订阅权益从官方应用扩展到第三方 Agent 生态，降低了多工具切换的成本。对读者：若已订阅 Ultra，可优先在这些 Agent 中对比 Gemini 4 与现有模型的代码任务表现，再决定默认模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>AlphaFold Kinome 用 3D 蛋白结构绘制跨六个物种的细胞信号通路</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google DeepMind · Google DeepMind 发布 AlphaFold Kinome，利用 3D 蛋白结构绘制细胞如何在六个物种之间传递信号，相当于为细胞内部「布线」建立图谱。这是 AlphaFold 从单点结构预测走向系统性通路映射的延伸。对读者：生物与药物研发方向的团队可关注该图谱的开放程度，评估能否用于靶点发现的前期筛选。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cohere 发布 Transcribe 2.0 与 450M Nano 语音识别模型</title>
+      <link>https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Cohere 发布 Transcribe 2.0，这是一个 2B 参数的开源权重语音识别模型，支持词级时间戳与 14 种语言，采用 Apache 2.0 协议；同时推出 450M 的 Nano 版本面向消费设备，在单张 H100 上达到 8120 倍实时速度。大小双版本覆盖了服务端与端侧两类部署需求。对读者：需要本地或端侧语音转写的项目可优先评估 Nano 版本的速度与精度平衡。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MiniMax 开源 MFlashKV：以 HBM 速度从 SSD 服务 KV Cache</title>
+      <link>https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · MiniMax 开源 MFlashKV，这是一个 GPU 驱动的 NVMe 引擎，可从 SSD 提供稀疏注意力所需的 KV Cache。在 MiniMax-M4 的 Agent 轨迹上，它达到与全 HBM 方案相当的吞吐，随后扩展到 53.8K tokens/s。这为长上下文推理降低显存压力提供了新的工程路径。对读者：部署长上下文或 Agent 服务时，可把 KV Cache 分层存储纳入成本优化选项。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Meta 将 C++ 执行引擎 Velox 交给中立治理</title>
+      <link>https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Meta 已将开源 C++ 执行引擎 Velox 贡献给 Linux 基金会，计划成立由 Google、IBM、Microsoft、NVIDIA 和 Uber 支持的 Velox 基金会，治理这一支撑 Presto C++ 与 Apache Gluten 的底层库。执行引擎的中立化有助于降低单一厂商对数据栈底层的影响。对读者：重度使用 Presto 或 Gluten 的团队可关注基金会路线图，评估版本升级节奏的变化。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Cloudflare 开源新版安全审计 skill，可在任意前沿模型上运行</title>
+      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Cloudflare Blog · Cloudflare 发布开源安全审计 skill 的新版本，称其能发现其他开源工具漏掉的缺陷，可运行在任何现代前沿模型上，并基于其大规模找 bug 的经验构建。把安全审计能力封装成可复用的 skill，是 Agent 工具化的一种务实形态。对读者：可将其接入 CI 或代码审查流程做补充扫描，但需自行验证误报率后再决定是否阻断合并。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore payments 支持 Agent 内完成结账</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Amazon Bedrock AgentCore payments 为购物 Agent 带来 Agent 内结账能力，通过一个 API 接入 Stripe、PayPal 与 Amazon Pay，并提供托管式买家审批、签名授权与内置可观测性，使 Agent 能在同一段对话中完成购买。支付授权与可观测性被内置，降低了自建交易链路的合规成本。对读者：设计 Agent 商业化流程时，应把「买家逐笔确认」作为默认交互，而非可选项。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>datasette-llama-server：在 Datasette 内跑本地 Qwen 模型分析数据</title>
+      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Simon Willison 发布 Datasette 新插件 datasette-llama-server，通过 llama.cpp 的 llama-server 子进程提供本地模型服务，再经 Datasette Agent 调用。他演示了用 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB）探索数据、回答问题，甚至用 Datasette Apps 搭建自定义看板，模型下载后可完全离线运行。对读者：有数据不能出内网的分析场景，可参考该组合搭建本地问答与看板原型。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Node 提案：批处理模式或让 HTTP 服务器吞吐翻倍</title>
+      <link>https://nodeweekly.com/issues/651</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/651</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 报道，Matteo Collina 提出一项 PR，为 http.createServer() 增加选项，让原生代码处理 socket 与 HTTP 解析后成批交给 JavaScript，基础基准从 36k req/sec 提升到 83k req/sec；Express 与 Fastify 的测试已在该方案下通过，作者希望最终能默认启用，让整个生态变快。对读者：关注该 PR 的合并与默认开启节奏，提前在自有服务上做压测，评估升级收益与兼容风险。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Anthropic 禁止 Claude 用于可能破解加密的网络安全研究</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · Anthropic 更新使用政策，禁止用户利用 Claude 研究「破解广泛使用密码学的新方法」，涵盖对现行标准算法、后量子替代方案及安全通信协议设计的攻击，限制适用于 Claude Opus 5.5、Fable 5.2 等模型。对读者：安全研究团队需重新审视合规边界，涉及密码分析的课题应提前确认可用工具与授权路径。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>AgentPhone 融资 450 万美元，给 AI Agent 配专属电话号码</title>
+      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · YC 支持的 AgentPhone 完成 450 万美元融资，让 AI Agent 自行注册电话号码并跨多个消息平台通信。对读者：Agent 对外通信的身份与号码管理将成新需求，可关注其在反滥用与号码合规上的方案。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>纽约时报起诉 SpaceX，要求阻止 Grok 实时抓取新闻</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · 纽约时报起诉 SpaceX，要求阻止 Grok 实时抓取新闻内容，并请求销毁所有用其文章训练的 Grok 模型。对读者：内容型产品接入实时检索时需明确授权来源，训练数据溯源与抓取合规将直接影响法律风险。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>美国司法部将 Megaspeed 与英伟达芯片走私案关联</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 美国司法部指控一名中国科技高管代表 Megaspeed 将英伟达 AI 芯片转运至中国，更新后的起诉书建立在针对 Super Micro 联合创始人等人员的联邦案件之上。对读者：涉及高端算力采购的跨境业务需复核出口管制合规链条，避免供应链环节踩线。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Google 全球上线 Gemini Agent，并允许创建专属 Minis 智能体</title>
+      <link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 宣布面向 Workspace 全球推送 Gemini agent，可在 Gmail、文档、日历及 Slack 等连接服务中执行任务，任务在云端运行，可跨设备发起与查看结果；同时开放「Minis」，让个人或团队定制专用小智能体。对读者：企业若已深度使用 Workspace，可先小范围试点 Minis 把重复流程固化，再评估权限与数据边界。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 异步工具上线：Agent 等待工具时不再空转</title>
+      <link>https://claude.com/resources/articles/async-tools</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/async-tools</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 推出 async tools，让 Claude 在工具执行期间继续工作，该能力已在 Messages API 正式可用，并同步支持 Claude Managed Agents。对读者：构建长链路 Agent 时可用异步工具减少串行等待，建议重测端到端时延与并发配额消耗。</description>
+      <category>产品</category>
+    </item>
+  </channel>
+</rss>

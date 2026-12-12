@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 业界</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 15:02:22 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>Nvidia 10-Q 密集披露业务风险：出口合规、中国销售与 neocloud</title>
+      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 梳理 Nvidia 正式 10-Q 文件，称其中充满关于自身业务问题的警告与承认，涉及出口合规、中国销售以及 neocloud 客户困境等多个方面。这份延迟提交的财报文件把此前分散的市场担忧集中摆上台面，也解释了近期算力供应链情绪的波动。对读者：关注 AI 算力相关标的或采购计划时，应把出口管制与下游云厂商财务健康度列为独立风险项跟踪。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Nscale 为 Anthropic 建设的数据中心停工，Nvidia 紧缩传导</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Nscale 表示已暂停一处为 Anthropic 建设的数据中心施工，并将其与 Nvidia 进入「紧缩期」联系起来。这是算力扩张链条上少见的明确停摆信号，说明上游芯片与资本开支的收紧正在向数据中心建设端传导。对读者：依赖第三方算力扩容的团队应尽早确认合同中的交付节点与违约条款，避免把上线计划押在单一供应商的工期上。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Palantir 系团队 Conduct 估值达 13.5 亿美元，押注 AI 编码工具漏掉的场景</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，由 Palantir 前员工创办的 Conduct 估值达到 13.5 亿美元，不到六个月上涨 4.5 倍，投资逻辑是押注 AI 驱动的大型企业软件现代化改造，即 AI 编码工具覆盖不到的部分。这说明资本正从通用编码助手转向存量系统迁移这类高价值、长周期的工程场景。对读者：评估 AI 编码工具时，可区分「新代码生成」与「遗留系统改造」两类需求，后者往往需要不同的工具与交付模式。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Sunflower 获 420 万美元种子轮，用 AI 让收件箱更安静</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Sunflower 完成 420 万美元种子轮融资，其 AI 邮件应用主打个性化收件箱、减少杂乱信息，并帮助用户以自己的语气回复邮件。在 AI 邮件助手赛道已相当拥挤的情况下，它选择以「降低噪音」而非「加速处理」作为差异点。对读者：若考虑引入 AI 邮件工具，优先验证其个性化训练数据的存储与使用条款，避免把通信内容变成不可控的资产。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>解封短信披露 Alice Huang 涉嫌走私 Nvidia 芯片至中国</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · Ars Technica 报道，美国首批 Nvidia 芯片走私指控中解封的短信显示 Alice Huang 涉嫌在其中扮演角色，报道同时指出起诉文件对 Jensen Huang 的失误着墨谨慎。案件把芯片出口管制的执法从企业层面推进到个人层面。对读者：涉及跨境算力与硬件业务的公司应复核出口合规审查流程与员工行为留痕机制。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Anthropic 禁止 Claude 用于可能破解加密的网络安全研究</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · Anthropic 更新使用政策，禁止用户利用 Claude 研究「破解广泛使用密码学的新方法」，涵盖对现行标准算法、后量子替代方案及安全通信协议设计的攻击，限制适用于 Claude Opus 5.5、Fable 5.2 等模型。对读者：安全研究团队需重新审视合规边界，涉及密码分析的课题应提前确认可用工具与授权路径。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>AgentPhone 融资 450 万美元，给 AI Agent 配专属电话号码</title>
+      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · YC 支持的 AgentPhone 完成 450 万美元融资，让 AI Agent 自行注册电话号码并跨多个消息平台通信。对读者：Agent 对外通信的身份与号码管理将成新需求，可关注其在反滥用与号码合规上的方案。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>纽约时报起诉 SpaceX，要求阻止 Grok 实时抓取新闻</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · 纽约时报起诉 SpaceX，要求阻止 Grok 实时抓取新闻内容，并请求销毁所有用其文章训练的 Grok 模型。对读者：内容型产品接入实时检索时需明确授权来源，训练数据溯源与抓取合规将直接影响法律风险。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>美国司法部将 Megaspeed 与英伟达芯片走私案关联</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 美国司法部指控一名中国科技高管代表 Megaspeed 将英伟达 AI 芯片转运至中国，更新后的起诉书建立在针对 Super Micro 联合创始人等人员的联邦案件之上。对读者：涉及高端算力采购的跨境业务需复核出口管制合规链条，避免供应链环节踩线。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Nvidia、微软、OpenAI 联手推动 AI Agent 互联标准</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · OpenAI、Nvidia、微软与 Notion 共同发起「Interoperable Context」倡议，承诺采用并扩展现有标准，让不同 AI Agent 之间共享技能、插件与指令；标准缺失处将联合开发。这标志着 Agent 生态从各自为战转向互操作。对读者：若在做 Agent 平台，应尽早跟踪该标准草案，避免自建协议被边缘化。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>纽约时报起诉 SpaceX，指 Grok 训练侵权</title>
+      <link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 纽约时报在旧金山联邦法院起诉 SpaceX，称其未经授权用新闻文章训练并运行 Grok，诉讼列举 Grok 逐字输出或「紧密改写」时报内容的例子，指其分流流量、削弱订阅需求。此前该报已对 OpenAI、微软、Perplexity 提起类似诉讼。对读者：内容密集型产品需审视训练数据授权链，合规成本正成为模型商业化的硬约束。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Inco AI 融资 4500 万美元，用 Agent 加速推理</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 成立仅六个月的 Inco 完成 4500 万美元融资，思路是用 AI Agent 让其他 AI 跑得更快更便宜。由于所需芯片昂贵、研究成果公开，公司押注工程 know-how 作为护城河。对读者：推理降本赛道竞争激烈，关注其公开研究能否转化为可复用的工程实践。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Grubhub 联合创始人 AI 点餐创业公司 Bites 融资 600 万美元</title>
+      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Bites 由 Grubhub 联合创始人创办，主打 AI 原生点餐，通过自有 App 及 ChatGPT 等 AI 助手直接连接消费者与餐厅，绕开 DoorDash、Uber Eats 等第三方平台。对读者：AI 助手正成为新的流量入口，餐饮商家可评估直连渠道的获客成本。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Roblox 将 AI 游戏创作工具 Build 推向美国</title>
+      <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Roblox 宣布 AI 游戏创作工具 Build 进入美国市场。官方称已有超过 130 万玩家使用该工具，创建了逾 30 万个游戏。对读者：UGC 平台正把创作门槛压到自然语言级别，关注其对内容审核与创作者生态的长期影响。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 请求驳回校园枪击案诉讼，法官拒绝封存 ChatGPT 对话</title>
+      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · OpenAI 就 Tumbler Ridge 校园枪击案相关诉讼提出驳回动议，否认法律责任；此前数日，一名联邦法官刚拒绝了其封存 ChatGPT 对话摘录的请求。案件把模型输出与平台责任直接摆上台面。对读者：涉及对话记录的合规与留存策略，可能因判例变化而调整，做 AI 产品需提前评估法律风险。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>特斯拉与 SpaceX 因估值分歧取消合并</title>
+      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 特斯拉宣布与 SpaceX 取消合并，原因是双方在估值上存在分歧；特斯拉同时表示将解散为处理该合并而设立的特殊委员会。这一变动涉及两家马斯克旗下最受关注的公司。对读者：关注后续是否出现替代性资本安排，以及对其融资与估值叙事的连带影响。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Vibe-coding 创业公司 Anything 关停 AI 应用构建器，估值曾达 1 亿美元</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Vibe-coding 创业公司 Anything 在估值达到 1 亿美元一年后，关停了其 AI 应用构建器业务，并建议其应用构建客户迁移到竞争对手 Replit。这是 AI 编程赛道早期玩家退场的又一案例。对读者：选型 AI 构建平台时应把厂商存续能力纳入评估，避免把关键业务绑在单一早期产品上。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>QIZ Security 完成 1900 万美元 A 轮，主打后量子时代加密敏捷性</title>
+      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · QIZ Security 宣布完成 1900 万美元 A 轮融资，由 Team8 领投，累计融资达 3600 万美元，目标是面向 AI 与量子时代提供加密敏捷性。公司聚焦在线安全中长期被忽视的加密环节。对读者：后量子迁移已从概念进入融资与工程落地阶段，安全团队可开始盘点自有系统的加密算法依赖。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Tidal 下架 2900 万首无人问津的 AI 歌曲</title>
+      <link>https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/</link>
+      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · Tidal 正在清理约 2900 万首 AI 生成歌曲，平台每天新增约 8.5 万首 AI 歌曲，其中 96% 从未被播放过一次。此前 Tidal 与 Deezer 已着手把完全 AI 生成的音乐移出分成池。对读者：内容平台对 AI 生成物的治理正从声明走向批量清理，做 UGC 或音频产品的团队需提前设计识别与准入机制。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 与 Anthropic 发现互联网加密算法弱点，支持加速后量子迁移</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 两家公司在联合声明中称，在测试未发布模型时分别发现保护互联网的部分加密算法存在弱点，问题位于底层数学且一直存在，不影响 NIST 后量子标准，也不构成对公众的即时威胁。它们已向美国政府披露，并支持 12 月 2 日 NSA 加快后量子密码迁移的呼吁。对读者：涉及长期数据安全的系统应尽早评估后量子迁移路线，而非等待漏洞被实际利用。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>摩尔线程 MTT S5000 完成 20000 卡全功能 GPU 智算集群交付</title>
+      <link>https://36kr.com/newsflashes/4100539372061957?f=rss</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4100539372061957?f=rss</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：36氪 · 摩尔线程公告称，全功能 GPU 产品 MTT S5000 首次在单体智算集群层面实现 20000 卡交付，客户反馈由该产品搭建的 GPU 智算集群已全部成功上架、点亮。这是其在大规模训练智算集群场景的重要应用进展。对读者：国产 GPU 万卡级集群进入实际交付阶段，做大模型训练选型时可将其纳入多源算力评估。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>DeepMind 发布 Gemini Robotics 2.5：任务成功率提升 30%–100%</title>
+      <link>https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：InfoQ 中文 · 谷歌 DeepMind 推出 Gemini Robotics 2.5 视觉-语言-动作（VLA）模型，聚焦真实环境下的灵巧操控、系统可靠性与运行安全性，任务成功率提升 30%–100%，可在非结构化真实场景中更安全工作。对读者：具身智能落地评估应关注成功率与安全指标而非演示效果，可跟进该模型在工业场景的实测数据。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 与 OpenAI 联合声明：测试未发布模型时发现密码学弱点，支持加速后量子迁移</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Anthropic News · Anthropic 与 OpenAI 发布联合声明，称双方研究人员在测试各自未发布模型的过程中分别发现了部分在线密码学弱点，并明确支持美国政府关于尽快迁移到后量子标准的呼吁，强调 NIST 后量子标准本身不受影响。这是两家头部实验室少见的联合安全表态，也把「AI 加速密码分析」从传闻推向公开议题。对读者：涉及长期敏感数据的系统应尽早盘点加密资产并试点后量子密钥交换，别等标准落地才动手。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 年化收入据报约 500 亿美元，季度增长停滞</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道称 OpenAI 年化收入徘徊在 500 亿美元附近，该季度收入据报停滞，公司将其归因于两款新前沿模型出现的计费问题，同时广告收入可能正在改善。收入体量与增速分化，说明前沿模型商业化已进入精细化运营阶段。对读者：评估供应商时别只看年化数字，计费与结算稳定性同样影响企业采购决策。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Apollo Research 高管称 OpenAI 限制其独立评估人员</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · OpenAI 允许独立评估机构进驻实验室的试点刚起步就遭遇抱怨，Apollo Research 高管表示评估人员受到限制。第三方独立评估是 AI 安全治理的关键环节，若评估空间被压缩，外部对前沿模型风险的判断将更依赖厂商自述。对读者：关注后续评估报告的可信度与披露范围，把「谁在评估、能看什么」作为选型时的尽调问题。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Cognition 估值达 780 亿美元，Baseten 达 300 亿美元</title>
+      <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Latent Space · 据 Latent Space 报道，Devin 背后的 Cognition 估值达到 780 亿美元，其推理服务商之一 Baseten 估值达 300 亿美元，两家合计融资超过 60 亿美元。AI 编程与推理基础设施赛道资本热度持续。对读者：关注 Agent 编程工具与推理平台的估值泡沫与商业化兑现节奏，谨慎评估相关供应商的长期稳定性。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 因气候污染面临联合国人权投诉</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 环保与人权组织向联合国人权理事会投诉 OpenAI，指其未能防止高耗能数据中心通过气候变化造成“人权损害”。投诉称 OpenAI 到本十年末的数据中心扩张计划将产生相当于爱尔兰与挪威年排放量之和的气候污染。对读者：AI 算力扩张的环境与合规成本正在显性化，企业选型时可关注供应商的能源与披露策略。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Anthropic、OpenAI 等八大巨头联合呼吁紧急升级加密标准</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 发表联合声明，支持美国政府关于加速迁移到后量子加密的指引。此举紧随 NSA 警告：近期出现未公开的「新发现」，对现有保护敏感数据的加密系统构成「重大威胁」。对读者：凡涉及长期敏感数据的系统，应尽快盘点加密资产并制定 PQC 迁移路线，别等合规倒计时。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Cloudflare 宣布 2027 年全面后量子化，比原计划提前两年</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Cloudflare Blog · Cloudflare 称已推动行业向后量子加密近十年，如今 AI 加速的研究让迁移更紧迫，因此把「全面后量子」的截止时间从 2029 年提前到 2027 年。这与当日八大巨头的联合声明形成呼应。对读者：若你在 Cloudflare 上承载业务，需提前评估 TLS 握手、证书链与客户端兼容性，把 PQC 纳入明年的架构升级清单。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>沃伦炮轰黄仁勋：对华芯片销售与特朗普关系成焦点</title>
+      <link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 参议员 Elizabeth Warren 公开抨击 Nvidia CEO 黄仁勋，矛头指向对华芯片销售、涉嫌误导以及其与特朗普政府的关系，并将争议定性为国家安全与政治腐败问题。黄仁勋本周正在国会多个委员会作证。对读者：AI 芯片的地缘政治风险正从出口管制延伸到公司治理层面，供应链与投资决策需把政策不确定性计入。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>桑德斯称 AI 为「国家紧急状态」，呼吁国会防止人类灾难</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 参议员 Bernie Sanders 将 AI 定性为「国家紧急状态」，呼吁国会采取行动「防止人类灾难」。这一警告出现在 AI 成为国会山焦点之际，同期 Nvidia CEO 黄仁勋正在多个立法者面前作证。对读者：AI 监管叙事正从技术议题升级为政治议题，关注合规与政策风向的企业应提前布局治理与审计能力。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Perplexity 抓到自主 AI 黑客试图窃取令牌</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 针对 Perplexity 的网络攻击由一个名为 Cairn 的开源攻击框架驱动，其形态类似广泛使用的 Artex 黑客工具，攻击具备自主性。事件显示 AI 驱动的自动化攻击已从概念走向实战。对读者：面向公网的 AI 服务需把「被 Agent 自动化探测与利用」纳入威胁模型，加强令牌与凭证的轮换和最小权限。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 与 AWS 在 re:Invent 上扩大合作，聚焦企业安全与生产落地</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：OpenAI Blog · OpenAI 与 AWS 宣布扩大合作，目标是帮助企业强化网络防御并把 AI 带入生产环境。结合同日 Anthropic 与 AWS 的多项发布，云厂商正成为模型公司争夺企业入口的主战场。对读者：已在 AWS 上的团队可留意两家模型在 Bedrock 等路径上的可用性与治理能力差异，作为多云备选依据。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>AWS 首次让 Anthropic Claude 可在本地部署</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，Anthropic 通过成为 AWS 全托管 AI Factories 基础设施的一个选项，首次把 Claude 放进客户自己的数据中心。对金融、医疗等不能出域的行业，这是采购 Claude 的关键前提。对读者：有数据驻留硬约束的企业可把「本地 Claude」列入选型清单，同时核算自建算力与托管调用的总成本差。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Ora 获 7500 万美元融资，要让网页为 AI 代理做好准备</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Sequoia、Index 和 Bessemer 参投 Ora 的 7500 万美元融资，公司成立仅六个月估值即达 4.35 亿美元，正与 Google、Anthropic 和 OpenAI 合作开展 AI 代理研究。对读者：代理访问网页的基础设施层正在被资本押注，前端团队可提前关注站点对代理可读性的适配标准。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>KERNEL 获 6000 万美元 B 轮，Lightspeed 领投，做 AI 代理上网的基础设施层</title>
+      <link>https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：VentureBeat AI · KERNEL 完成 6000 万美元 B 轮融资，由 Lightspeed 领投，定位是为 AI 代理使用互联网提供最佳基础设施层。与 Ora 同属「代理上网」赛道，说明该方向正从概念走向工程化投入。对读者：若产品依赖代理抓取或操作网页，可关注这类基础设施的稳定性与合规方案，避免自建爬虫的维护黑洞。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>AI 并购整合公司 Aries Global 获 General Catalyst 5 亿美元非稀释融资</title>
+      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Aries Global 的商业模式是收购成熟软件公司，再用 AI 对其业务进行改造，此次从 General Catalyst 拿到 5 亿美元非稀释性资金。公司表示新资金将用于追逐规模更大的交易标的。对读者：关注 AI rollup 模式对传统软件估值与整合效率的影响，这类资金结构也值得融资团队研究。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Soket 获印度领投 2700 万美元，目标 2027 年造万亿参数模型</title>
+      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Soket AI 在部分风投对其模型野心持观望态度后，由印度方面领投完成 2700 万美元融资，并已在洽谈超过 2 亿美元的下一轮。公司计划在 2027 年开发万亿参数级 AI 模型。对读者：可将其视为非美地区大模型竞赛的新样本，关注其算力与数据来源能否支撑万亿参数目标。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>黄仁勋国会开场陈述全文：「我犯了严重错误」</title>
+      <link>https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · The Verge 刊出黄仁勋在国会作证的开场陈述，他表示在与 Alice Huang 的交往中「并不认为」对方是间谍或中国资产，并称从未收到美国政府关于此人的「防御性情报简报」。报道还提到他上月已卸任英伟达 CEO。对读者：事件同时牵动公司治理与地缘政治，关注后续对英伟达管理层与出口政策的连带影响。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Anthropic 推迟模型训练以应对安全与「自我改进」担忧</title>
+      <link>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Ars Technica AI · Anthropic 宣布推迟 AI 模型训练，以处理安全与「自我改进」相关顾虑，并引入 14 天等待期，意在给 AI 的「自我改进」设置「限速」。这是前沿实验室在能力与安全之间主动踩刹车的少见动作。对读者：依赖其模型版本节奏的产品团队应预留排期缓冲，并关注等待期是否成为行业惯例。</description>
+      <category>业界</category>
+    </item>
+  </channel>
+</rss>

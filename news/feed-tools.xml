@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 开发者工具</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 15:02:22 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>orjson曝出未修复严重漏洞，月下载2.27亿次</title>
+      <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Trail of Bits在Python/C JSON解析库orjson中发现严重漏洞，但未能推动维护者发布修复版本。该库在PyPI排名约第155位，月下载量达2.27亿次，常用于处理不可信来源的JSON。建议彻底移除或切换到新的meteorjson分支，并检查依赖树中是否间接引入。对读者：今天就排查依赖，别让一个JSON解析库成为供应链突破口。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore新增持续洞察，追踪Agent反复失败</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AgentCore推出continuous insights能力，从首批被评估的会话开始，把反复出现的失败归组为带稳定ID的命名洞察，帮助判断问题是否被提示词、工具或模型变更修复。对读者：多Agent系统上线后，应把失败聚类纳入日常观测，而不是只盯单次调用成功率。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Databox用AgentCore Memory为AI分析师Genie加上长期记忆</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Databox为其AI分析师Genie接入Amazon Bedrock AgentCore Memory，使每次对话都能延续用户上下文。文章介绍了小团队为何选择托管记忆服务、Genie如何在每轮前加载记忆，以及面向全部用户上线后的效果。对读者：需要跨会话个性化的助手类产品，可对比自建记忆层与托管方案的成本。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub公布5月安全事件复盘：根因、影响与整改</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub完成对2026年5月安全事件的审查，公开了根因、影响范围以及将做出的改变。对依赖GitHub作为代码与CI/CD中枢的团队，这类复盘是检视自身凭据与权限模型的参照。对读者：可对照其整改项检查自家仓库的token权限、审计日志与应急流程。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore payments 支持 Agent 内完成结账</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Amazon Bedrock AgentCore payments 为购物 Agent 带来 Agent 内结账能力，通过一个 API 接入 Stripe、PayPal 与 Amazon Pay，并提供托管式买家审批、签名授权与内置可观测性，使 Agent 能在同一段对话中完成购买。支付授权与可观测性被内置，降低了自建交易链路的合规成本。对读者：设计 Agent 商业化流程时，应把「买家逐笔确认」作为默认交互，而非可选项。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>datasette-llama-server：在 Datasette 内跑本地 Qwen 模型分析数据</title>
+      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Simon Willison 发布 Datasette 新插件 datasette-llama-server，通过 llama.cpp 的 llama-server 子进程提供本地模型服务，再经 Datasette Agent 调用。他演示了用 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB）探索数据、回答问题，甚至用 Datasette Apps 搭建自定义看板，模型下载后可完全离线运行。对读者：有数据不能出内网的分析场景，可参考该组合搭建本地问答与看板原型。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusion：编码 Agent 排名第一，成本仅三分之一</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub 介绍 Copilot Fusion 会为 Agent 编码任务的每一轮自动选择模型、工作流与推理强度，并在 Artificial Analysis Coding Agent Index 上排名第一，成本约为三分之一。对读者：编码助手选型不应只看单轮能力，动态调度带来的成本优势值得纳入评估。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>LLM CLI 工具：推理展示、OpenAI 端点与 Datasette 集成</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Simon Willison 介绍 LLM CLI 今年两大功能：一是推理支持，可将模型推理 token 以灰字输出到 stderr，并经 Python API 获取；二是 llm openai endpoint 命令，可对接兼容 OpenAI 的端点。对读者：习惯命令行的开发者可用它统一管理多模型调用与日志。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>AgentCore Gateway 统一多服务认证</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Amazon Bedrock AgentCore Gateway 用单一 MCP 端点统一多个后端服务的凭证，提供 3LO、2LO 与 IAM 三种出站认证策略，使 Agent 代码无需直接处理凭证。对读者：多服务 Agent 可将认证收敛到网关层，降低密钥泄露面。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>开源多 Agent 调度平台 Milletcode：把 AI 编程智能体装进同一工作台</title>
+      <link>https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · InfoQ 介绍开源多 Agent 调度平台 Milletcode，以自托管 Web 工作台连接任务分派、过程观察、风险控制与结果验收。文章指出 AI 编程工具已从代码补全进化为能读项目、改文件、跑测试的智能体，研发管理重点随之转移。对读者：多智能体协作的工程化重点在调度与验收，可参考其自托管方案评估落地成本。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Vercel 推出实验性 Board：人类与代码智能体协同任务调度</title>
+      <link>https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Vercel 发布实验性看板 Board，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步。其基于租约机制的任务调度、依赖建模与事件驱动唤醒，为 AI 编程工作流提供基础设施级抽象，支持 CLI/SDK 集成。对读者：多智能体协作可先借鉴租约与依赖建模，而非自建任务队列。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Datasette Agent：用 AI 助手分析 SQLite 数据</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Simon Willison 发布 Datasette Agent 视频介绍，这是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据，并演示了与 Datasette Charts 的集成，包括让 Agent 在图表上添加注释解释数据中的异常缺口。读者可用 GitHub 登录 agent.datasette.io 预览实例试用。对读者：本地数据分析可优先考虑 SQLite + Agent 的轻量组合，减少数据外传风险。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>OpenAI 的 mcpfs 将 MCP 服务器挂载为 Linux FUSE 文件系统</title>
+      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0pQNXJVaXQwSTBYMG1nTEhSYmUyRHpyNGpNQTNfVGJMbEt5ZVhZeFg2YS1xdWcxS1dBRndma3k1cmlwbEJ6N1REOXltTG5raFVWY0kycFowbE5zV2RodGZsR20zWDJqa1dwa1ZqQ3cta2VyZkM0R01iWFZna3lFalF2ekRudHdBbjloZ1gxZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0pQNXJVaXQwSTBYMG1nTEhSYmUyRHpyNGpNQTNfVGJMbEt5ZVhZeFg2YS1xdWcxS1dBRndma3k1cmlwbEJ6N1REOXltTG5raFVWY0kycFowbE5zV2RodGZsR20zWDJqa1dwa1ZqQ3cta2VyZkM0R01iWFZna3lFalF2ekRudHdBbjloZ1gxZw?oc=5</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AI Weekly · AI Weekly 报道，OpenAI 的 mcpfs 项目可将 MCP 服务器挂载为 Linux FUSE 文件系统，使 MCP 提供的资源以文件路径形式被工具和脚本直接访问。这一思路把 Agent 工具接入从 SDK 调用扩展到操作系统层，降低现有命令行工具的改造成本。对读者：已有大量 CLI 工作流的团队可评估用文件系统方式接入 MCP，减少胶水代码。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>微软 Agent Framework 仓库恢复访问，背后是 PyPI 供应链投毒事件</title>
+      <link>https://www.cnblogs.com/edisontalk/p/-/cys-review-on-microsoft-agentframework</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/edisontalk/p/-/cys-review-on-microsoft-agentframework</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：博客园首页 · 博客园复盘文章指出，Microsoft Agent Framework 的 GitHub 仓库重新开放访问并非简单新版本发布，而是一起值得 Agent 开发者警惕的 PyPI 供应链投毒事件。文章提醒依赖安装链路中的包来源与版本锁定风险。对读者：Agent 项目应锁定依赖哈希、启用私有镜像与发布审计，避免安装到被投毒的包。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用</title>
+      <link>https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Anthropic 在 Claude Code 中推出实验性 Code Mode，模型不再逐个串行发起 Bash、读取、编辑等工具调用，而是编写 JavaScript 脚本统一调度，支持并行命令、中间结果传递与输出过滤。该模式需显式启用且不保证向后兼容。对读者：重度使用编码 Agent 的团队可小范围试用，重点观察脚本化调用对可审计性与错误处理的影响。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>AWS 推出 Quick 与 Kiro 使用情况监控数据集</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AWS Quick 提供原生使用数据集，记录谁在使用 Quick 和 Kiro、使用量以及 Agent 工时去向。文章介绍如何设置四个数据集、用自然语言提问、控制读取权限并扩展组织数据。对读者：企业可借此量化 AI 编码工具的实际采用率与 ROI，建议纳入工程效能度量。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Sierra 用 Codex 两天完成三个月工作量</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：OpenAI Blog · OpenAI 客户案例显示，Sierra 使用 Codex 构建并扩展内部 AI 平台，帮助员工查找答案、准备会议与提交代码，官方称其用两天完成了原本三个月的工作。案例的价值不在数字本身，而在于展示了编码 Agent 如何嵌入企业内部平台而非停留在个人补全。对读者：评估编码助手时应看团队级集成与流程改造，而非只比较单文件生成速度。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Strands Evals 优化运行框架：任务成功率从 60% 提升到 99%</title>
+      <link>https://juejin.cn/post/7715046466588508186</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715046466588508186</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金人工智能 · AWS Strands 在 Strands Evals 中加入 harness 优化，在 τ²-bench telecom 上把 Claude Haiku 5.5 的任务成功率从 60% 提升到 99%，同时每项任务的 token 成本下降 16%。对读者：Agent 效果不佳时，先调提示、工具描述与技能配置，往往比换模型更划算。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Astral 的 Python 类型检查器 ty 发布 1.0，OpenAI 已大规模采用</title>
+      <link>https://simonwillison.net/2026/Dec/1/ty/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Astral 的快速 Python 类型检查器 ty 达到 1.0 并推荐用于生产；它已是 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码，内部迁移后中位提速 24 倍、峰值内存下降 73%，并内置对 Django 的支持（需安装 django-types）。对读者：Python 项目可把 ty 纳入 CI 做增量检查，先对比现有 mypy 规则的差异再全量切换。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Varlock 加入 Cloudflare，为环境变量带来结构化校验与安全护栏</title>
+      <link>https://blog.cloudflare.com/varlock-joins-cloudflare/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/varlock-joins-cloudflare/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Cloudflare Blog · Varlock 加入 Cloudflare，把结构化 schema 校验与安全护栏带到环境变量上，双方将共建开放标准，保护本地开发、生产与 AI 工作流中的密钥。对读者：密钥散落在 .env 与 CI 变量里的团队，可关注其开放标准落地，提前规划配置即代码的校验流程。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>头条 · DoorDash 用 MCP 搜索网关把 LLM 搜索成本降低 98%</title>
+      <link>https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：MarkTechPost · DoorDash 的 Decoupled Search Grounding 把网页搜索从模型 API 中解耦，放到共享的 MCP 网关之后。生产环境中其准确率与原生搜索相当，而每千次查询成本从 7.90 美元降至 0.110 美元。对读者：若搜索增强是主要成本项，可参考「搜索外置 + MCP 网关」的架构做一次成本压测。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub Copilot 代码评审内幕：更多智能体，更少盲区</title>
+      <link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
+      <guid isPermaLink="true">https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub 介绍 Copilot 代码评审如何组合多个独立的 AI 评审者，以更少的噪音发现更多缺陷。文章解释了多智能体分工在评审场景中的设计取舍。对读者：在引入 AI 评审时，可优先尝试「多评审者 + 去重聚合」策略，并用历史缺陷集验证召回率。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Simon Willison 谈「编码已被解决」之后：经验工程师的价值在哪</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Simon Willison 在 Lenny&apos;s Podcast 中回顾过去十二个月编码 Agent 普及带来的变化，并回应「是否还需要资深工程师」：判断什么值得做、理解可行性与权衡的能力依然稀缺。对读者：团队引入编码 Agent 后，应把人力重心从写代码转向方案判断与评审。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>sqlite-utils 4.2.2 发布：一次规模不小的缺陷修复版本</title>
+      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/sqlite-utils/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · Python 操作 SQLite 的 CLI 工具与库 sqlite-utils 发布 4.2.2，为一次规模较大的 bugfix 版本，包含多位社区贡献者的修复。对读者：依赖该工具的数据管道建议升级并回归验证脚本行为。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>用 Chrome DevTools MCP 让 AI 自己开浏览器查 bug</title>
+      <link>https://juejin.cn/post/7713201438893948969</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7713201438893948969</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金人工智能 · 文章实测 Chrome DevTools MCP，让 AI 直接打开 Chrome 查看控制台、抓取网络请求并运行 Lighthouse，以三个真实案例演示替代「截图贴报错」的调试方式。MCP 作为让 AI 调用外部工具的统一接口，使 Agent 能自行获取浏览器侧证据。对读者：前端调试工作流可优先接入该 MCP，减少人肉转述报错的往返。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>开源工具 ccish：给 Antigravity CLI 套上 Claude Code 界面</title>
+      <link>https://juejin.cn/post/7713195892995637258</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7713195892995637258</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金人工智能 · 开源命令行工具 ccish 通过 Agent Client Protocol（ACP）启动 Google Antigravity CLI（agy），再用 Claude Code 的终端界面渲染整个会话，agent 与模型不变，只替换界面与按键。作者介绍了协议归一化、界面实测与分层测试的做法。对读者：习惯 Claude Code 交互的团队可借此低成本试用 Gemini 系终端 Agent。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Datadog 为 AI 智能体可观测性加入生产环境在线实验</title>
+      <link>https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Datadog 在其 Agent Observability 平台新增 Online Experiments 能力，支持基于真实生产流量对比 AI 智能体的不同版本，并将延迟、token 消耗、错误数与评估得分联动分析，弥补离线评估数据集难以覆盖的用户工作流变化。对读者：Agent 上线后应把线上 A/B 实验纳入常规流程，而非只依赖离线评测。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>datasette-charts 0.4a0 发布：插件钩子更顺手，新增教程与图库网站</title>
+      <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-charts/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Simon Willison · datasette-charts 0.4a0 让其他插件可定义新图表类型的钩子真正可用，作者用 Claude Opus 5.5 写实验插件验证后修复了多处设计摩擦点，使扩展图表插件更符合人体工学；同时上线 charts.datasette.io，包含插件作者教程与核心图表图库。对读者：做数据看板或插件化图表时，可参考其钩子设计与文档组织方式。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Agent Harness 也有 benchmark：评分榜与评测工作台现状梳理</title>
+      <link>https://juejin.cn/post/7712786049819377664</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7712786049819377664</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金人工智能 · 文章指出模型有各类 benchmark，harness 同样需要评测，梳理了给 harness 打分的几类 bench、当前可用的评分榜，以及把评测流程产品化的 workbench。对读者：选型 Agent 平台时，除了看模型跑分，也应要求供应商给出 harness 层面的可复现评测。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>JioHotstar实测六种方案：给编码Agent加知识库反而更费Token</title>
+      <link>https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · JioHotstar对AI编码智能体的六种代码库理解方案做了基准测试，结论是结构化搜索在目标明确的任务中表现稳健，语义检索更适合需求模糊的场景；增加检索层并不必然提升准确率或降低Token消耗，Sourcebot在高难度任务中优于基线且成本更低，文件系统工具依然能打。对读者：别默认「上RAG就更好」，先用自己仓库的真实任务做A/B，再决定是否引入检索层。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 干活，通缉星级就亮</title>
+      <link>https://juejin.cn/post/7712756337687871514</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7712756337687871514</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：掘金前端 · 开发者给 DeepSeek Harness 做了 GTA VI 主题插件，通缉星级随 Agent 状态亮起，右栏提供实时会话仪表盘，还有会累的桌面宠物，项目以 MIT 协议开源。对读者：Agent 运行状态的可视化可以显著降低调试成本，这类主题插件也是不错的交互参考。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Uber 开源思路：对 AI 智能体做全生命周期行为治理</title>
+      <link>https://www.infoq.cn/article/xA3g2i0VtTZIOVePMedY?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/xA3g2i0VtTZIOVePMedY?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Uber 工程团队指出传统身份与 API 管控难以防护会动态解析外部内容、执行真实操作的 AI 智能体，为此自研框架，结合用户请求、智能体目标、权限与交互上下文校验行为合规，覆盖注册准入、运行时评估与持续保障。对读者：构建可执行操作的 Agent 平台时，可参考其分层鉴权思路，把提示注入与目标劫持纳入运行时防护而非仅靠提示词约束。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Snowflake CoCo 进化：数据开发进入 Agent 自主执行</title>
+      <link>https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Snowflake CoCo 最新更新允许团队把复杂任务交给自主运行的云端智能体，即使用户离开，智能体也能在安全沙箱与企业治理框架下持续工作，并集成子智能体、实时预览与原生 Git 操作。对读者：数据平台选型时可把「无人值守任务」的治理与审计能力作为硬指标，而非只看 Agent 能否跑通演示。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Anthropic 将 Messages API 从 Python 迁移到 Rust</title>
+      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Anthropic Engineering · Anthropic 工程团队详述了把 Messages API 从 Python 迁移到 Rust 的过程：用现有 Python 版 API 作为新 Rust 版的验证基准，并组织多组 Claude Agent 自动比对、定位并修复两版之间的行为差异。文章重点讲了验证循环的设计与未来规划。对读者：大规模重写时「旧实现即测试预言」是可行策略，Agent 辅助的差异排查值得纳入迁移工具箱。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Cloudflare 推出面向 Agent 的搜索：一个开关让站点可被 AI 检索</title>
+      <link>https://blog.cloudflare.com/search-for-agents/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/search-for-agents/</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Cloudflare Blog · Cloudflare 发布 Search for Agents，只需打开一个开关即可让站点对 AI Agent 可搜索，包含自动内容索引、可发现的搜索 API，以及原生 HTTP QUERY 支持。这延续了其让网站主动适配 Agent 流量的思路。对读者：若希望自家内容被 Agent 正确引用而非误读，可尽早评估该开关与索引策略。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Anthropic 推出 Claude Ship，Agent 可评审、修复并批准代码变更</title>
+      <link>https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：TechCrunch AI · Anthropic 发布 Claude Ship，打包 Code Review、PR Steward 与 Claude Approvals，让 Agent 评审、修复并批准 GitHub PR。Code Review 已正式可用，另两个 Agent 面向 Team 与 Enterprise 公测。对读者：AI 生成代码堆积时，可先用 PR Steward 接管失败 CI 与合并冲突等例行工作。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>iFood 如何在 1.5 万个仓库中规模化编码 Agent</title>
+      <link>https://openai.com/business/customer-stories/ifood</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/ifood</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：OpenAI Blog · iFood 在 15000 个代码仓库中部署编码 Agent，平台完成超过 25000 次运行，平均每次推理成本 0.04 美元，通过安全流程修复的漏洞数量翻倍以上。这给出了大规模 Agent 工程的成本与收益样本。对读者：规划编码 Agent 落地时，可参考其按仓库粒度治理与按运行计成本的思路。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>什么样的 ChatGPT 应用才算好应用</title>
+      <link>https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</link>
+      <guid isPermaLink="true">https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：OpenAI Developer · OpenAI 开发者博客讨论如何构建让对话更有效的 ChatGPT 应用能力，强调围绕对话场景设计功能而非简单移植现有界面。这为应用开发者提供了产品化指引。对读者：计划上架 ChatGPT 应用的团队可据此检查功能是否真正改善对话体验。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Amazon Bedrock 推出 Trusted Access API，首批接入 Claude 企业保障</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Amazon Bedrock 上线可信访问计划 API，统一发现、申请与注册模型供应商计划。首批公测的是 Anthropic 的 Enterprise Frontier Safeguards 与 Enterprise Data Controls，用于 Claude Fable 模型的数据控制。对读者：企业采购 Claude 时可先通过该 API 完成合规登记，减少逐项对接成本。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Agent 集群需要的不只是一块消息板</title>
+      <link>https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Stack Overflow Blog · Stack Overflow 博客指出，Agent 集群本质上是分布式系统问题，仅靠消息板无法解决一致性、协调与故障恢复。文章呼吁用分布式系统的成熟方法来设计多 Agent 协作。对读者：构建多 Agent 系统时，应优先考虑状态管理、幂等与可观测性，而非只加消息通道。</description>
+      <category>开发者工具</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 前端</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 15:02:22 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>用CSS给audio和video做样式：可行边界与技巧</title>
+      <link>https://css-tricks.com/styling-audio-video-css/</link>
+      <guid isPermaLink="true">https://css-tricks.com/styling-audio-video-css/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks文章探讨用CSS为audio与video元素做样式。我们习惯用CSS处理图片，但音视频控件的原生影子DOM让定制更棘手，文章梳理了可用的伪元素与限制。对读者：做自定义播放器前先确认目标浏览器的可定制范围，避免为不可控的原生控件写无效样式。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Node 提案：批处理模式或让 HTTP 服务器吞吐翻倍</title>
+      <link>https://nodeweekly.com/issues/651</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/651</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 报道，Matteo Collina 提出一项 PR，为 http.createServer() 增加选项，让原生代码处理 socket 与 HTTP 解析后成批交给 JavaScript，基础基准从 36k req/sec 提升到 83k req/sec；Express 与 Fastify 的测试已在该方案下通过，作者希望最终能默认启用，让整个生态变快。对读者：关注该 PR 的合并与默认开启节奏，提前在自有服务上做压测，评估升级收益与兼容风险。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Chrome 2026 年落地的 33 项 CSS 与 UI 特性</title>
+      <link>https://frontendfoc.us/issues/770</link>
+      <guid isPermaLink="true">https://frontendfoc.us/issues/770</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Frontend Focus · Frontend Focus 汇总 Chrome 年度 CSS 回顾，超过 30 项特性分五类讲解，含随滚动位置触发的 Scroll-Triggered Animations、支持 transform 的锚点定位等，并附代码与演示。对读者：可对照清单排查项目中可删除的 JS 补丁，优先在渐进增强场景试用新特性。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>发布后用户仍看旧页面：一份 HTML 在四处各存一份</title>
+      <link>https://juejin.cn/post/7716914871887937555</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7716914871887937555</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 一篇复盘文章指出同一份 index.html 可能同时存在于 Service Worker、浏览器磁盘缓存、CDN 与源站，导致上线后用户仍看到旧版本，文中给出六个别扭反例、四套解法与一张选型表。对读者：排查「发布了没生效」应先看响应头与缓存层，再决定用版本化文件名还是缓存策略收敛。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>ESLint 为何不用 Rust 重写</title>
+      <link>https://javascriptweekly.com/issues/814</link>
+      <guid isPermaLink="true">https://javascriptweekly.com/issues/814</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：JavaScript Weekly · ESLint 创始人回应多年来的疑问：插件生态、志愿者团队等因素比语言性能更重要；同时公布现代化计划，包括内置 TypeScript 支持、异步核心与跨文件规则。对读者：评估工具链迁移时应把生态与维护成本放在性能之前。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>音视频元素也支持 loading=&amp;quot;lazy&amp;quot; 懒加载</title>
+      <link>https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/</link>
+      <guid isPermaLink="true">https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：张鑫旭 · 继 img 之后，video 与 audio 元素同样支持 loading=&quot;lazy&quot;，语法一致，设置后即可延迟加载。对读者：含大量媒体内容的页面可直接启用该属性，减少首屏带宽与解码开销。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 CSS random() 生成随机形状</title>
+      <link>https://css-tricks.com/random-css-shapes/</link>
+      <guid isPermaLink="true">https://css-tricks.com/random-css-shapes/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 介绍新增的 CSS random() 函数，并手把手演示如何借助它生成随机形状。文章属于 CSS Shapes 系列，展示了该函数在图形生成上的实际用法。对读者：random() 为纯 CSS 的视觉变化提供了新手段，可在装饰性图形与动效中先行试用。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Electron 里最贵的假设：渲染层是可信的</title>
+      <link>https://juejin.cn/post/7716490579140476978</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7716490579140476978</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章指出 Electron 把浏览器塞进进程后渲染层不再可信，而「每个 ipcMain 通道都记得校验」的约定只要漏一个就等于没做。文中给出三个具体做法：注册时包裹全通道、三层来源判定、反向推送通道白名单，并讨论 safeStorage 换签名后密钥必然失效时的设计。对读者：Electron 安全应做成默认拦截而非逐处约定，可据此重构 IPC 层。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Lupine.js 实现 Native 5 端：一套 TS + Signals 代码覆盖 iOS/Android/macOS/Windows/Web</title>
+      <link>https://juejin.cn/post/7715642495338790962</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715642495338790962</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · Lupine.js 1.x 重构后宣称同一份 TypeScript + Signals 代码可覆盖 iOS、Android、macOS、Windows 原生控件与 SSR 网页，无 WebView 和虚拟 DOM，发布包 4–6 MB。其设计哲学从浏览器延伸到全平台，强调极小体积与零黑盒魔法。对读者：跨端方案选型可关注其原生控件绑定方式与包体积，但需验证生态成熟度再用于生产。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Microsoft Edge 将调整后量子证书支持</title>
+      <link>https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/</link>
+      <guid isPermaLink="true">https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Microsoft Edge Dev · Microsoft Edge 博客发文称，受包括美国国家安全局相关进展在内的近期动态影响，Edge 将推进后量子证书相关变更。浏览器作为 TLS 信任链的终端，其证书策略调整会直接传导到站点运维与证书采购。对读者：负责 HTTPS 与证书管理的团队应跟进 Edge 的时间表，提前测试后量子证书链的兼容性。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>昵称限 20 字却超长：一个「字」在系统里有四种长度</title>
+      <link>https://juejin.cn/post/7715389914154975275</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715389914154975275</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章用一个 emoji 昵称被多处校验打回的真实案例，拆解「长度」在用户感知、JavaScript 字符串单元、Java length() 与 MySQL utf8mb4 字节之间的四种口径，并给出从 maxlength 到数据库字段的六组反例与四套解法。对读者：涉及昵称、评论等用户输入的功能，应统一按字素簇计数并在前后端与库表三层对齐校验规则。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 pica 在 Node 端对比 7 种缩放方式，量化摩尔纹与边缘光晕</title>
+      <link>https://juejin.cn/post/7715488465345495081</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715488465345495081</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 针对首饰、织物等细纹商品图缩到 800×800 出现摩尔纹的问题，作者用 pica 在 Node 环境对比 7 种缩放方式，量化假条纹与边缘光晕：逐点取样不衰减，lanczos3 压到 0.7，默认与 unsharp 存在边缘过冲。对读者：电商图片处理管线可据此调整缩放核与锐化参数，别让默认配置毁掉细纹理商品图。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Next.js 16.5 发布：构建更快，缓存可跨部署存活</title>
+      <link>https://react.statuscode.com/issues/500</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/500</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · Next.js 16.5 中 Turbopack 冷编译速度最高提升 4 倍且内存占用更低，符合条件的 &apos;use cache: remote&apos; 条目可跨部署保留。还提供可选的 DevTools 时间线用于调试慢请求，并实验性支持用 Go 编写路由处理器。对读者：升级可显著改善构建体验，但需注意 12 月 15 日将发布修复 8 个高危问题的补丁，建议及时跟进。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>CSS text-overflow 支持自定义字符串截断</title>
+      <link>https://css-tricks.com/css-text-overflow-strings/</link>
+      <guid isPermaLink="true">https://css-tricks.com/css-text-overflow-strings/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 介绍 text-overflow 接受字符串值的用法：除 ellipsis 外，可指定任意字符串替换行末被截断的字符。这为多语言和品牌化截断提示提供了更灵活的控制。对读者：在需要本地化省略号或自定义截断标记时，可直接使用字符串值，减少 JS 截断逻辑。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>为什么 Node 的事件循环监控会漏掉 3 秒卡顿</title>
+      <link>https://nodeweekly.com/issues/650</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/650</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 第 650 期讨论了事件循环监控为何可能漏报长达 3 秒的停顿，并提到 NestJS 新增 node:http 适配器，可带来最高约 50% 的每秒请求数提升，并将在 Nest 13 成为默认。对读者：线上卡顿排查不能只依赖事件循环延迟指标，需结合长任务与 GC 观测。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 Three.js 与 TSL 构建程序化有机纹理着色器</title>
+      <link>https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Codrops · Codrops 拆解了 Propagande 作品集背后的墨水着色器如何在 WebGPU 上用 TSL 实现，从漂移的 Voronoi 形状到排线、颗粒与渐变贴图。对读者：想在 WebGPU 上做程序化材质的前端开发者，可把这套 TSL 写法作为起点。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Rspack 源码解析：SubresourceIntegrityPlugin 如何跨四个插件协作生成 integrity</title>
+      <link>https://juejin.cn/post/7714718621201694770</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7714718621201694770</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 该文进入 crates/rspack_plugin_sri，重点分析它如何同时 tap RealContentHashPlugin、RuntimePlugin、HtmlRspackPlugin 等插件的 Hook，完成「算 hash → 写 runtime → 注入」的流程。对读者：需要自定义构建产物完整性校验的团队，可据此理解 Rspack 插件协作的时序。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>CSS timeline-scope：一次滚动驱动多个轮播</title>
+      <link>https://css-tricks.com/css-timeline-scope-multiple-carousels/</link>
+      <guid isPermaLink="true">https://css-tricks.com/css-timeline-scope-multiple-carousels/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 介绍 timeline-scope：当元素跟踪滚动或视图时间线时，该时间线可驱动其父元素下任意子元素的动画，因为它们都在作用域内，从而实现「一次滚动、多个元素联动」。对读者：做滚动驱动动画与多轮播联动时，可用 timeline-scope 替代 JS 同步逻辑，先确认目标浏览器支持度。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>实测 5 种关页上报：unload 与同步 XHR 两种老写法一条都没发出去</title>
+      <link>https://juejin.cn/post/7713751446173777935</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7713751446173777935</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者在 Chrome 158 实测 5 种关页上报方式：Chrome 155 已于 10 月 16 日默认不再触发 unload，依赖 unload 时机与同步 XHR 的两种老写法一条数据都没到达服务端，图片 GET 在弱网下也会丢，且 64KB 配额由多条请求共享。对读者：埋点 SDK 应迁移到 fetch + keepalive 或 sendBeacon，并做弱网与配额验证。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Electron 实战：多 WebView 桌面端空载内存从 500MB 压到 163MB</title>
+      <link>https://juejin.cn/post/7713443332769005622</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7713443332769005622</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者在本地 AI 桌面端中实测，将多 WebView 的 Electron 应用空载内存从 480–550MB 压到 163.3MB，主进程打包产物 main.cjs 从 483KB 缩减 39%，手段包括延迟挂载、10 分钟休眠 Hook 与 esbuild 瘦身。对读者：多视图 Electron 应用可优先做「延迟挂载 + 空闲休眠」，收益通常大于逐处微优化。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Qwik 2.0 RC：弃用 HTML 注释标记，交互 JS 从 59KB 降至 9KB</title>
+      <link>https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Qwik 2.0 候选版重写服务端渲染 HTML 中可恢复状态的编码方式，移除 HTML 注释标记，改用文档末尾的压缩块存储状态与虚拟节点，并引入实验性乱序流式传输。性能测试显示较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB，降幅 85%。对读者：重度 SSR 项目可评估升级，但乱序流式仍属实验特性，需先做兼容性验证。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 light-dark() 而不被坑：用户与渲染层面的注意事项</title>
+      <link>https://css-tricks.com/using-light-dark-without-getting-caught-out/</link>
+      <guid isPermaLink="true">https://css-tricks.com/using-light-dark-without-getting-caught-out/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · Martin Underhill 撰文分析 CSS light-dark() 在用户偏好与渲染层面的潜在陷阱，提醒重度依赖该函数时需考虑主题切换、渲染时机与可访问性等细节，作者也借此反思了自己站点上的选择。对读者：上 light-dark() 前先梳理主题继承链，避免在嵌套组件里出现意外的明暗反转。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>npm 提示成功，node_modules 为何还占 370M？</title>
+      <link>https://juejin.cn/post/7712789342612029481</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7712789342612029481</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章指出在带沙箱批量删除保护的受管环境里，npm 的「up to date」与退出码 0 并不可信，它可能把依赖改名成隐藏目录假装删干净，磁盘一个字节都没少，真正判断只靠一条 ls -a 命令。对读者：在受管 CI 或容器里清理依赖时，别只看 npm 输出，务必用 ls -a 核对隐藏目录。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>企业级 npm 私服安全治理：依赖瘦身、dist-tags 陷阱与元数据修复</title>
+      <link>https://www.cnblogs.com/emiyazero/p/23814514</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/emiyazero/p/23814514</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：博客园首页 · 文章复盘企业切断公网直连、实施私服隔离与审批准入后的治理实践，用生产构建主机的 package-lock.json 对代理缓存库瘦身，却在纯离线化首日遭遇 CI 大面积崩溃，并揭开 dist-tags 与元数据层面的隐蔽问题。对读者：私服治理要把元数据一致性纳入验收，别只盯着包体积。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>切个 Tab 接口全串号：用 AsyncLocalStorage 根治异步上下文丢失</title>
+      <link>https://juejin.cn/post/7712884341616984118</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7712884341616984118</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章剖析异步世界里「当前是谁、属于谁」这类上下文容易丢失的问题，普通变量要么读不到要么被并发覆盖，作者用 Node 的 AsyncLocalStorage 统一承载请求上下文，解决切换 Tab 后接口串号。对读者：多租户或并发请求场景下，优先用 ALS 管理上下文，而不是层层透传参数。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>watchEffect 为什么会执行两次？</title>
+      <link>https://juejin.cn/post/7713026096594911283</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7713026096594911283</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章解释 Vue 中 watchEffect 执行两次通常不是异常：它在创建时会立即运行一次以收集响应式依赖，之后依赖变化时再执行；这与 watch 默认不立即执行、需显式设置 immediate: true 不同。示例中依赖 route.query.type 的场景尤其容易触发。对读者：排查重复请求时先确认是否由 watchEffect 的立即执行特性导致，再考虑加防抖或改用 watch。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Ricky Hanlon离开Meta，但仍留在React</title>
+      <link>https://react.statuscode.com/issues/499</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/499</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · React Status第499期报道，Ricky Hanlon在帮助React「从每周400万次下载增长到2.5亿次」之后离开Meta，并指出React核心团队大部分人已离开Meta。他将继续参与React开发，加上React今年成立了自己的基金会，这更像一个时代的结束而非项目转向。同期还包括TanStack Query v6路线图、Expo的非React应用框架等。对读者：React的治理正从单一公司主导转向基金会模式，长期项目可关注基金会章程与发布节奏的变化。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>第一次用AI + Figma MCP开发网页的小结</title>
+      <link>https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/</link>
+      <guid isPermaLink="true">https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/</guid>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：张鑫旭 · 张鑫旭记录了第一次直接用AI读Figma设计稿生成网页的实践：紧急活动需求下午到、后天上线，需同时支持移动端与桌面端，项目里的.mcp.json已有同事配置好figma，CodeBuddy自动识别。结论是效率确实提升很多倍，但仍有不足。对读者：设计稿转代码的MCP链路已可用于赶工期场景，但要预留人工校对环节，尤其是响应式与细节还原。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Pages Data SDK 上线：前端页面不建后端也能读写云端数据</title>
+      <link>https://www.infoq.cn/article/WXXMTPHLTH0bKV3rc35g?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/WXXMTPHLTH0bKV3rc35g?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Pages Data SDK 让 Web 页面应用可直接创建、查询、更新和删除云端数据，无需额外搭建后端服务与数据库，支持跨设备个人数据同步与多租户隔离的团队共享，数据凭证不暴露于前端。对读者：做轻量工具或 AI 原生小应用时可用它省掉后端，但需先确认权限模型与配额限制是否匹配业务增长。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Node.js 的 node:sqlite 标记为稳定</title>
+      <link>https://nodeweekly.com/issues/649</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/649</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 第 649 期报道 node:sqlite 已标记为稳定，同时提醒注意 vendored 依赖可能让 npm audit 失真：对全新 Next.js 应用跑 npm audit 可能显示零漏洞，但单独审计其打包依赖则是另一回事。对读者：把 SQLite 纳入 Node 内置能力后，本地与边缘场景可减少原生依赖；同时应补做依赖级审计，别把框架自带的审计结果当作安全结论。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>写了 12 个 AI Skill，三个月后 8 个在吃空饷</title>
+      <link>https://juejin.cn/post/7712307777096007720</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7712307777096007720</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者三个月写了 12 个 AI Skill，按最后改动时间盘点只剩 4 个存活，死因集中在没有真值、触发靠人记、维护成本高于收益，并给出盘点脚本与 5 条裁撤标准。对读者：给团队自建 Skill 建立「最后改动时间 + 使用频次」的定期盘点机制，比不断新增更能控制维护负担。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Ladybird 浏览器发布首个 alpha 版本</title>
+      <link>https://simonwillison.net/2026/Nov/23/ladybird/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/23/ladybird/</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Simon Willison · Ladybird 发布首个 alpha，可安装试用。该项目自研 HTML 解析、CSS 引擎、布局、JavaScript 乃至 WebAssembly，仅复用 HarfBuzz、Skia、ffmpeg 与 SQLite 等少数外部组件。对读者：关注独立浏览器引擎的开发者可下载体验，并留意其对 Web 标准的覆盖进度。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Simon Willison整理select元素样式样本页</title>
+      <link>https://simonwillison.net/2026/Nov/22/select-styling/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/22/select-styling/</guid>
+      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Simon Willison · Simon Willison因不满HTML select在不同浏览器默认样式差异（尤其Chrome），用Claude Fable 5.2生成了一个展示select各种可样式化方式的页面，并给出自己偏好的CSS方案：appearance:none配合自定义内边距与边框。对读者：跨浏览器表单一致性仍需手写样式兜底，可直接参考其方案减少各端截图比对成本。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>SVG 里的动画到底谁在播：三套机制、周期读取与逐帧验证</title>
+      <link>https://juejin.cn/post/7710905800151744562</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710905800151744562</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者导出 SVG 后以为静态文件不会动，在 Chrome 中却发现动画在播。文章讲清 SVG 动画的三套机制，从 begin/dur 读出周期，用无头浏览器逐帧合成 GIF 验证，并给出选型建议。对读者：处理设计导出的 SVG 时应先确认动画来源，避免在性能敏感页面引入不可控的 SMIL 动画。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Web 到 HarmonyOS：Vite 产物打包为 HAP / HAR / HSP</title>
+      <link>https://juejin.cn/post/7710487771852439586</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710487771852439586</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章从 Vue 工程 npm run build 产出的 dist 讲起，说明鸿蒙上架前如何把入口页、按路由拆分的 js 与公共 chunk 映射为 HAP、HAR、HSP 三类产物。内容覆盖打包结构与上架前的工程准备。对读者：已有 Web 技术栈的团队进入鸿蒙生态时，可先按此梳理产物边界，再决定模块拆分策略。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>被 pnpm 坑过后彻底搞懂硬链接与软链接</title>
+      <link>https://juejin.cn/post/7710655615206621210</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710655615206621210</guid>
+      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章从文件系统目录项、Inode 与数据块的分离机制切入，剖析硬链接与软链接的核心差异，解释 pnpm 如何借此实现空间共享与依赖隔离，并总结 React Native、Electron 等场景下的注意事项。对读者：遇到依赖解析异常时，先判断是符号链接指向问题还是硬链接共享问题，再动 node_modules。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Cloudflare 收购 Astro：前端框架之战底层逻辑变了</title>
+      <link>https://juejin.cn/post/7710412551133790246</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710412551133790246</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · Cloudflare 官宣收购 Astro，文章认为这不是普通技术并购，而是用服务端优先的内容框架补齐边缘计算入口，与 Vercel+Next.js 争夺开发者生态。对读者：前端框架选型需关注托管平台与框架的绑定关系，评估迁移与锁定风险。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Vite 曝 CVSS 9.1 漏洞：npm run dev --host 有风险</title>
+      <link>https://juejin.cn/post/7710210162956238874</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7710210162956238874</guid>
+      <pubDate>Sat, 21 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · Vite 新披露 CVSS 9.1 漏洞：使用 --host 暴露的 dev server 会把 URL 参数拼进生成的模块代码，导致注入执行。作者在 7.3.7 复现，7.3.8 修复后失效。对读者：尽快升级 Vite 至 7.3.8 及以上，避免在不可信网络暴露 dev server。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>React Status：Next.js为何安全公告频发，React Flow 13发布</title>
+      <link>https://react.statuscode.com/issues/498</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/498</guid>
+      <pubDate>Fri, 20 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · 本期React Status聚焦Next.js安全公告频发的原因，同时报道React Flow 13发布——这是该节点编辑器库两年来的首个大版本，新增useNode等hook以减少大型流程图重渲染，并提供迁移指南；Vue Flow已加入xyflow家族。对读者：使用Next.js的项目应建立安全公告订阅与快速升级流程，节点编辑器类产品可评估React Flow 13的渲染收益。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>CSS scroll-state() 查询</title>
+      <link>https://css-tricks.com/almanac/functions/s/scroll-state/</link>
+      <guid isPermaLink="true">https://css-tricks.com/almanac/functions/s/scroll-state/</guid>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 介绍 scroll-state() 查询：它允许根据滚动行为切换所用 CSS，与「边刷边焦虑」的状态无关。对读者：滚动驱动的 UI 效果可少写 JS 监听，建议在目标浏览器支持度确认后用于吸顶、进度提示等场景。</description>
+      <category>前端</category>
+    </item>
+  </channel>
+</rss>
