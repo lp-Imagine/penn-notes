@@ -1,49 +1,52 @@
 {
-  "at": "2026-12-12T23:03:02.208Z",
+  "at": "2026-12-13T23:02:41.092Z",
   "type": "daily",
-  "date": "2026-12-12",
-  "candidates": 111,
+  "date": "2026-12-13",
+  "candidates": 92,
   "search": {
-    "ok": true,
-    "queries": 22,
+    "ok": false,
+    "queries": 19,
     "totalQueries": 22,
     "items": 24,
-    "failures": []
-  },
-  "editorial": 20,
-  "sections": {
-    "业界": 5,
-    "产品": 5,
-    "模型": 2,
-    "开源": 3,
-    "开发者工具": 4,
-    "前端": 1
-  },
-  "rss": {
-    "ok": 64,
-    "failed": 4,
     "failures": [
       {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
-        "error": "Status code 502"
+        "query": "大模型融资",
+        "error": "Status 429"
       },
+      {
+        "query": "AI regulation",
+        "error": "Status 429"
+      },
+      {
+        "query": "推理模型",
+        "error": "Status 429"
+      }
+    ]
+  },
+  "editorial": 16,
+  "sections": {
+    "业界": 3,
+    "产品": 2,
+    "模型": 5,
+    "开源": 0,
+    "开发者工具": 4,
+    "前端": 2
+  },
+  "rss": {
+    "ok": 66,
+    "failed": 2,
+    "failures": [
       {
         "id": "hn-mcp",
         "name": "Hacker News MCP",
         "error": "Status code 502"
       },
       {
-        "id": "quantumbit",
-        "name": "量子位",
-        "error": "fetch failed"
-      },
-      {
-        "id": "geekpark",
-        "name": "极客公园",
-        "error": "fetch failed"
+        "id": "hn-ai-agent",
+        "name": "Hacker News AI Agent",
+        "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-12.md"
+  "output": "news/2026-12/ai-news-2026-12-13.md"
 }
