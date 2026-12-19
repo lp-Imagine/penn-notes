@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 产品</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:02 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>头条 · Anthropic 悬赏最高 1 亿美元，请科学家验证 Claude 的数千条生物学「发现」</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Anthropic 称其 Claude 智能体团队分析了公开基因组数据，生成「数万条」潜在生物学发现，现邀请人类科学家在真实世界验证这些「猜想」，并提供最高 1 亿美元资助。内部科学家用「数千个 Claude 智能体」在仅给「高层指导」的情况下寻找「新颖、异常或前所未有」的线索。对读者：AI 生成科研假设的验证成本正成为新瓶颈，关注该资助计划可判断 AI 辅助科研的落地节奏。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-Live-1.2，支持全双工视频</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · GPT-Live-1.2 将全双工视频能力带入 ChatGPT 与 OpenAI API，模型可在实时聆听和回应的同时看到用户分享的画面。这是新一代语音模型，主打边听、边说、边看。对读者：实时多模态交互的 API 已可用，做客服、远程协助类产品的团队可优先评估延迟与成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 详解 ChatGPT 智能 UI 的构建方式</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 披露 ChatGPT 智能 UI 的技术栈：新的响应格式、服务端编译器、客户端运行时与平台原生渲染器。文章展示了模型输出如何被编译为结构化 UI 块并在各端渲染。对读者：这套「模型输出→编译→原生渲染」的架构对做 AI 生成界面的前端团队有直接参考价值。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Etched 合作加速推理：28 小时优化出 Kimi-K3 内核</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 模型在 Etched 芯片上加速推理。据披露，团队在 28 小时内构建并优化了一个 Kimi-K3 内核，达到其预估性能上限的 97%。对读者：专用推理芯片的软件生态正在被 AI 辅助快速补齐，关注 Etched 的可用性与迁移成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 桌面端新增 quick write，可在其他应用中听写</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Anthropic 为 Claude 桌面应用推出 quick write 测试功能，支持在 Windows、Mac、Linux 的其他应用和网站中直接听写文本。开启后点击目标输入框并按住快捷键即可口述，另有快捷键让 Claude 生成草稿。对读者：跨应用听写降低了 AI 助手的使用摩擦，可评估其与现有输入法/语音工具的取舍。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 推出 Skydive：ChatGPT 可实时操控你的 Mac</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · OpenAI 为 ChatGPT 的 macOS 桌面应用推出重大升级 Skydive，称其能像人一样点击应用、编辑文件、在浏览器中操作，速度可达此前能力的 17 倍。该功能基于新的 GPT-6.1 Terra 模型，支持语音或文字指令，并允许用户在工作过程中随时引导。Anthropic、Perplexity、Google 和微软此前也推出过各自的电脑操控功能，OpenAI 表示 GPT-6 模型家族的进步是提速关键。对读者：若你重度使用 macOS 办公，值得尽早试用并评估其权限边界与误操作风险。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Meet Skydive：ChatGPT 实时看并操作你的 Mac</title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 介绍 Skydive 让 ChatGPT 实时看到并操作你的 Mac，用户可通过打字或语音下达指令，并在它执行时随时引导。这标志着 ChatGPT 从对话助手向持续在线的电脑代理演进。对读者：关注其屏幕读取与操作权限的隐私设置，再决定是否在主力机上启用。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>免费 Gemini Agent 今日起在 Gemini 应用中滚动上线</title>
+      <link>https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Ars Technica AI · Ars Technica 报道，Gemini Agent 今日开始在 Gemini 应用中滚动推出，它存在于移动端、Web、macOS 和 Windows 之间的单一连续对话中。对读者：免费且跨端连续，适合作为个人助理类 Agent 的低成本试验入口。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google 以 Gemini Agent 对标 Meta 的 Muse</title>
+      <link>https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Wired AI · Wired 报道，Gemini Agent 免费、运行在连续线程中，并会在你提问前主动提醒，被视为传统聊天机器人时代的终结。对读者：主动式 Agent 的交互范式正在成形，产品设计上需提前考虑打扰频率与用户控制权。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Salesforce 接入 Claude：销售可在对话中查客户、备会、更新 CRM</title>
+      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/salesforce-in-claude</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 推出 Salesforce in Claude 插件，销售人员可在 Claude 中调研公司、准备通话、查看销售管道并起草 CRM 更新。对读者：CRM 与 AI 助手的深度集成正在落地，销售运营团队可评估其与现有工作流的契合度。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Anthropic 为 Claude Enterprise 推出模型路由器</title>
+      <link>https://claude.com/resources/articles/auto-model-router</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/auto-model-router</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 宣布面向 Claude Enterprise 推出模型路由器，将聊天与 Cowork 统一到同一体验中，今日起以 beta 形式开放。路由器可根据任务自动选择模型，减少企业用户在多个入口间切换的成本。对读者：企业版管理员可优先在测试租户验证路由策略与成本分布，再决定是否全量启用。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 支持生成手机自定义小组件</title>
+      <link>https://claude.com/resources/articles/make-widgets</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/make-widgets</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude 新增功能，用户可让 Claude 为 iPhone、iPad 或 Android 主屏构建自定义小组件，目前以 beta 形式向 Pro、Max 和 Ultra 套餐开放，更新 Claude 应用即可使用。对读者：移动端开发者可关注该能力对小组件生态的影响，并评估是否将常用数据入口迁移到 Claude 生成的小组件。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 合作伙伴网络推出转售计划</title>
+      <link>https://claude.com/resources/articles/introducing-reseller-program</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/introducing-reseller-program</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 为 Claude Partner Network 推出专属转售计划，帮助企业与授权合作伙伴以本地语言和货币开展业务。该计划意在扩大 Claude 在区域市场的渠道覆盖。对读者：有区域交付能力的服务商可评估加入转售计划，以本地化计费与支持作为差异化卖点。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Anthropic 给出企业 Agent 基础设施清单</title>
+      <link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 指出企业 Agent 项目延误往往不在 Agent 本身，而在数据、访问权限与基础设施。文章建议在动手前先申请后端访问、测试数据、MCP 网关、Agent 运行时、可观测性与评测框架。对读者：立项前把这份清单当作准入检查表，可显著降低后期返工与合规风险。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>CodeRabbit 设计师用 Codex 把设计直接做到生产</title>
+      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 分享 CodeRabbit 设计师 Isabella Wang 的案例：她从第一个 pull request 到客户喜爱的动画，都用 Codex 把设计一路推进到生产环境。案例展示了非工程角色借助编码 Agent 完成端到端交付的路径。对读者：设计团队可尝试把 Codex 纳入原型到上线的流程，但需配套代码审查与回滚机制。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 公布用水用电数据，被指未反映数据中心整体影响</title>
+      <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
+      <guid isPermaLink="true">https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 在遭遇人权投诉后，OpenAI 发布技术报告与博客，称单次 ChatGPT 查询中位耗电 0.33 瓦时（约 15 秒电视）、耗水 0.002 毫升（芝麻大小）。但披露口径只覆盖单次查询，未涵盖承载这些查询的大型数据中心，也未涉及对周边社区的实际影响。对读者：引用厂商能效数字做 ESG 或成本测算时，需注意统计边界差异。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>上手 Google Nano Banana 3：AI 图像编辑进入精修时代</title>
+      <link>https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Wired AI · Wired 体验 Google 最新图像模型 Nano Banana 3，称其可调整光照、分离图层、以极高精度编辑文字，让合成修改更容易被当作真实照片。这既是创作效率的提升，也放大了伪造与误信风险。对读者：内容团队可评估其在素材精修上的效率，但对外发布流程应同步加强来源标注与审核。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 发布旗舰模型 GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 正式推出新旗舰 GPT‑6.3 Astra，定位处理最困难的工作负载，覆盖软硬件工程、视觉与音频智能、专业工作等场景。官方称其在多项任务上更强，并首次原生理解音视频。对读者：若团队重度依赖多模态输入，值得优先在音视频理解类任务上做小范围对比测试。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>GPT‑6.3 Astra 首次原生理解视频与音频</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 报道，GPT‑6.3 Astra 不再依赖把视频拆成静帧、音频转成文字的工具链，而是直接处理音视频信息，在创意任务上性能明显提升，例如能感知说话者语调变化、理解声音与动作的对应关系。对读者：涉及视频剪辑、会议分析的产品可重新评估自建预处理管线的必要性。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>WhatsApp 推出本地 AI 诈骗提醒工具</title>
+      <link>https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Wired AI · WhatsApp 上线诈骗提醒功能，利用设备本地运行的 AI 检测潜在诈骗，可临时挂起对话并向用户提供替代方案以保护其安全。对读者：端侧 AI 用于风控的路径值得借鉴，尤其适合对隐私敏感的消息类产品。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Google SynthID Detector 开始识别 C2PA 元数据</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 宣布 SynthID Detector 现在会检查图像、视频与音频中的 C2PA 内容凭证，以标记更多 AI 生成或编辑的媒体并说明其制作方式。SynthID 目前获 OpenAI、Nvidia、Kakao、Apple 等支持，C2PA 则获 Photoshop 及佳能、尼康、索尼相机等更广工具链支持。对读者：内容平台可考虑同时接入两类溯源信号以提升识别覆盖率。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · Mozilla用GPT-6 Cyber三周找出146个Firefox漏洞</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI博客披露，Mozilla构建了基于GPT-6 Cyber的Agent工作流，在约三周测试中发现146个Firefox漏洞，随后由浏览器工程师评估并审核修复后才推送给用户。这展示了Agent式漏洞挖掘在大型C++代码库中的实际产出与人工复核流程。对读者：可评估将AI Agent引入安全测试流水线，但务必保留人工研判与修复审核环节。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Gemini Notebook升级：宣称幻觉减少93%</title>
+      <link>https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Ars Technica AI · 据Ars Technica报道，谷歌对Gemini Notebook进行模型升级，承诺在笔记本场景中提供更快更好的回答，并宣称幻觉减少93%。该数字若能在真实使用中成立，将显著改善基于个人资料问答的可靠性。对读者：把「幻觉率」纳入知识库类工具的选型对比，但应自行用业务语料做小样本验证。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>HomeView首次大更新：可对话ChatGPT、Gemini与Claude</title>
+      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 苹果随HomeView Software Version 27.3推送首个重大更新，支持第三方语音对话应用。连接运行iOS 27.3或更高版本的iPhone后，受支持的第三方语音应用会自动出现在HomeView上，点击即可进入对话，前提是手机已安装对应应用。对读者：智能家居屏正成为AI助手的入口，做语音应用的可关注这类多端分发机会。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Chrome中的Gemini可自动套用已保存的AI技能</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：TechCrunch AI · Chrome中的Gemini新增能力：可自动应用已保存的技能，用户还能通过对话创建技能，并在指令旁附加参考文件。这意味着浏览器内的AI操作从一次性提示转向可复用的「技能」资产。对读者：常做重复网页任务的团队可把流程沉淀为技能，减少每次重新描述的成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>舆论压力下Chamberlain改口：不拥有你的数据</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · 车库门巨头Chamberlain此前在新版MyQ服务条款中似乎给自己授予了永久许可，可用于包括AI训练在内的任何用途，引发反弹。公司随后修改文档，明确Chamberlain Group不拥有用户内容，且对其视频进行AI训练改为选择加入，但仍保留部分条款。对读者：智能硬件用户应定期检查ToS中的数据与AI训练条款，必要时关闭默认授权。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Instinct 借 RCS 把 AI Agent 接入 Google Messages</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：TechCrunch AI · AI 助手 Instinct 通过与 Google 合作扩展触达，用户可在 Google Messages 中通过 RCS 直接与其交互，无需下载新应用。对读者：消息入口正成为 Agent 分发的新渠道，产品可评估 RCS 等系统级通道的可行性。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · Claude Duet 结束研究预览，150+ 国家免等待开放</title>
+      <link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 宣布面向工作的主动式 Agent 产品 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 套餐开放，且不再设等待名单，下一步计划进入 EEA、英国和瑞士。这意味着 Claude 的产品形态从对话式助手进一步转向可主动推进任务的 Agent。对读者：若团队已在评估工作流 Agent，可先用现有套餐实测 Duet 的任务边界与权限模型，再决定是否纳入正式流程。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>ChatGPT 新增涉暴力对话干预：警告、终止会话与暂停账号</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 报道，OpenAI 为 ChatGPT 增加针对「持续且令人担忧的暴力兴趣」对话的干预措施，包括自动的会话内警告、结束对话以及暂停用户账号访问；OpenAI 称测试中启用该保护的账号被判定为「可能对他人造成伤害风险」的消息减少了 43%。消息发布前一天，加拿大 Tumbler Ridge 大规模枪击案相关诉讼出现更新文件。对读者：面向 C 端提供对话能力的产品应参考此类分级干预设计，提前定义警告、限流与封禁的触发阈值。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Moonshot 合作，在 ChatGPT 内提前干预暴力相关伤害</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 宣布与 Moonshot 合作强化 ChatGPT 的安全防护，通过会话内警告与临时暂停账号等方式，在暴力相关伤害发生前进行更早的干预。这是同一安全议题下与产品侧干预并行的合作动作，强调把干预点前移。对读者：做社区或对话产品时，可把「早期信号识别 + 轻量干预」作为默认策略，而非只依赖事后封禁。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>上手 Google 新款 AI 眼镜一周：Gemini 有进步，但竞赛远未结束</title>
+      <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · The Verge 记者佩戴 Warby Parker 与 Gentle Monster 的 Android XR 眼镜一周，体验 Gemini 在导航与本地推荐上的表现，同时指出助手会在对话中不断插话打断。文章认为 Gemini 相比前代有提升，但智能眼镜的竞争远未分出胜负。对读者：评估 XR 或语音优先交互时，应把「打断时机」这类细节纳入体验指标，而不只看识别准确率。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>头条 · Google 全球上线 Gemini Agent，并允许创建专属 Minis 智能体</title>
+      <link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Google 宣布面向 Workspace 全球推送 Gemini agent，可在 Gmail、文档、日历及 Slack 等连接服务中执行任务，任务在云端运行，可跨设备发起与查看结果；同时开放「Minis」，让个人或团队定制专用小智能体。对读者：企业若已深度使用 Workspace，可先小范围试点 Minis 把重复流程固化，再评估权限与数据边界。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 异步工具上线：Agent 等待工具时不再空转</title>
+      <link>https://claude.com/resources/articles/async-tools</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/async-tools</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Anthropic 推出 async tools，让 Claude 在工具执行期间继续工作，该能力已在 Messages API 正式可用，并同步支持 Claude Managed Agents。对读者：构建长链路 Agent 时可用异步工具减少串行等待，建议重测端到端时延与并发配额消耗。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Enterprise 支持微软 Purview 敏感度标签</title>
+      <link>https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude Enterprise 现可套用企业为文件和邮件设定的 Purview 敏感度标签（MIP），把既有分类体系延伸到员工使用 Claude 的场景。对读者：受合规约束的企业可借此统一数据分级策略，接入前需确认标签继承与日志审计的覆盖范围。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 推出 Explore 页，查找并复用同事分享的 artifacts</title>
+      <link>https://claude.com/resources/articles/explore-artifacts</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/explore-artifacts</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude 新增 Explore 页面，帮助团队发现同事分享的 artifacts 并基于其创建自己的版本，网页与桌面端处于 beta，另设公开展示新点子的页面。对读者：团队协作场景可把常用 artifacts 沉淀为模板，减少重复搭建提示与产物的时间。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Canva 推出 AI Agent Cora，可跨全平台完成设计</title>
+      <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Canva 上线新 AI Agent Cora，能理解其格式与工具，生成演示文稿、文档、表格、网站、社媒帖与视频，并支持用提示词调整或转入编辑器手动修改，取代此前的 AI 助手。对读者：市场与运营团队可先用 Cora 做初稿再人工精修，重点验证多步指令下的品牌一致性。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude Tag 在 Slack 正式可用</title>
+      <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/claude-tag-generally-available-in-slack</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Claude Tag 结束预览、在 Slack 全面可用：用户可像 @同事 一样 @Claude 派活，或让其监控频道进行分诊、调查并完成任务，管理员可控制访问权限、监督与支出。对读者：团队协作场景可先在小范围频道试点，明确权限边界后再扩大。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Intuit QuickBooks 财务平台接入 Claude</title>
+      <link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/intuit-quickbooks-in-claude</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：Claude Blog · Intuit 的 QuickBooks 与 Accountant Suite 插件进入 Claude，企业与会计可在 Claude 内管理账目，并在保存前审阅变更。对读者：财务类 Agent 落地需保留人工复核环节，插件式集成比全自动更易通过内控。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Perplexity 用 Codex 与 Daybreak 构建并加固 AI 搜索</title>
+      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 案例显示，Perplexity 用户借助 GPT-6 Astra 与 GPT-6 Sol 完成长程复杂任务，其工程师则用 Codex 与 Daybreak 构建软件。对读者：可观察头部 AI 搜索产品如何把模型能力拆分为「用户侧任务」与「工程侧开发」两条链路。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Millennium 扩大对 OpenAI 模型与专家的使用</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · 投资机构 Millennium 与 OpenAI 签署多年协议，扩大 ChatGPT 与 Codex 的使用范围，OpenAI 工程师将继续与该机构团队协作。对读者：金融行业正以「模型+驻场工程」方式落地 AI，可参考其合作模式评估自身采购策略。</description>
+      <category>产品</category>
+    </item>
+  </channel>
+</rss>

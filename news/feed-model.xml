@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 模型</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:02 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>Mistral 发布 Mistral 5 Flash 与 Nano 开源权重 MoE 模型</title>
+      <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Mistral AI 发布 Mistral 5 Flash（总参数 422B、激活 24B）与 Mistral 5 Nano（总参数 95B、激活 6.7B），均为开源权重 MoE 预览版，支持 1M token 上下文，与 NVIDIA 联合预训练。对读者：开源 MoE 的上下文与参数组合值得纳入自托管选型对比，注意预览版稳定性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 5 Nano/Flash 超越前代旗舰，其一可单 GPU 运行</title>
+      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：VentureBeat AI · VentureBeat 报道称 Mistral 5 的 Nano 与 Flash 模型性能超过其此前旗舰，且其中一个可在单张 GPU 上运行。对读者：若关注推理成本，可对比单卡部署的吞吐与质量，判断是否替代现有中小模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google DeepMind 发布 EmbeddingGemma 生物医学嵌入模型</title>
+      <link>https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 发布 EmbeddingGemma for Biomedicine，一个开放 740M 参数（440M 激活）的嵌入模型，将医学图像、临床文本与单细胞数据映射到同一空间，在 27 项任务中的 26 项上超过 MedSigLIP。对读者：生物医学检索与分类可优先测试该开放模型，注意私有化部署的数据合规。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 推出 Claude Conjectures：开放生物科学发现目录，最高 1 亿美元资助</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 科学家用 Claude 检索公开科学数据，在生物学领域产出数万条候选发现，今日将最有希望的线索以开放目录形式公开，并提供最高 1 亿美元资助供科学家跟进验证。这标志着模型从“回答问题”走向“提出可检验假设”的科研协作模式。对读者：生物信息与科研团队可优先浏览目录寻找可验证线索，同时留意资助申请窗口与数据使用条款。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Titanium：面向前沿网络防御的专用安全模型</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 推出 Gemini Titanium，定位为前沿网络安全模型，覆盖漏洞发现、补丁生成与红队测试等场景，官方称其具备最先进的网络防御性能。该模型与通用 Gemini 分离，显示安全能力正被产品化为独立模型线。对读者：安全团队可关注其漏洞发现与补丁流程的接入方式，但需评估误报与人工复核成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 推出 Gemini Live 1 与 Gemini Live Duplex 1，主打实时全双工对话</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google DeepMind · Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1，用于驱动实时、全双工的音频与视频对话，强调更自然的交互体验。全双工意味着模型可同时听与说，适合语音助手与实时翻译类产品。对读者：做语音交互的团队可评估其延迟与打断处理能力，再决定是否替换现有流式方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 发布 Mistral 5 Nano 与 Flash</title>
+      <link>https://mistral.ai/news/mistral-5</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-5</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Mistral AI News · Mistral AI 推出 Mistral 5 系列的 Nano 与 Flash 两个版本，延续其面向企业、可定制与可部署的定位。Nano/Flash 命名通常对应更轻量、更低成本的推理档位，适合边缘或高并发场景。对读者：若在评估欧洲合规或私有化部署方案，可将这两档加入成本对比清单，并核实开放权重与许可范围。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Perplexity 开源 Hydra 1 Flash：321B 开放权重研究模型</title>
+      <link>https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Perplexity 发布 Hydra 1 Flash，为面向网页研究的开放权重模型，总参数 321B，每 token 激活 288 个专家中的 8 个，支持 1M token 上下文，可单模型或作为共享权重的多智能体团队运行。Vals AI 测得每项法律研究任务成本 0.09 美元。对读者：研究型 Agent 团队可重点测试其长上下文与多智能体协作模式，并核算实际 token 成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 Lyria 4：支持分轨编辑与 5 分钟歌曲</title>
+      <link>https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google 发布音乐模型 Lyria 4，可对段落、分轨和歌词进行局部编辑而无需重新生成整首歌，支持最长 5 分钟曲目，在 Gemini API 中每次请求收费 0.10 美元。对读者：音乐生成正从「整曲重生成」转向「分轨级编辑」，成本结构清晰，适合评估接入创意工作流。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>NVIDIA 开源 8B 决策模型 Nemotron 3.5 Decision</title>
+      <link>https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · NVIDIA 发布面向 AI Agent 的开源 8B 决策模型 Nemotron 3.5 Decision，可在一次前向传播中为每个选项返回概率，在 Artificial Analysis Decision Index 上得分 66。对读者：小参数决策模型为 Agent 的选项打分提供了低成本方案，值得在工具调用路由场景中测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cohere 推出 Parse 5.1：支持 80 种语言的企业级文档解析</title>
+      <link>https://cohere.com/blog/parse-5-1</link>
+      <guid isPermaLink="true">https://cohere.com/blog/parse-5-1</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Cohere Blog · Cohere 发布 Parse 5.1，主打领先的文档解析准确率、支持 80 种语言，并提升吞吐量，定价为每 1000 页 1.00 美元。对读者：文档解析的单位成本已压到极低，RAG 与知识库项目可重新核算解析环节的选型与预算。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Gemini 4 与 Google Antigravity 加速科研发现</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 展示 Gemini 4 与 Google Antigravity 在量子物理、蛋白质生物学和科学模拟中加速研究发现的案例。对读者：科研场景正成为大模型能力验证的高价值试验场，可关注其工具链与可复现性细节。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Base Labs 发布 Nibbling：输出 token 减少 35%</title>
+      <link>https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Base Labs 发布 Nibbling，这是对 Thinking Machines 的 Inkling 2 Small 做后训练得到的版本，在 15 个未见基准上得分 44.5（原版 45.0），但输出 token 减少 35%，权重为非商用许可。对读者：以少量精度换取显著 token 节省的思路，对推理成本敏感的场景有参考价值。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Skydive 将实时语音电脑操作带到 Mac 版 ChatGPT</title>
+      <link>https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · MarkTechPost 报道，Skydive 是 macOS 上的 ChatGPT 桌面新模式，会把屏幕实时视频流传给模型，按语音或文字执行操作，完成 OSWorld 2.1 任务约需 2 分钟，从此前的 11 分钟大幅缩短。对读者：做桌面自动化选型时，可把 OSWorld 2.1 耗时作为横向对比指标。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214 新增电脑操作与并行工具调用</title>
+      <link>https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · DeepSeek-V4.1-Flash-1214 是 V4.1-Flash 的 MIT 许可更新，新增桌面电脑操作与并行工具调用，Terminal-Bench 4.1 得分从 39.2 提升到 61.1，API 价格保持不变。对读者：若已在用 V4.1-Flash，这次升级在价格不变下带来明显能力提升，值得尽快回归测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 规模化 Agent 的实证：Agent 数量已超过员工</title>
+      <link>https://www.anthropic.com/institute/scaling-agents</link>
+      <guid isPermaLink="true">https://www.anthropic.com/institute/scaling-agents</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 分享八个月来 Agent 在内部工作的证据：Agent 数量已超过员工，并在更大团队中承担更长、更开放的任务，研究测试了更大 Agent 团队在 AI 研发与科学领域能多快取得结果。对读者：Agent 团队协作的规模化效应值得关注，可据此规划自身 Agent 编排的团队规模。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Aleph Alpha 发布 Bienenelfe-Mini：11.9B MoE，激活参数 0.65B</title>
+      <link>https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Aleph Alpha 发布 Bienenelfe-Mini，这是一个 11.9B 参数的英德双语 MoE 模型，激活参数仅 0.65B，可在单张 GPU 上运行，以 Apache 2.0 协议开源，并提供每个训练阶段的开放检查点。对读者：需要本地部署双语小模型的团队可将其纳入候选，重点验证德语场景的实际表现。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>OpenViking 内容理解大模型登顶 OmniDocBench 与 PureDocBench</title>
+      <link>https://juejin.cn/post/7718982527567233043</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7718982527567233043</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 字节跳动开源 OpenViking 内容理解大模型再升级，重点提升复杂公式识别与表格结构还原能力。截至 2026 年 12 月 10 日，Understanding API 在 OmniDocBench v1.6_full 得 98.58 分，在 PureDocBench 得 80.45 分，均居榜首。对读者：文档解析类产品可评估该 API 在公式与表格场景的替代价值。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 在视频生成与 3D 建模上表现突出</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · Simon Willison 指出，OpenAI 新模型 GPT-6.3 Astra 全面开放约 48 小时后，其在 2D 与 3D 动画及建模上的能力已迅速显现，并分享了自己的实验。社区中也有开发者对其建模与渲染效果给出正面反馈。对读者：涉及视频与 3D 内容生成的团队可尽快做小规模对比测试，评估其相对专用视频模型的成本与质量。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 达 67.3%，价格不变</title>
+      <link>https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · OpenAI 推出面向编程、设计与专业工作的新旗舰 GPT-6.3 Astra，API 维持 $8/$40 定价，新增 24 小时持久推理模式，Terminal-Bench 4.1 得分 67.3%。另有报道称其速度提升 25%，并首次支持原生音视频理解，即日起在 ChatGPT 与 Codex 向 Plus、Pro、Business、Edu、Enterprise 用户逐步开放。对读者：若在用 Codex 类工作流，可先用 Terminal-Bench 类任务做小样本回归，再决定是否切换主力模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cloudflare 在 Workers AI 上开源 Clef 2 决策模型</title>
+      <link>https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Cloudflare 发布 Clef 2，采用 Apache 2.0 协议，基于 Qwen4 混合专家骨干。它可读取文本、JSON 与最多 32 张图像，输出概率而非文本，定价为每百万输入 token 0.24 美元。对读者：做分类、路由、风控等判定型任务时，可用概率输出模型替代生成式调用，成本与可控性更优。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>DeepMind 发布 AlphaFold Kinome：跨 6 物种 1.547 亿条激酶预测</title>
+      <link>https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 发布 AlphaFold Kinome，这是基于 AlphaFold 3 的模型，用于排序哪个丝氨酸/苏氨酸激酶会磷酸化特定位点。相关 1.547 亿条预测已随 AlphaFold Database 覆盖 6 个物种发布。对读者：做靶点或通路研究的团队可直接检索这批预测，减少自建结构预测管线的前期投入。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B 对比 Qwen3.6：四处改动藏在哪</title>
+      <link>https://juejin.cn/post/7718270425839812618</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7718270425839812618</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 作者把 Qwen3.6-35B-A3B 与 12 月 4 日开源的 Qwen4-35B-A3B 的 config.json 逐字段对比，发现层数、隐藏维度、注意力头数、专家数与 RoPE 参数均未变，但 Hugging Face 标注为 57B，同量化下加载后多占约 12 GiB 内存。差异集中在四处，包括 10 层全注意力改为稀疏注意力 QSA 等。对读者：评估显存预算时不能只看参数量标签，需实测加载占用。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Agent 也需要中间件：LangChain 与 DeerFlow 源码解析</title>
+      <link>https://juejin.cn/post/7718379947174281250</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7718379947174281250</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 文章从 LangChain 的中间件执行顺序与 DeerFlow 源码出发，讨论模型选择操作后程序如何约束实际执行，覆盖工具权限、子任务用量回填、预算控制、沙箱审计与上下文压缩。核心问题是提示词注入与多轮交互中的越权调用。对读者：为 Agent 接入业务系统前，应把权限校验与预算控制放在中间件层，而非只依赖 System Prompt。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Thinking Machines 开源 26.4B 基础模型 Inkling 2 Mini Base</title>
+      <link>https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Thinking Machines Lab 发布 Inkling 2 Mini Base，即 Inkling 2 Mini 背后的预训练检查点。该 26.4B 循环 MoE 模型以 Apache 2.0 协议发布于 Hugging Face 与 Tinker，面向角色与后训练研究。对读者：做后训练或角色化微调的团队可将其作为可商用许可的基座候选。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>论文：用进化策略做大规模 LLM 微调，超越强化学习</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Lobsters AI · arXiv 论文《Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning》探讨以进化策略在大规模上微调 LLM，作为强化学习之外的一条路径。对读者：若 RL 微调受限于奖励设计与稳定性，可跟踪该方向的复现实验。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>SynthID Detector更新：支持C2PA内容凭证并推出Verify AI API</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · 谷歌更新SynthID Detector，新增对C2PA Content Credentials的校验，并发布Verify AI API。这意味着AI生成内容的检测从单一水印扩展到与行业内容凭证标准联动，开发者可把验证能力接入自有流程。对读者：内容平台与媒体工具可评估接入Verify AI API，为合成内容标注与审核建立可追溯链路。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Zyphra开源ZAYA1.5-8B-Diffusion：1.3B激活参数，解码最高快2.1倍</title>
+      <link>https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Zyphra发布ZAYA1.5-8B-Diffusion，采用Apache 2.0协议的MoE扩散语言模型，总参数8.8B、激活参数1.3B。它在一次前向中完成草稿与验证，解码速度最高提升2.1倍。对读者：关注扩散式LLM在低延迟场景的落地，可先用小规模推理任务对比其吞吐与质量。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>马自达与 OpenAI 用 Astra 重构汽车设计流程</title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：OpenAI Blog · OpenAI 介绍马自达与其合作，探索用 AI Agent 参与汽车设计，通过仿真测试碰撞部件、改进空气动力学，并为后续研究提供依据。这是 Agent 从文本办公场景走向工程仿真的一个具体案例。对读者：评估 Agent 在工程领域的价值时，重点看它能否接入既有仿真与 CAD 工具链，而非只看对话能力。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 调研 490,074 人：全球最想要更安全的 AI，低收入国家最想要更好的可及性</title>
+      <link>https://institute.anthropic.com/your-thoughts-on-ai</link>
+      <guid isPermaLink="true">https://institute.anthropic.com/your-thoughts-on-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 称 2026 年 10 月共访谈 490,074 人，询问他们希望 AI 做出哪些改变。结果显示全球范围内对 Anthropic 的首要诉求是更安全的 AI，而在低收入国家首要诉求是更好的可及性。这为 AI 产品的区域化策略提供了少见的规模化民意数据。对读者：做全球化产品时，安全与可及性的优先级应随市场收入水平调整，而非一套话术通投。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google AI Ultra 套餐可在 Amp、OpenCode 等编码 Agent 中直接使用 Gemini 4</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 宣布 AI Ultra 订阅用户可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等编码 Agent 中调用 Gemini 4 模型，且无需自备 API Key。这把订阅权益从官方应用扩展到第三方 Agent 生态，降低了多工具切换的成本。对读者：若已订阅 Ultra，可优先在这些 Agent 中对比 Gemini 4 与现有模型的代码任务表现，再决定默认模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>AlphaFold Kinome 用 3D 蛋白结构绘制跨六个物种的细胞信号通路</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google DeepMind · Google DeepMind 发布 AlphaFold Kinome，利用 3D 蛋白结构绘制细胞如何在六个物种之间传递信号，相当于为细胞内部「布线」建立图谱。这是 AlphaFold 从单点结构预测走向系统性通路映射的延伸。对读者：生物与药物研发方向的团队可关注该图谱的开放程度，评估能否用于靶点发现的前期筛选。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Nano Banana 3 登陆 Google 搜索，支持分步精修与透明背景</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 在搜索中上线迄今最强的图像模型 Nano Banana 3，支持精确的分步式编辑与透明背景输出，用户可直接在搜索场景创建和修改图片。对读者：做电商图、素材批处理的团队值得实测其分步编辑能力，评估能否替代部分外包修图流程。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Nano Banana 3 支持透明与图层，今日铺开至 Gemini 生态</title>
+      <link>https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Ars Technica AI · Ars Technica 报道称 Nano Banana 3 新增透明背景与图层能力，并于当天在 Google 的 Gemini 生态内全面推送。对读者：若你的设计流水线依赖 PNG 透明素材，可关注其 API 侧是否同步开放，提前规划素材生成链路。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Nano Banana 3 支持局部编辑、8K 放大与 API 导出 SVG</title>
+      <link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclpIbGNvM2R2YllDUFlzemxad1RxT2psRHpTM0JnaExQZGZzVW1KLWV0RGFaRlJ2Tk5RRDVTNXVLeWlReVQ0TFdWM1lYd04ya2xKcmZJcWx6WnllaklRdzJSUEZHa1NEQVVzWjdhN3pub09LQmRUTjFjVlljb2tvUlN5OHYxTTdWX2xvTWVoLTZ3LUdMalk0cXFwMlQ4SnczRmZOWE1nMVVvVDZueWNYMFZ3SHFGZG9NNWxoYkVSNUExRUVhQ1JjRW13elNKQ3pFNDBIbU5n?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclpIbGNvM2R2YllDUFlzemxad1RxT2psRHpTM0JnaExQZGZzVW1KLWV0RGFaRlJ2Tk5RRDVTNXVLeWlReVQ0TFdWM1lYd04ya2xKcmZJcWx6WnllaklRdzJSUEZHa1NEQVVzWjdhN3pub09LQmRUTjFjVlljb2tvUlN5OHYxTTdWX2xvTWVoLTZ3LUdMalk0cXFwMlQ4SnczRmZOWE1nMVVvVDZueWNYMFZ3SHFGZG9NNWxoYkVSNUExRUVhQ1JjRW13elNKQ3pFNDBIbU5n?oc=5</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：VentureBeat AI · VentureBeat 报道 Nano Banana 3 支持对 AI 图像做局部点选编辑、放大至 8K，并可通过 API 导出 SVG 矢量图。对读者：SVG 导出对图标与前端素材场景价值明显，建议在接入前先验证矢量结果的节点整洁度与可编辑性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 Gemini 4 Live，语音首包延迟 0.39 秒</title>
+      <link>https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 推出实时语音模型 Gemini 4 Live，首个音频包延迟 0.39 秒，并发布支持 70 多种语言的 Gemini 4 Live Translate，两者均通过 Gemini Live API 提供且价格不变。对读者：做实时语音交互的产品可优先压测该延迟指标，评估替换现有 TTS/ASR 串联方案的成本收益。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Meta 发布 Muse Ember 1.1：更便宜的小模型，专攻 Agent 子任务</title>
+      <link>https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Meta 推出 Muse 家族最小模型 Muse Ember 1.1，在 Artificial Analysis 智能指数得 41 分，输入价格为每百万 token 0.07 美元，并取消长提示词附加费。对读者：Agent 中大量子任务可用该价位模型承接，建议按任务分层路由以压低整体推理成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Nano Banana 3 带来精确图像创作控制</title>
+      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google DeepMind · Google 发布 Nano Banana 3，支持透明背景与多轮一致性，实现更精确的图像编辑。对读者：做图像生成产品的团队应尽快测试多轮一致性，这直接影响编辑类工作流的可用性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Gemini API 支持对话中途更新指令</title>
+      <link>https://juejin.cn/post/7716743677734404159</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7716743677734404159</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · Gemini API 现可通过 Interactions API 在对话中途更新系统指令或工具，同时保持提示缓存有效，便于长程智能体按会话推进调整规则与权限。对读者：构建长会话 Agent 时可用该能力动态收紧权限，减少重开对话带来的缓存损失。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · OpenAI 首席科学家：&amp;quot;我们必须设立一个停止点&amp;quot;</title>
+      <link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MIT Tech Review · OpenAI 首席科学家 Jakub Pachocki 在最新采访中表示，他每次受访都比上一次更担心未来，最忧虑的场景是「我们将在 AI 上进入一场军备竞赛」，并警告不受约束的开发可能催生危险系统，因此主张必须为 AI 发展设立停止点。对读者：这类来自头部实验室内部的表态，是判断监管风向与模型发布节奏的重要信号，值得持续跟踪。</description>
+      <category>模型</category>
+    </item>
+  </channel>
+</rss>

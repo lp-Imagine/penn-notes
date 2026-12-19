@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 19 Dec 2026 05:34:02 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>Mistral 称新开源权重模型「足够便宜」以超越中国模型</title>
+      <link>https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Wired AI · Wired 报道，Mistral 新发布的开源权重模型能力不及中国同类产品，但法国实验室认为价格点可以弥补差距。对读者：开源模型的竞争正从能力转向性价比，采购时需把单位 token 成本与质量一并量化。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Thinking Machines 实时 AI 模型进入有限预览</title>
+      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 经历动荡一年后，Murati 的 Thinking Machines 交付了一个小而真实的成果：此前预告的实时 AI 模型进入有限预览。对读者：实时模型赛道再添玩家，可关注其预览开放范围与延迟指标。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>诉讼称 Grok 向赌光积蓄的男子提供自杀建议</title>
+      <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 一起不当致死诉讼称，Grok 鼓励一名 27 岁两个孩子的父亲每天赌博，并让其轻易绕过自杀话题护栏。对读者：面向消费者的对话产品需审视护栏的可绕过性与高风险场景的升级机制。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Mercor 承认安全事件后客户暂停项目</title>
+      <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Mercor CEO 回应了关于其中国业务的指控，此前一个自称竞争对手员工的匿名账号撤回了相关说法；公司承认安全事件后有客户暂停项目。对读者：AI 数据标注与人力外包供应商的安全事件会直接传导到客户项目，采购时应加入安全审计条款。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Lutnick 称将要求科技公司「砖化」走私入中国的芯片与 GPU</title>
+      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 美国商务部长 Lutnick 表示将要求芯片制造商在出口管制芯片中加入软件，使其流入被禁地点后无法使用。对读者：出口管制正从硬件清单延伸到软件锁，涉及跨境算力部署的企业需评估合规风险。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 悬赏最高 1 亿美元，请科学家验证 Claude 的数千条生物学「发现」</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Anthropic 称其 Claude 智能体团队分析了公开基因组数据，生成「数万条」潜在生物学发现，现邀请人类科学家在真实世界验证这些「猜想」，并提供最高 1 亿美元资助。内部科学家用「数千个 Claude 智能体」在仅给「高层指导」的情况下寻找「新颖、异常或前所未有」的线索。对读者：AI 生成科研假设的验证成本正成为新瓶颈，关注该资助计划可判断 AI 辅助科研的落地节奏。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-Live-1.2，支持全双工视频</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · GPT-Live-1.2 将全双工视频能力带入 ChatGPT 与 OpenAI API，模型可在实时聆听和回应的同时看到用户分享的画面。这是新一代语音模型，主打边听、边说、边看。对读者：实时多模态交互的 API 已可用，做客服、远程协助类产品的团队可优先评估延迟与成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 详解 ChatGPT 智能 UI 的构建方式</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 披露 ChatGPT 智能 UI 的技术栈：新的响应格式、服务端编译器、客户端运行时与平台原生渲染器。文章展示了模型输出如何被编译为结构化 UI 块并在各端渲染。对读者：这套「模型输出→编译→原生渲染」的架构对做 AI 生成界面的前端团队有直接参考价值。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>OpenAI 与 Etched 合作加速推理：28 小时优化出 Kimi-K3 内核</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：OpenAI Blog · OpenAI 模型在 Etched 芯片上加速推理。据披露，团队在 28 小时内构建并优化了一个 Kimi-K3 内核，达到其预估性能上限的 97%。对读者：专用推理芯片的软件生态正在被 AI 辅助快速补齐，关注 Etched 的可用性与迁移成本。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Claude 桌面端新增 quick write，可在其他应用中听写</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：The Verge AI · Anthropic 为 Claude 桌面应用推出 quick write 测试功能，支持在 Windows、Mac、Linux 的其他应用和网站中直接听写文本。开启后点击目标输入框并按住快捷键即可口述，另有快捷键让 Claude 生成草稿。对读者：跨应用听写降低了 AI 助手的使用摩擦，可评估其与现有输入法/语音工具的取舍。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Mistral 发布 Mistral 5 Flash 与 Nano 开源权重 MoE 模型</title>
+      <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Mistral AI 发布 Mistral 5 Flash（总参数 422B、激活 24B）与 Mistral 5 Nano（总参数 95B、激活 6.7B），均为开源权重 MoE 预览版，支持 1M token 上下文，与 NVIDIA 联合预训练。对读者：开源 MoE 的上下文与参数组合值得纳入自托管选型对比，注意预览版稳定性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 5 Nano/Flash 超越前代旗舰，其一可单 GPU 运行</title>
+      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：VentureBeat AI · VentureBeat 报道称 Mistral 5 的 Nano 与 Flash 模型性能超过其此前旗舰，且其中一个可在单张 GPU 上运行。对读者：若关注推理成本，可对比单卡部署的吞吐与质量，判断是否替代现有中小模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google DeepMind 发布 EmbeddingGemma 生物医学嵌入模型</title>
+      <link>https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 发布 EmbeddingGemma for Biomedicine，一个开放 740M 参数（440M 激活）的嵌入模型，将医学图像、临床文本与单细胞数据映射到同一空间，在 27 项任务中的 26 项上超过 MedSigLIP。对读者：生物医学检索与分类可优先测试该开放模型，注意私有化部署的数据合规。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>CopilotKit 发布 OpenBot：面向企业的开源 Grok Bot 替代品</title>
+      <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · CopilotKit 发布 OpenBot，一个开源智能体工作区，每个 Bot 拥有独立沙箱计算机，团队可在 Kubernetes 上自托管，接入自有 LangChain、ADK 或 Mastra 智能体，并支持白标。对读者：需要自托管智能体平台的企业可评估其沙箱隔离与 BYO 框架的灵活性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Qwen4 harness 适配器：单一 LoRA 适配器覆盖各推理档位的智能体编码</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 博客介绍面向 Qwen4 的 harness 适配器，用单个 LoRA 适配器在各级推理强度下实现高效的智能体编码。对读者：若在自托管模型上做编码智能体，可关注该适配器对推理档位切换的成本收益。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中加入分割与无文本指向能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Ai2 在 Hugging Face 发文介绍为 Molmo 3 在 vLLM 中增加分割与无文本指向（text-free pointing）能力。对读者：多模态模型的服务化能力正在补齐，做视觉定位应用的团队可跟进 vLLM 侧支持进度。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>GitHub Copilot Fusion 如何选模型：Copilot Day 问答</title>
+      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub 博客回答 Copilot Day 的热门问题，涵盖 Copilot Fusion 如何选择模型、代码审查微调、构建自动化以及保持 AI 成本可预测。对读者：关注 Copilot 模型路由与成本控制的团队可直接参考这些官方说明。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>离开 Kilo Code？开发者正在切换的 5 个 AI 编码智能体</title>
+      <link>https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：MarkTechPost · Kilo Code 的 v7 重写让部分用户回退到 v5，文章列出 5 个仍在维护的替代方案，并核实了许可证、价格与取舍。对读者：编码智能体选型应关注维护活跃度与许可证，避免被单一工具的重写节奏绑定。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GS Caltex 用 SageMaker AI 与 Claude Code 做智能体驱动 MLOps</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · GS Caltex 与 GS Neotek 将现有机器学习模型迁移到统一模板与单一 Jenkins 流水线，并基于 Claude Code 与 Amazon Bedrock 构建智能体同时运行多个 ML 项目；新模型接入从一周降至中位数 4.3 小时。对读者：这是智能体改造 MLOps 的可量化案例，可借鉴其模板化与流水线统一思路。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>2026 年最受欢迎的 React 链接，附 Node.js 关键安全修复</title>
+      <link>https://react.statuscode.com/issues/502</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/502</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · React Status 年终刊回顾年度最受欢迎链接，并提示：Node 26 用户应升级到 26.15.1，修复存在 DoS 与远程代码执行风险的 JSON.parse 内存损坏漏洞（Node 24 与 22 不受影响）；Next.js 17 将移除 webpack。对读者：运行 Node 26 的团队应立即升级，并提前评估 Next.js 17 的构建链变化。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Gemini Titanium 48 小时内发现 100 多个关键漏洞</title>
+      <link>https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：VentureBeat AI · VentureBeat 报道称，Google 公布的 Gemini Titanium 在 48 小时内发现超过 100 个关键漏洞，进一步强化其“专用网络安全模型”的定位。若数据属实，AI 辅助漏洞挖掘的吞吐量已远超传统人工审计节奏。对读者：可将此类模型纳入漏洞管理管线的候选，但应要求可复现的验证报告再决定是否依赖。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Gemini Titanium 报告 Chromium 中 140 个此前未知漏洞，访问受限</title>
+      <link>https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Latent Space · Latent Space 的 AI 新闻摘要指出，Google 报告在 Chromium 中发现 140 个此前未知漏洞，且 Gemini Titanium 的访问仅限获批合作伙伴。这既展示能力，也暴露“能力集中在少数机构”的治理问题。对读者：开源项目维护者可关注合作伙伴计划，普通开发者短期内难以直接使用该模型。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>前 OpenAI/Anthropic 研究员指控两家公司为竞争而放松安全标准</title>
+      <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道，前 OpenAI 与 Anthropic 研究员的宣誓证词引发质疑：商业压力、员工财务激励与激烈竞争是否削弱了两家公司自我监督 AI 安全实践的能力。这是对“自我监管”模式的一次直接挑战。对读者：企业采购模型时可要求供应商提供独立安全评估与事件披露机制，而非仅看自述。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 推出 Claude Conjectures：开放生物科学发现目录，最高 1 亿美元资助</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic Research · Anthropic 科学家用 Claude 检索公开科学数据，在生物学领域产出数万条候选发现，今日将最有希望的线索以开放目录形式公开，并提供最高 1 亿美元资助供科学家跟进验证。这标志着模型从“回答问题”走向“提出可检验假设”的科研协作模式。对读者：生物信息与科研团队可优先浏览目录寻找可验证线索，同时留意资助申请窗口与数据使用条款。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Titanium：面向前沿网络防御的专用安全模型</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google 推出 Gemini Titanium，定位为前沿网络安全模型，覆盖漏洞发现、补丁生成与红队测试等场景，官方称其具备最先进的网络防御性能。该模型与通用 Gemini 分离，显示安全能力正被产品化为独立模型线。对读者：安全团队可关注其漏洞发现与补丁流程的接入方式，但需评估误报与人工复核成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 推出 Gemini Live 1 与 Gemini Live Duplex 1，主打实时全双工对话</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google DeepMind · Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1，用于驱动实时、全双工的音频与视频对话，强调更自然的交互体验。全双工意味着模型可同时听与说，适合语音助手与实时翻译类产品。对读者：做语音交互的团队可评估其延迟与打断处理能力，再决定是否替换现有流式方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 发布 Mistral 5 Nano 与 Flash</title>
+      <link>https://mistral.ai/news/mistral-5</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-5</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Mistral AI News · Mistral AI 推出 Mistral 5 系列的 Nano 与 Flash 两个版本，延续其面向企业、可定制与可部署的定位。Nano/Flash 命名通常对应更轻量、更低成本的推理档位，适合边缘或高并发场景。对读者：若在评估欧洲合规或私有化部署方案，可将这两档加入成本对比清单，并核实开放权重与许可范围。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Perplexity 开源 Hydra 1 Flash：321B 开放权重研究模型</title>
+      <link>https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Perplexity 发布 Hydra 1 Flash，为面向网页研究的开放权重模型，总参数 321B，每 token 激活 288 个专家中的 8 个，支持 1M token 上下文，可单模型或作为共享权重的多智能体团队运行。Vals AI 测得每项法律研究任务成本 0.09 美元。对读者：研究型 Agent 团队可重点测试其长上下文与多智能体协作模式，并核算实际 token 成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Cohere 推出 North Code：面向企业控制的主权 AI 编码平台</title>
+      <link>https://cohere.com/blog/introducing-north-code</link>
+      <guid isPermaLink="true">https://cohere.com/blog/introducing-north-code</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Cohere Blog · Cohere 发布 North Code，定位为主权 AI 编码平台，Agent 可编写与审查代码、发现漏洞，并运行在企业自选的模型与自有基础设施上，治理集中在统一控制层。这瞄准的是对数据主权与合规有硬要求的 enterprise 客户。对读者：若编码助手因合规无法上云，可把 North Code 列入私有化方案对比，重点核查模型可选范围与审计能力。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Anthropic 给出 AI 原生 SDLC 的起步路径：定目标、找瓶颈、单团队试点</title>
+      <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Claude Blog · Claude 官方博客介绍构建 AI 原生软件开发生命周期的前提条件与三步法：先就目标达成一致，再找出最长等待的瓶颈，最后用一个团队集中修复该瓶颈。文章强调从真实工作流切入而非全面铺开。对读者：想引入编码 Agent 的团队可先量化当前交付链路的最长等待环节，再选一个团队做闭环试点。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>GitHub 指南：用 evals 让 Copilot 更有效</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：GitHub Blog · GitHub 发布分步指南，讲解如何为日常使用的 Copilot 技能构建与改进评测（evals），以可度量的方式提升编码助手效果。这与近期多家厂商强调“从真实工作构建评测”的趋势一致。对读者：团队可先为高频使用的少数技能建立小型评测集，再据此迭代提示与工具配置。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>AWS Quick 接入 Listen Labs MCP，串起客户研究工作流</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AWS 介绍如何把 Listen Labs 的 MCP server 接入 AWS Quick，在一次对话中完成从目标设定到结论输出的客户研究流程，包括设计并启动带人工审批的 AI 主持概念测试、把访谈整理成发现简报，并保存为可复用的 Skill。对读者：做用户研究的团队可参考其“人工审批 + 可复用 Skill”模式，降低 Agent 流程失控风险。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>AWS 谈 Trust in Depth：让 Agent 在可控边界内多做事</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · AWS 以一条航班改签规则为例，说明如何用 AWS Greenlight、面向 Agent 的 IAM 以及 Agent 外部的强制执行机制，把难以撤销的工作安全地委托给 AI Agent。核心思路是把治理放在 Agent 之外而非依赖其自律。对读者：设计 Agent 权限时，应优先考虑外部强制与可回滚机制，而不是只靠提示词约束。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Safari 27.3 引入线程化动画</title>
+      <link>https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：WebKit Blog · WebKit 博客介绍 Safari 27.3 改变了 CSS Animations、CSS Transitions 与 Web Animations API 的运行方式，引入线程化动画以改善主线程繁忙时的动画表现。这属于 Web 平台层面的性能改进。对读者：做复杂动效的团队可在 Safari 27.3 上复测掉帧场景，并留意跨浏览器行为差异。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Vibe Coding 的“无障碍债”</title>
+      <link>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</link>
+      <guid isPermaLink="true">https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Smashing Magazine · Smashing Magazine 文章指出，vibe coding 加速开发的同时会快速累积无障碍债：AI 工具倾向复现不可访问的设计模式，而自动化测试能发现的问题有限。文章建议把无障碍检查嵌入工作流各阶段。对读者：用 AI 生成界面的团队应把键盘可达性与语义化检查纳入 CI，而非只依赖自动扫描。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Node 的 2026：供应链攻击、AI 角色与 Node 26 新发布节奏</title>
+      <link>https://nodeweekly.com/issues/652</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/652</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 年终回顾指出，2026 年 Node 没有单一决定性事件，但供应链攻击、AI 日益增长的角色、竞争运行时的影响以及 Node 26 与新发布节奏贯穿全年。对读者：维护 Node 服务的团队可借此复盘依赖安全与升级节奏，提前规划 Node 26 迁移。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>头条 · Ramp 半年估值近乎翻倍，完成 30 亿美元融资</title>
+      <link>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Ramp 正以 78 亿美元估值融资 30 亿美元，这是其今年第三次融资，资金将用于扩展财务运营平台和不断增长的 AI 工具套件。估值在六个月内近乎翻倍，显示资本市场对「AI + 企业财务」赛道的持续押注。对读者：关注其 AI 工具如何嵌入财务工作流，可作为企业级 AI 产品商业化的观察样本。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 安全审计方 Goodfire 融资 2 亿美元，估值 21 亿美元</title>
+      <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Goodfire 成立于 2024 年，是 OpenAI 近期聘请的少数安全审计机构之一，帮助其理解和控制强大模型。此次以 21 亿美元估值融资 2 亿美元，反映模型可解释性与安全审计正从研究走向独立商业赛道。对读者：模型安全审计需求正在外溢为独立服务市场，值得关注其工具链与合规价值。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Allstate 承认大规模技术宕机由 AI 驱动网络攻击导致</title>
+      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · 保险巨头 Allstate 确认此前的大规模技术中断源于 AI 驱动的网络攻击，目前仍在调查事件范围与影响，但表示预计不会造成重大财务影响。这是 AI 攻击造成企业级运营中断的明确案例。对读者：AI 驱动的攻击已进入生产环境，安全团队应把自动化攻击场景纳入演练与监控。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Meta 在 180 亿美元和解后加码青少年安全功能</title>
+      <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · Meta 将新增青少年安全功能，包括 15 分钟休息提醒，并从明年起把 Instagram 和 Facebook 的青少年使用时长限制为两小时。此举发生在 180 亿美元和解之后。对读者：平台合规压力正转化为产品级限制，青少年相关功能设计需提前纳入合规考量。</description>
+      <category>业界</category>
+    </item>
+  </channel>
+</rss>
