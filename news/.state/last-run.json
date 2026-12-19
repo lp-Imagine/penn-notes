@@ -1,41 +1,44 @@
 {
-  "at": "2026-12-18T23:02:29.989Z",
+  "at": "2026-12-19T23:02:18.195Z",
   "type": "daily",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "candidates": 120,
   "search": {
     "ok": false,
-    "queries": 18,
+    "queries": 21,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "前端 框架",
-        "error": "Status 429"
-      },
-      {
-        "query": "大模型融资",
-        "error": "Status 429"
-      },
-      {
-        "query": "Google Gemini",
+        "query": "大模型",
         "error": "Status 429"
       }
     ]
   },
-  "editorial": 20,
+  "editorial": 15,
   "sections": {
-    "业界": 5,
-    "产品": 5,
-    "模型": 3,
-    "开源": 3,
+    "业界": 3,
+    "产品": 2,
+    "模型": 5,
+    "开源": 1,
     "开发者工具": 3,
     "前端": 1
   },
   "rss": {
-    "ok": 68,
-    "failed": 0,
-    "failures": []
+    "ok": 66,
+    "failed": 2,
+    "failures": [
+      {
+        "id": "hn-mcp",
+        "name": "Hacker News MCP",
+        "error": "Status code 502"
+      },
+      {
+        "id": "hn-ai-agent",
+        "name": "Hacker News AI Agent",
+        "error": "Status code 502"
+      }
+    ]
   },
-  "output": "news/2026-12/ai-news-2026-12-18.md"
+  "output": "news/2026-12/ai-news-2026-12-19.md"
 }
