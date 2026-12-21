@@ -1,52 +1,47 @@
 {
-  "at": "2026-12-20T23:01:43.026Z",
+  "at": "2026-12-21T23:02:14.192Z",
   "type": "daily",
-  "date": "2026-12-20",
-  "candidates": 100,
+  "date": "2026-12-21",
+  "candidates": 120,
   "search": {
     "ok": false,
-    "queries": 13,
+    "queries": 14,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "AI agent",
+        "query": "大模型",
         "error": "Status 429"
       },
       {
-        "query": "LLM open source",
+        "query": "TypeScript Vite",
         "error": "Status 429"
       },
       {
-        "query": "MCP Model Context Protocol",
+        "query": "AI regulation",
         "error": "Status 429"
       }
     ]
   },
-  "editorial": 17,
+  "editorial": 15,
   "sections": {
-    "业界": 5,
-    "产品": 2,
-    "模型": 3,
+    "业界": 4,
+    "产品": 3,
+    "模型": 4,
     "开源": 1,
-    "开发者工具": 4,
-    "前端": 2
+    "开发者工具": 2,
+    "前端": 1
   },
   "rss": {
-    "ok": 66,
-    "failed": 2,
+    "ok": 67,
+    "failed": 1,
     "failures": [
       {
         "id": "hn-ai-agent",
         "name": "Hacker News AI Agent",
         "error": "Status code 502"
-      },
-      {
-        "id": "hn-mcp",
-        "name": "Hacker News MCP",
-        "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-20.md"
+  "output": "news/2026-12/ai-news-2026-12-21.md"
 }
