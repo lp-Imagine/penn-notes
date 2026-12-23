@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-22T23:02:14.088Z",
-  "targetDate": "2026-12-22",
+  "at": "2026-12-23T23:01:57.792Z",
+  "targetDate": "2026-12-23",
   "ok": 65,
   "failed": 3,
   "successes": [
@@ -11,76 +11,10 @@
       "items": 0
     },
     {
-      "id": "wired-ai",
-      "name": "Wired AI",
-      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "items": 2
-    },
-    {
-      "id": "deepmind",
-      "name": "Google DeepMind",
-      "url": "https://deepmind.google/blog/rss.xml",
-      "items": 1
-    },
-    {
       "id": "openai-developer",
       "name": "OpenAI Developer",
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml",
-      "items": 1
-    },
-    {
-      "id": "techcrunch-ai",
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "items": 12
-    },
-    {
-      "id": "xai-news",
-      "name": "xAI News",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml",
       "items": 0
-    },
-    {
-      "id": "cursor-blog",
-      "name": "Cursor Blog",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
-      "items": 0
-    },
-    {
-      "id": "mistral-news",
-      "name": "Mistral AI News",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
-      "items": 1
-    },
-    {
-      "id": "ars-technica-ai",
-      "name": "Ars Technica AI",
-      "url": "https://arstechnica.com/ai/feed/",
-      "items": 3
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/feed.xml",
-      "items": 2
-    },
-    {
-      "id": "meta-ai",
-      "name": "Meta AI Blog",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
-      "items": 0
-    },
-    {
-      "id": "ollama-blog",
-      "name": "Ollama Blog",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml",
-      "items": 0
-    },
-    {
-      "id": "stackoverflow-blog",
-      "name": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/feed/",
-      "items": 4
     },
     {
       "id": "anthropic-research",
@@ -89,28 +23,46 @@
       "items": 2
     },
     {
-      "id": "perplexity-hub",
-      "name": "Perplexity Hub",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml",
-      "items": 0
-    },
-    {
-      "id": "simon-willison",
-      "name": "Simon Willison",
-      "url": "https://simonwillison.net/atom/everything/",
-      "items": 3
-    },
-    {
       "id": "anthropic-news",
       "name": "Anthropic News",
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
       "items": 1
     },
     {
-      "id": "theverge-ai",
-      "name": "The Verge AI",
-      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "items": 4
+      "id": "xai-news",
+      "name": "xAI News",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml",
+      "items": 0
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI News",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "items": 0
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "items": 9
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI Blog",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
+      "items": 0
+    },
+    {
+      "id": "perplexity-hub",
+      "name": "Perplexity Hub",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml",
+      "items": 0
+    },
+    {
+      "id": "claude-blog",
+      "name": "Claude Blog",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
+      "items": 1
     },
     {
       "id": "cohere-blog",
@@ -119,9 +71,39 @@
       "items": 1
     },
     {
-      "id": "codrops",
-      "name": "Codrops",
-      "url": "https://tympanus.net/codrops/feed/",
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "items": 7
+    },
+    {
+      "id": "the-batch",
+      "name": "The Batch (DeepLearning.AI)",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_the_batch.xml",
+      "items": 0
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "items": 0
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "items": 3
+    },
+    {
+      "id": "ars-technica-ai",
+      "name": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/",
+      "items": 1
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "items": 0
     },
     {
@@ -131,27 +113,45 @@
       "items": 2
     },
     {
-      "id": "claude-blog",
-      "name": "Claude Blog",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
-      "items": 1
-    },
-    {
-      "id": "node-weekly",
-      "name": "Node Weekly",
-      "url": "https://nodeweekly.com/rss",
+      "id": "ollama-blog",
+      "name": "Ollama Blog",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml",
       "items": 0
     },
     {
-      "id": "mit-tr",
-      "name": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "items": 2
+      "id": "cursor-blog",
+      "name": "Cursor Blog",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+      "items": 0
     },
     {
-      "id": "frontend-focus",
-      "name": "Frontend Focus",
-      "url": "https://frontendfoc.us/rss",
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "items": 6
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "url": "https://www.marktechpost.com/feed/",
+      "items": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "items": 0
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/rss/",
+      "items": 3
+    },
+    {
+      "id": "stackoverflow-blog",
+      "name": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/feed/",
       "items": 0
     },
     {
@@ -161,9 +161,15 @@
       "items": 0
     },
     {
-      "id": "react-status",
-      "name": "React Status",
-      "url": "https://react.statuscode.com/rss",
+      "id": "javascript-weekly",
+      "name": "JavaScript Weekly",
+      "url": "https://javascriptweekly.com/rss",
+      "items": 0
+    },
+    {
+      "id": "node-weekly",
+      "name": "Node Weekly",
+      "url": "https://nodeweekly.com/rss",
       "items": 0
     },
     {
@@ -173,39 +179,27 @@
       "items": 0
     },
     {
-      "id": "the-batch",
-      "name": "The Batch (DeepLearning.AI)",
-      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_the_batch.xml",
+      "id": "react-status",
+      "name": "React Status",
+      "url": "https://react.statuscode.com/rss",
       "items": 0
     },
     {
-      "id": "javascript-weekly",
-      "name": "JavaScript Weekly",
-      "url": "https://javascriptweekly.com/rss",
-      "items": 1
-    },
-    {
-      "id": "devto-javascript",
-      "name": "DEV JavaScript",
-      "url": "https://dev.to/feed/tag/javascript",
+      "id": "frontend-focus",
+      "name": "Frontend Focus",
+      "url": "https://frontendfoc.us/rss",
       "items": 0
     },
     {
-      "id": "devto-webdev",
-      "name": "DEV Web Dev",
-      "url": "https://dev.to/feed/tag/webdev",
+      "id": "angular-blog",
+      "name": "Angular Blog",
+      "url": "https://blog.angular.dev/feed",
       "items": 0
     },
     {
-      "id": "marktechpost",
-      "name": "MarkTechPost",
-      "url": "https://www.marktechpost.com/feed/",
-      "items": 0
-    },
-    {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/rss/",
+      "id": "smashing-magazine",
+      "name": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/feed/",
       "items": 0
     },
     {
@@ -215,15 +209,15 @@
       "items": 0
     },
     {
-      "id": "smashing-magazine",
-      "name": "Smashing Magazine",
-      "url": "https://www.smashingmagazine.com/feed/",
-      "items": 1
+      "id": "devto-webdev",
+      "name": "DEV Web Dev",
+      "url": "https://dev.to/feed/tag/webdev",
+      "items": 0
     },
     {
-      "id": "mozilla-hacks",
-      "name": "Mozilla Hacks",
-      "url": "https://hacks.mozilla.org/feed/",
+      "id": "devto-javascript",
+      "name": "DEV JavaScript",
+      "url": "https://dev.to/feed/tag/javascript",
       "items": 0
     },
     {
@@ -233,34 +227,22 @@
       "items": 0
     },
     {
-      "id": "martin-fowler",
-      "name": "Martin Fowler",
-      "url": "https://martinfowler.com/feed.atom",
-      "items": 1
-    },
-    {
-      "id": "arxiv-cs-ai",
-      "name": "arXiv cs.AI",
-      "url": "https://rss.arxiv.org/rss/cs.AI",
-      "items": 905
-    },
-    {
-      "id": "arxiv-cs-lg",
-      "name": "arXiv cs.LG",
-      "url": "https://rss.arxiv.org/rss/cs.LG",
-      "items": 948
-    },
-    {
-      "id": "arxiv-cs-cl",
-      "name": "arXiv cs.CL",
-      "url": "https://rss.arxiv.org/rss/cs.CL",
-      "items": 417
-    },
-    {
-      "id": "angular-blog",
-      "name": "Angular Blog",
-      "url": "https://blog.angular.dev/feed",
+      "id": "mozilla-hacks",
+      "name": "Mozilla Hacks",
+      "url": "https://hacks.mozilla.org/feed/",
       "items": 0
+    },
+    {
+      "id": "css-tricks",
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com/feed/",
+      "items": 0
+    },
+    {
+      "id": "codrops",
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops/feed/",
+      "items": 2
     },
     {
       "id": "webkit-blog",
@@ -269,10 +251,34 @@
       "items": 0
     },
     {
-      "id": "juejin-frontend",
-      "name": "掘金前端",
-      "url": "https://juejin.cn/frontend",
-      "items": 14
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "items": 191
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "items": 455
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "items": 492
+    },
+    {
+      "id": "martin-fowler",
+      "name": "Martin Fowler",
+      "url": "https://martinfowler.com/feed.atom",
+      "items": 0
+    },
+    {
+      "id": "zhangxinxu",
+      "name": "张鑫旭",
+      "url": "https://www.zhangxinxu.com/wordpress/feed/",
+      "items": 0
     },
     {
       "id": "ruanyifeng",
@@ -287,33 +293,27 @@
       "items": 19
     },
     {
+      "id": "juejin-frontend",
+      "name": "掘金前端",
+      "url": "https://juejin.cn/frontend",
+      "items": 14
+    },
+    {
       "id": "cnblogs-home",
       "name": "博客园首页",
       "url": "https://feed.cnblogs.com/blog/sitehome/rss",
-      "items": 19
+      "items": 20
     },
     {
-      "id": "sspai",
-      "name": "少数派",
-      "url": "https://sspai.com/feed",
-      "items": 4
+      "id": "36kr",
+      "name": "36氪",
+      "url": "https://www.36kr.com/feed",
+      "items": 29
     },
     {
       "id": "github-blog",
       "name": "GitHub Blog",
       "url": "https://github.blog/feed/",
-      "items": 2
-    },
-    {
-      "id": "aws-ml",
-      "name": "AWS Machine Learning",
-      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "items": 7
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "url": "https://blog.google/technology/ai/rss/",
       "items": 1
     },
     {
@@ -323,10 +323,10 @@
       "items": 3
     },
     {
-      "id": "latent-space",
-      "name": "Latent Space",
-      "url": "https://www.latent.space/feed",
-      "items": 3
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "items": 0
     },
     {
       "id": "infoq-cn",
@@ -335,28 +335,16 @@
       "items": 14
     },
     {
-      "id": "zhangxinxu",
-      "name": "张鑫旭",
-      "url": "https://www.zhangxinxu.com/wordpress/feed/",
-      "items": 0
+      "id": "latent-space",
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "items": 2
     },
     {
-      "id": "36kr",
-      "name": "36氪",
-      "url": "https://www.36kr.com/feed",
-      "items": 24
-    },
-    {
-      "id": "css-tricks",
-      "name": "CSS-Tricks",
-      "url": "https://feeds.feedburner.com/CssTricks",
-      "items": 1
-    },
-    {
-      "id": "langchain-blog",
-      "name": "LangChain Blog",
-      "url": "https://news.google.com/rss/search?q=site:blog.langchain.com+OR+site:blog.langchain.dev+when:14d&hl=en-US&gl=US&ceid=US:en",
-      "items": 0
+      "id": "aws-ml",
+      "name": "AWS Machine Learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "items": 8
     },
     {
       "id": "quantumbit",
@@ -365,10 +353,16 @@
       "items": 10
     },
     {
+      "id": "langchain-blog",
+      "name": "LangChain Blog",
+      "url": "https://news.google.com/rss/search?q=site:blog.langchain.com+OR+site:blog.langchain.dev+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "items": 0
+    },
+    {
       "id": "venturebeat-ai",
       "name": "VentureBeat AI",
       "url": "https://news.google.com/rss/search?q=site:venturebeat.com+AI+when:7d&hl=en-US&gl=US&ceid=US:en",
-      "items": 10
+      "items": 7
     },
     {
       "id": "jiqizhixin",
@@ -383,28 +377,34 @@
       "items": 0
     },
     {
+      "id": "sspai",
+      "name": "少数派",
+      "url": "https://sspai.com/feed",
+      "items": 5
+    },
+    {
       "id": "geekpark",
       "name": "极客公园",
       "url": "https://mainssl.geekpark.net/rss.rss",
-      "items": 13
+      "items": 15
     },
     {
       "id": "leiphone-ai",
       "name": "雷锋网 AI",
       "url": "https://news.google.com/rss/search?q=site:leiphone.com+(AI+OR+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B)+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "items": 41
+      "items": 37
     }
   ],
   "failures": [
     {
-      "id": "hn-ai-agent",
-      "name": "Hacker News AI Agent",
-      "error": "Status code 502"
-    },
-    {
       "id": "msedge-dev",
       "name": "Microsoft Edge Dev",
       "error": "Status code 429"
+    },
+    {
+      "id": "hn-ai-agent",
+      "name": "Hacker News AI Agent",
+      "error": "Status code 502"
     },
     {
       "id": "hn-mcp",

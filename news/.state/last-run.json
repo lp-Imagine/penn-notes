@@ -1,42 +1,46 @@
 {
-  "at": "2026-12-22T23:02:33.340Z",
+  "at": "2026-12-23T23:02:19.205Z",
   "type": "daily",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "candidates": 120,
   "search": {
     "ok": false,
-    "queries": 21,
+    "queries": 20,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "CSS Web Platform browser",
+        "query": "AI regulation",
+        "error": "Status 429"
+      },
+      {
+        "query": "大模型",
         "error": "Status 429"
       }
     ]
   },
   "editorial": 17,
   "sections": {
-    "业界": 5,
+    "业界": 3,
     "产品": 2,
-    "模型": 5,
-    "开源": 2,
-    "开发者工具": 2,
-    "前端": 1
+    "模型": 3,
+    "开源": 1,
+    "开发者工具": 5,
+    "前端": 3
   },
   "rss": {
     "ok": 65,
     "failed": 3,
     "failures": [
       {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
-        "error": "Status code 502"
-      },
-      {
         "id": "msedge-dev",
         "name": "Microsoft Edge Dev",
         "error": "Status code 429"
+      },
+      {
+        "id": "hn-ai-agent",
+        "name": "Hacker News AI Agent",
+        "error": "Status code 502"
       },
       {
         "id": "hn-mcp",
@@ -45,5 +49,5 @@
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-22.md"
+  "output": "news/2026-12/ai-news-2026-12-23.md"
 }
