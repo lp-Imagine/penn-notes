@@ -1,40 +1,36 @@
 {
-  "at": "2026-12-27T23:01:40.485Z",
+  "at": "2026-12-28T23:01:26.634Z",
   "type": "daily",
-  "date": "2026-12-27",
-  "candidates": 81,
+  "date": "2026-12-28",
+  "candidates": 87,
   "search": {
     "ok": false,
-    "queries": 10,
+    "queries": 20,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "人工智能",
+        "query": "OpenAI",
         "error": "Status 429"
       },
       {
-        "query": "Anthropic Claude",
-        "error": "Status 429"
-      },
-      {
-        "query": "LLM open source",
+        "query": "大模型",
         "error": "Status 429"
       }
     ]
   },
   "editorial": 14,
   "sections": {
-    "业界": 3,
-    "产品": 1,
-    "模型": 5,
-    "开源": 2,
+    "业界": 5,
+    "产品": 2,
+    "模型": 3,
+    "开源": 1,
     "开发者工具": 2,
     "前端": 1
   },
   "rss": {
-    "ok": 65,
-    "failed": 3,
+    "ok": 66,
+    "failed": 2,
     "failures": [
       {
         "id": "msedge-dev",
@@ -42,16 +38,11 @@
         "error": "Status code 429"
       },
       {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
-        "error": "Status code 502"
-      },
-      {
         "id": "hn-mcp",
         "name": "Hacker News MCP",
-        "error": "The operation was aborted due to timeout"
+        "error": "Status code 502"
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-27.md"
+  "output": "news/2026-12/ai-news-2026-12-28.md"
 }
