@@ -1,46 +1,45 @@
 {
-  "at": "2026-12-30T23:02:40.273Z",
+  "at": "2026-12-31T23:01:19.898Z",
   "type": "daily",
-  "date": "2026-12-30",
-  "candidates": 120,
+  "date": "2026-12-31",
+  "candidates": 102,
   "search": {
     "ok": false,
-    "queries": 20,
+    "queries": 19,
     "totalQueries": 22,
     "items": 24,
     "failures": [
       {
-        "query": "推理模型",
+        "query": "Meta Llama",
         "error": "Status 429"
       },
       {
-        "query": "AI regulation",
+        "query": "生成式AI",
+        "error": "Status 429"
+      },
+      {
+        "query": "AI agent",
         "error": "Status 429"
       }
     ]
   },
-  "editorial": 13,
+  "editorial": 19,
   "sections": {
-    "业界": 5,
-    "产品": 2,
+    "业界": 1,
+    "产品": 1,
     "模型": 3,
-    "开源": 0,
-    "开发者工具": 2,
-    "前端": 1
+    "开源": 4,
+    "开发者工具": 5,
+    "前端": 5
   },
   "rss": {
-    "ok": 65,
-    "failed": 3,
+    "ok": 66,
+    "failed": 2,
     "failures": [
       {
         "id": "msedge-dev",
         "name": "Microsoft Edge Dev",
         "error": "Status code 429"
-      },
-      {
-        "id": "hn-ai-agent",
-        "name": "Hacker News AI Agent",
-        "error": "Status code 502"
       },
       {
         "id": "hn-mcp",
@@ -49,5 +48,5 @@
       }
     ]
   },
-  "output": "news/2026-12/ai-news-2026-12-30.md"
+  "output": "news/2026-12/ai-news-2026-12-31.md"
 }
