@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 开源</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 06:58:44 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>unkernel：编译到 WebAssembly 的真实 Linux 内核</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Simon Willison · Pooya Parsa（Nitro、H3、UnJS 的维护者）发布 unkernel，自称「编译到 WebAssembly 的真实 Linux 内核」。与 v86 模拟整台计算机不同，unkernel 由以原生 WASM 运行的内核直接处理系统调用，机制更小更快。项目 11 月启动，已吸引大量关注，在浏览器中运行良好。对读者：关注 WASM 与内核边界的团队可跟进其系统调用处理方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>motty：把 SSH、SFTP、VNC/RDP、AI 助手与 MCP 装进一个原生窗口</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：t8y2/motty · motty 是一个 Go 桌面应用，在单个原生窗口中集成 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP，基于 Viva 构建且不使用 webview，也可通过 Docker 在浏览器中运行。对读者：需要统一远程运维与 AI 助手的团队可评估其 MCP 集成方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech：用开源模型构建语音 Agent</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="true">https://github.com/huggingface/speech-to-speech</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：huggingface/speech-to-speech · Hugging Face 开源 speech-to-speech 项目，目标是让开发者用开源模型搭建语音 Agent。对读者：做语音交互产品时可作为自托管基线，先评估延迟与模型组合再决定是否替换商用方案。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Google Cloud 开源 SpannerCG：给编码 Agent 用的代码图</title>
+      <link>https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Google Cloud 开源 SpannerCG，一个供 AI 编码 Agent 通过 MCP 查询的代码图，用以替代逐文件搜索。Google 声称可减少最多 50% 的 token 消耗，但外部测试结果不一。对读者：MCP 接入成本低，建议在自己的仓库上实测 token 节省与召回质量，再决定是否替换现有检索方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>hatchet：面向后台任务、AI Agent 与持久化工作流的编排引擎</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：hatchet-dev/hatchet · hatchet 是一个开源编排引擎，覆盖后台任务、AI Agent 与持久化工作流三类场景。对读者：若自建 Agent 需要可靠的重试、调度与状态持久化，可把它列入与 Temporal 等方案的对比清单。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>字节开源 deer-flow：长时程 SuperAgent harness</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：bytedance/deer-flow · bytedance/deer-flow 是一个开源的长时程 SuperAgent harness，具备沙箱、记忆、工具、技能、子智能体与消息网关，可处理耗时从数分钟到数小时的不同层级任务，覆盖研究、编码与创作。对读者：需要长时程自主任务编排的团队可直接参考其子智能体与沙箱设计，避免从零搭轮子。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Agentic Resource Discovery 1.0 与 Banyan：把 Agent 接到开放数据</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/agentic-resource-discovery</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，目标是让 Agent 能够发现并连接世界上的开放数据资源。对读者：做数据检索类 Agent 的团队可关注该规范，评估是否用它替代自建的资源目录与发现层。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重</title>
+      <link>https://www.qbitai.com/2026/12/520025.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：量子位 · 专注视频生成的 Sand.ai 正式开源旗舰模型 MAGI-2 的基础模型权重与推理代码。该模型 11 月 25 日发布，支持全模态参考、原生音画同步与多镜头调度；开源首日即获多个开源社区与十余家产业伙伴适配，覆盖芯片、算力、推理框架与创作应用。对读者：可先按官方参考配置评估显存门槛，再决定自建还是走托管。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>SGLang v1.0发布：框架自定规范，走向稳定</title>
+      <link>https://www.cnblogs.com/Qiniu-developer/p/24102435</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/Qiniu-developer/p/24102435</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：博客园首页 · 博客园作者介绍，SGLang已运行在几十万张GPU上，v1.0在继续支持新模型之外，明确了参数处理与版本升级规则，把许多过去的静默处理改为显式报错。例如已移除的参数会在启动时报错并给出替代项，过去自动回落默认值只打warning的配置现在直接报错。对读者：升级前应逐条核对Release Notes中的破坏性变更，长期看显式报错能显著降低大规模集群的排查与运维成本。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Cloudsmith 发布 AI 技能注册表，把智能体技能当带版本的包来治理</title>
+      <link>https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：InfoQ 中文 · Cloudsmith 推出 AI Skills 注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理，统一审计与权限控制。该注册表支持语义化版本与 SHA-256 校验，确保技能来源可追溯、内容不可篡改，并提供 GitHub 仓库代理能力，覆盖公私仓场景。对读者：若团队已在多个 Agent 间复用技能或插件，可参考其版本化与校验思路，先建立内部技能清单与来源审计。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MCP 服务器默认返回完整记录，正在放大 Agent 隐私泄露风险</title>
+      <link>https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：InfoQ 中文 · InfoQ 文章指出，MCP 服务器默认返回完整数据记录，导致地址、电话等非必要个人敏感信息被无意暴露于对话日志等下游环节，构成系统性隐私缺口。该问题源于协议设计中的默认行为，而非实现缺陷或模型故障，作者建议工具按需裁剪响应字段，并将 MCP 隐私治理覆盖到完整数据流。对读者：上线 MCP 工具前应默认做字段级最小化返回，并把响应裁剪纳入代码评审清单。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>future-agi：开源端到端 LLM 与 Agent 评测观测平台</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <guid isPermaLink="true">https://github.com/future-agi/future-agi</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：future-agi/future-agi · future-agi 是开源、可自托管的端到端平台，用于评估、观测与改进 LLM 和 AI Agent 应用，覆盖 Tracing、Evals、Simulations、Datasets、Gateway、Guardrails，采用 Apache 2.0 协议。对读者：需要自建 Agent 可观测性栈的团队可将其作为 Langfuse 等方案的替代候选做对比评测。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MinerU：把 PDF 与 Office 文档转成 LLM 可用的 Markdown/JSON</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="true">https://github.com/opendatalab/MinerU</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：opendatalab/MinerU · opendatalab 的 MinerU 将复杂 PDF 与 Office 文档转换为 LLM 就绪的 Markdown/JSON，服务于 Agentic 工作流。对读者：RAG 与文档 Agent 管线可将其纳入解析层候选，重点验证表格与多栏排版的还原质量。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MLflow：面向 Agent、LLM 与 ML 模型的开源 AI 工程平台</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="true">https://github.com/mlflow/mlflow</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：mlflow/mlflow · MLflow 定位为开源 AI 工程平台，覆盖 Agent、LLM 与 ML 模型的调试、评估、监控与优化，并支持成本控制与模型、数据访问管理，面向不同规模团队的生产级 AI 应用。对读者：若团队已在用 MLflow 做实验追踪，可评估把 Agent 评估与监控并入同一平台以减少工具割裂。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>tufazip：用 Transformer 把 10 亿字节维基百科压到 105.39 MB</title>
+      <link>https://tufalabs.ai/research/tufazip/</link>
+      <guid isPermaLink="true">https://tufalabs.ai/research/tufazip/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Lobsters AI · Tufa Labs 的 tufazip 用在线学习的 Transformer 加离线训练初始化，将 10 亿字节维基百科压缩至 105.39 MB，在运行 20 多年的 Large Text Compression Benchmark 上取得第二名。对读者：可关注其在线学习压缩思路，评估在自有语料压缩与存储成本优化上的可借鉴性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Mistral 成立 Discovery 科学团队，开放模型与数据集</title>
+      <link>https://mistral.ai/news/mistral-discovery</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-discovery</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Mistral AI News · Mistral 推出面向科学的新研究团队 Mistral Discovery，将与物理、化学、数学领域的科学家共建开放模型、数据集与工具。对读者：科研团队可关注其开放资产发布节奏，评估用于领域研究的可行性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>LFM3 借助 DFlash2 drafter 在笔记本与手机上提速至 4.5 倍</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Liquid AI 在 Hugging Face 发文介绍，配合 DFlash2 drafters 后 LFM3 在笔记本与手机端最高可提速 4.5 倍。对读者：端侧推理团队可评估投机解码方案在自有模型上的实际加速比。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Prime Intellect 开源 284B 权重 Agent 模型 INTELLECT-4</title>
+      <link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Prime Intellect 发布 INTELLECT-4，这是一个 284B 参数的开放权重 MoE 模型，原生以递归语言模型方式训练。它在 APEX-Agents 1.1 上领先 6 个开放模型，但在 DeepSWE 上落后于 Inkling 2 Small。对读者：自建 Agent 的团队可将其纳入候选，但需按自身任务基准验证实际表现。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>开源社区推出“MIT+禁止 Claude”许可证 MITNC</title>
+      <link>https://36kr.com/newsflashes/4120226075627525?f=rss</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4120226075627525?f=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：36氪 · 针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区推出 MITNC（MIT + NO CLAUDE）许可证。它在 MIT 基础上增加排除条款，将 Anthropic 及其关联方、员工，以及为其利益运行的 Claude、Claude Code 等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重进行训练、微调和评估。对读者：若项目涉及模型训练用途，需评估此类附加条款的兼容性与法律风险。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Databricks 开源 Unity Ontology，争夺企业智能体的上下文层</title>
+      <link>https://latent.space/p/databricks-unity-ontology/</link>
+      <guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Latent Space · Databricks 开源 Unity Ontology，作为其 Genie 企业智能体的上下文层，继续推进「Data + AI」平台战略。对读者：企业智能体的效果越来越取决于上下文与语义层建设，开源方案可作为自建数据上下文层的参考架构。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>CopilotKit 发布 OpenBot：面向企业的开源 Grok Bot 替代品</title>
+      <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · CopilotKit 发布 OpenBot，一个开源智能体工作区，每个 Bot 拥有独立沙箱计算机，团队可在 Kubernetes 上自托管，接入自有 LangChain、ADK 或 Mastra 智能体，并支持白标。对读者：需要自托管智能体平台的企业可评估其沙箱隔离与 BYO 框架的灵活性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Qwen4 harness 适配器：单一 LoRA 适配器覆盖各推理档位的智能体编码</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 博客介绍面向 Qwen4 的 harness 适配器，用单个 LoRA 适配器在各级推理强度下实现高效的智能体编码。对读者：若在自托管模型上做编码智能体，可关注该适配器对推理档位切换的成本收益。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>为 Molmo 3 在 vLLM 中加入分割与无文本指向能力</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Ai2 在 Hugging Face 发文介绍为 Molmo 3 在 vLLM 中增加分割与无文本指向（text-free pointing）能力。对读者：多模态模型的服务化能力正在补齐，做视觉定位应用的团队可跟进 vLLM 侧支持进度。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>阿里开源 OpenGuardrail：为 AI Agent 提供证据闸门</title>
+      <link>https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · 阿里开源 OpenGuardrail，将 Agent 提交的证据转为 ALLOW 或 DENY 决策，用于把关 MCP 工具调用、文件删除和生产发布，目前为 alpha 预览且未公布基准。对读者：Agent 权限治理是落地刚需，可先评估其闸门模型与 MCP 集成方式，但需注意其成熟度。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Hugging Face tokenizers 发布 v1.0.0</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 的 tokenizers 库发布 v1.0.0，主打更快、更正确、跨平台一致。对读者：分词库进入 1.0 稳定版，依赖它的训练与推理管线可评估升级以获取性能与一致性收益。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Anthropic 联合 Arm 推进 Model Hardware Standard</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Anthropic News · Anthropic 与 Arm、HHMI Janelia 合作扩展 Model Hardware Standard，让 AI Agent 能操作更多类型的物理设备，覆盖机器人、Agent 与工具调用方向，并涉及开源。对读者：Agent 与硬件的标准化接口正在形成，关注其协议细节有助于判断机器人集成的可行性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>DeepSeek V4.1-Flash-1214 以 MIT 协议开源权重，支持自主桌面控制</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：VentureBeat AI · VentureBeat 报道，DeepSeek V4.1-Flash-1214 以 MIT 许可证开放权重，并具备自主桌面控制能力。对读者：MIT 协议对商用友好，可纳入本地或私有化部署的候选清单，但需自行验证桌面控制的安全边界。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>worldmonitor：开源实时全球情报面板与 MCP 服务器</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid isPermaLink="true">https://github.com/koala73/worldmonitor</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：koala73/worldmonitor · worldmonitor 是开源实时全球情报仪表盘，同时提供 REST API 与 MCP 服务器，覆盖地缘政治、冲突、航运咽喉、市场与国家风险等实时信息。对读者：需要把外部态势数据接入 Agent 的团队，可直接评估其 MCP 接口的可用性。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>LangBot：让 AI Agent 在各聊天平台里干活</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <guid isPermaLink="true">https://github.com/langbot-app/LangBot</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：langbot-app/LangBot · LangBot 提供可在对话中执行任务的 AI Agent，支持工作流、Agent、知识库编排与插件系统，覆盖 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等平台，并可对接 ChatGPT、DeepSeek、Dify、n8n、Claude、Gemini 等。对读者：需要多渠道客服或群内助手的团队可把它作为集成层候选。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>zed-industries/gpui：Rust 的 GPU 加速 UI 框架</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <guid isPermaLink="true">https://github.com/zed-industries/gpui</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：zed-industries/gpui · Zed 团队开源 gpui，一个面向 Rust 的 GPU 加速 UI 框架，融合即时模式与保留模式两种范式。对读者：追求高性能桌面端渲染的 Rust 项目可关注其范式取舍是否契合自身交互复杂度。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Cloudflare开源Rust推理引擎Infire：prefill比SGLang快44%</title>
+      <link>https://blog.cloudflare.com/open-sourcing-infire/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Cloudflare Blog · Cloudflare用Rust构建推理引擎Infire，采用基于RDMA的分离式prefill以提升GPU效率，在Kimi K2.7 Code上prefill最高比SGLang快44%。现以参考实现形式开源并分享经验。对读者：自建推理服务的团队可研究其分离式prefill设计，评估在长上下文场景的收益。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>英伟达公开Nemotron模型背后的开放数据</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · 英伟达在Hugging Face发布文章，介绍支撑Nemotron系列模型的开放数据。对希望复现或微调同类模型的团队而言，数据构成与处理方式往往比权重更关键。对读者：计划做领域微调的可先研究这批开放数据的许可与配比，再决定是否复用。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Cohere 发布 Transcribe 2.0 与 450M Nano 语音识别模型</title>
+      <link>https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Cohere 发布 Transcribe 2.0，这是一个 2B 参数的开源权重语音识别模型，支持词级时间戳与 14 种语言，采用 Apache 2.0 协议；同时推出 450M 的 Nano 版本面向消费设备，在单张 H100 上达到 8120 倍实时速度。大小双版本覆盖了服务端与端侧两类部署需求。对读者：需要本地或端侧语音转写的项目可优先评估 Nano 版本的速度与精度平衡。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MiniMax 开源 MFlashKV：以 HBM 速度从 SSD 服务 KV Cache</title>
+      <link>https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · MiniMax 开源 MFlashKV，这是一个 GPU 驱动的 NVMe 引擎，可从 SSD 提供稀疏注意力所需的 KV Cache。在 MiniMax-M4 的 Agent 轨迹上，它达到与全 HBM 方案相当的吞吐，随后扩展到 53.8K tokens/s。这为长上下文推理降低显存压力提供了新的工程路径。对读者：部署长上下文或 Agent 服务时，可把 KV Cache 分层存储纳入成本优化选项。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Meta 将 C++ 执行引擎 Velox 交给中立治理</title>
+      <link>https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Meta 已将开源 C++ 执行引擎 Velox 贡献给 Linux 基金会，计划成立由 Google、IBM、Microsoft、NVIDIA 和 Uber 支持的 Velox 基金会，治理这一支撑 Presto C++ 与 Apache Gluten 的底层库。执行引擎的中立化有助于降低单一厂商对数据栈底层的影响。对读者：重度使用 Presto 或 Gluten 的团队可关注基金会路线图，评估版本升级节奏的变化。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Cloudflare 开源新版安全审计 skill，可在任意前沿模型上运行</title>
+      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/new-security-audit-skill/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Cloudflare Blog · Cloudflare 发布开源安全审计 skill 的新版本，称其能发现其他开源工具漏掉的缺陷，可运行在任何现代前沿模型上，并基于其大规模找 bug 的经验构建。把安全审计能力封装成可复用的 skill，是 Agent 工具化的一种务实形态。对读者：可将其接入 CI 或代码审查流程做补充扫描，但需自行验证误报率后再决定是否阻断合并。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>WAG：面向安全 Agent 访问的开放标准</title>
+      <link>https://claude.com/resources/articles/workload-authorization-grant</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/workload-authorization-grant</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Claude Blog · Anthropic 提出 Workload Authorization Grant（WAG），基于 OAuth 构建，为每个 Agent 赋予可追溯身份，并对其可访问的工具与系统做范围限定。对读者：多 Agent 系统应尽早引入按 Agent 粒度的身份与授权，避免共享凭证带来的审计盲区。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡实现实时证明</title>
+      <link>https://www.qbitai.com/2026/12/515845.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515845.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：量子位 · 蚂蚁数科旗下蚂蚁链宣布开源自研零知识证明虚拟机 zkDTVM，可在保护数据隐私的前提下保障计算可信、结果可验证，并称一张显卡即可实现实时证明。此举被视为后量子时代纯哈希密码学路线的工程化实践。对读者：涉及隐私计算与链上验证的团队可评估其性能与集成成本。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Hugging Face：Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Hugging Face Blog · Hugging Face 博客发布《Harness Adapters for All, Now!》，围绕 harness 适配器展开，延续其在开源模型与工具链生态上的推进。原文摘要信息有限，具体能力需查阅正文。对读者：若在做多模型或多 harness 的统一接入，可跟进该文以了解适配层的通用做法。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>MiniMax H3 的 ncnn + Vulkan 移植属实：Apache-2.0、两周约 1.6K star</title>
+      <link>https://juejin.cn/post/7715690531715743807</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7715690531715743807</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：掘金人工智能 · 事实核查文章确认 github.com/nihui/h3-ncnn-vulkan 项目真实存在，由 ncnn 框架作者 nihui 于 2026-11-19 建立，两周内约 1.6K star，采用 Apache-2.0，零依赖单文件、Vulkan 通用显卡、BF16/FP32 不量化，权重流式加载。文章同时指出视频转述存在三处错误或过时信息。对读者：跟进本地推理移植项目时先核对仓库与量化版本，避免被二手视频结论带偏。</description>
+      <category>开源</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 模型</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 06:58:44 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>头条 · SpaceX 推出 Grok 5 测试版，首次回复速度提升约六成</title>
+      <link>http://www.geekpark.net/news/376244</link>
+      <guid isPermaLink="true">http://www.geekpark.net/news/376244</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：极客公园 · SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，称其在 Grok Bot 中生成首次回复的速度提高约 60%。Grok 5 主要面向编码和工程场景，覆盖芯片设计、车辆仿真与开放性研究问题；SpaceX 表示其在 SpaceX 和特斯拉的真实工程基准测试中超过其他所有前沿模型，Artificial Analysis 智能指数得分为 60，上一代 Grok 4.7 为 34。对读者：工程团队可关注其真实工程基准表现，但需等待第三方复现后再纳入选型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Grok 5 在 FrontierRSI 登顶：综合第 3，知识与 AI 研究第 1</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Latent Space · Latent Space 的 AINews 指出，Grok 5 在 FrontierRSI 上拿下第 1，综合排名第 3，在知识工作与 AI 研究两个维度位列第 1，并超过 Gemini 4 Neon。文章同时提出一个值得追问的问题：如果去掉 Claude 拒绝的四个任务，Grok 5 是否仍然胜出。对读者：看榜单时留意任务集是否被筛选，别只看总排名。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Grok 5 与 River-1-Base：两家实验室在年末同日发模型</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · Simon Willison 记录，2026 年最后一天两家实验室同时发布新模型。SpaceX Super Intelligence 宣布 Grok 5，内部基准称其在 SpaceX 与特斯拉真实工程基准上超过所有公开模型；Artificial Analysis 将其与 Gemini 4 Neon 评为持平，略低于 OpenAI 与 Anthropic 最强模型，得分 60 比 SpaceX 上一代最强模型高 25 分。对读者：年末集中发版容易造成评测噪声，建议等一周再对比。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>CMU 提出 Latent Space Programming，MiniMax-H3 在 Physics-IQ 从 39.8% 升至 64.9%</title>
+      <link>https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 卡内基梅隆大学研究人员提出 Latent Space Programming，一种无需训练的方法：由 LLM 编辑冻结生成模型的潜空间。作者报告 MiniMax-H3 在 Physics-IQ Verified 上从 39.8% 提升到 64.9%。对读者：训练无关的潜空间编辑为视频生成模型的能力提升提供了低成本路径，值得复现验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Sabi 发布非接触式 EEG 芯片 Nimbus-1，输入电容 0.5 pF</title>
+      <link>https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Sabi 公布 Nimbus-1，一款无需凝胶、可隔着头发读取脑信号的非接触式 EEG 芯片，其 0.5 pF 输入电容比 TI 的 ADS1299 低 40 倍。但公司尚未公布人体记录数据。对读者：硬件参数亮眼但缺少人体实测，评估时需等待第三方验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Qwen Image 3.5 与 Audio 4 发布，但 Qwen 不再开源</title>
+      <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Latent Space · Latent Space 的 AI 新闻梳理指出，阿里一次性推出图像模型 Qwen Image 3.5（位列第三）与语音模型 Qwen Audio 4（TTS 第一），但新一代模型「不再开源」。这与 Qwen 此前以开源建立生态的路线形成明显转折。对读者：依赖 Qwen 开源权重做本地部署或微调的团队，需要重新评估后续版本的许可与可得性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 三款托管语音模型上线：Live 每分钟 0.039 美元</title>
+      <link>https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 阿里 Qwen 发布 Qwen-Audio-4 系列三款托管语音模型：Live 支持全双工对话，按活跃分钟计费 0.039 美元；ASR 覆盖 153 种语言；TTS 覆盖 138 种语言，并支持声音与风格分离控制。对读者：全双工实时语音的按分钟计价方式便于估算客服、陪伴类场景的单位成本，可先做小流量压测再决定是否替换现有方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>阿里 Qwen 发布 Qwen-Image-3.5，支持 100+ 轮图像编辑</title>
+      <link>https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 阿里 Qwen 团队发布托管式图像生成与编辑模型 Qwen-Image-3.5，在 Arena 单图编辑榜得分 1,481，支持 10 张参考图，按每 1K 输出 0.012 美元计费，且不开放权重。对读者：若需多轮图像编辑能力，可先按该定价估算成本，并注意其闭源属性带来的迁移风险。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Telegram 开源 34 MB 语音识别模型 TinyASR，协议改为 Apache 2.0</title>
+      <link>https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Telegram 将其端侧语音识别库 TinyASR 从 GPL-3.0 改为 Apache 2.0 协议，模型体积约 34 MB，覆盖 75 种语言（语言包 30 至 38 MiB），但在英语场景下 Apple Speech 仍领先。对读者：Apache 2.0 更利于商业集成，可评估其在多语种端侧转写中的性价比。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>什么是 Agent Harness：它如何工作、成本多少、在哪里失效</title>
+      <link>https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · MarkTechPost 的指南解释了 Agent Harness 这一概念：它是包裹在 AI 模型外、让模型真正干活的软件层，负责运行循环、提供工具、检查每一步动作并决定何时停止，文章还讨论了其成本与失效场景。对读者：自建智能体时，先想清楚 harness 的循环控制与动作校验，往往比换模型更影响可靠性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · 阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶全球第一</title>
+      <link>https://www.qbitai.com/2026/12/520085.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520085.html</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：量子位 · 12 月 30 日阿里发布 Qwen-Audio-4 系列，含实时交互 Live、语音合成 TTS、语音识别 ASR 三款专项模型。TTS 在 Artificial Analysis 语音模型榜的语音合成与声音复刻两项登顶全球第一；ASR 可识别语言扩展至 153 种并支持实时分离多说话人；Live 为原生全双工实时语音模型，可在连续对话中执行复杂任务。对读者：语音交互类产品可优先评估其 API 成本与延迟，但需留意 Qwen 新一代模型已不再开源。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>DeepMind 为 Gemini Carbon 与 Neon 加入密码分析防护</title>
+      <link>https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 在 Gemini Carbon 与 Neon 上推出密码分析防护，阻止模型协助破解广泛使用的密码学算法；后量子迁移、安全评审与教科书式学习仍被允许，但官方未公布拒绝率。对读者：安全团队应实测这些边界在自有场景下的误拒与漏拒，不能只依赖厂商声明。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 2026 年 60 项重大发布回顾：Gemini 4、Gemini Omni、Pixel 11 在列</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Google AI Blog · Google AI 博客以逐月时间线回顾 2026 年 60 项重要发布，涵盖 Gemini 4、Gemini Omni、Pixel 11 等模型与产品更新。对读者：这份时间线适合作为年度技术选型的对照表，用来核对自家依赖的模型版本与生命周期节点。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>实测 Kimi K3.2 Flash：视觉审美仍是国产模型天花板</title>
+      <link>https://juejin.cn/post/7724614148995022899</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7724614148995022899</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 掘金作者用 3D 鹈鹕、蒙娜丽莎、雪国列车与剪辑工作台四个案例实测 Kimi K3.2 Flash，认为其视觉审美仍属国产模型第一梯队，但速度与超长链路工程能力距前沿旗舰仍有差距。对读者：视觉创意类任务可优先试用，长链路自动化流程则需另配更强模型或拆分步骤。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>25 个官方 MCP 首轮烧掉 31 万 Token，乱截断反贵 13.27%</title>
+      <link>https://juejin.cn/post/7724586589321773099</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7724586589321773099</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 掘金实测显示，25 个官方 MCP 首轮即消耗 31 万 Token，改用 Skills 后本机实测降幅达 99.35%；复现 140 轮 KV 缓存基准并代入三家费率后，朴素截断反而贵 13%–71%。对读者：接入 MCP 前应先做上下文预算与缓存命中评估，别用粗暴截断当省钱手段。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>OpenAI连发8篇论文，宣称完整证明BSD猜想</title>
+      <link>https://www.qbitai.com/2026/12/519877.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519877.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：量子位 · 量子位报道，OpenAI在GitHub一口气放出8篇数学论文，宣称完整证明困扰数学家60多年的BSD猜想，该猜想属七大千禧年数学难题，悬赏100万美元。论文共2478页、近430万行形式化证明代码，距上次宣布攻克核心部分不到10天，并构建了名为&quot;综合算术上同调&quot;的新理论。对读者：AI在形式化数学上的推进速度值得持续跟踪，但宣称与同行评审之间仍有距离，引用前应等待独立验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一，成本节省率最高66.5%</title>
+      <link>https://www.qbitai.com/2026/12/519915.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：量子位 · 量子位报道，openJiuwen的JiuwenRouter系列在两个公开模型路由评测中领先。在LLMRouterBench性能与成本榜，每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至42.03美元，成本节省率66.54%排名第一；质量优先档平均分69.77%，相对最强单模型提升5.78%。对读者：多模型路由已是可量化的降本手段，成本敏感型应用可把路由层纳入架构评估。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>KVBits方法将LLM内存缓存压缩72倍至每token 2KB</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNc29GWGkxSk9pZGtUVEFSVFJIYVVFX1d1Q3dibFYyVV9CeHhtSGE0UnRlNDRlSk54UGVzWjRMaG5OMnVOTGc5aUVlNjNVWFZwSkl5dU9UMzRUOVVqaXhqNGFqcF9talZOa0pDQnhRN2RYSjgyb1owdnJfb2tOdVVGU0QyVEQxUEZpTXVDRkFn?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxNc29GWGkxSk9pZGtUVEFSVFJIYVVFX1d1Q3dibFYyVV9CeHhtSGE0UnRlNDRlSk54UGVzWjRMaG5OMnVOTGc5aUVlNjNVWFZwSkl5dU9UMzRUOVVqaXhqNGFqcF9talZOa0pDQnhRN2RYSjgyb1owdnJfb2tOdVVGU0QyVEQxUEZpTXVDRkFn?oc=5</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MLQ.ai · MLQ.ai报道，新提出的KVBits方法把LLM的内存缓存压缩72倍，降至每token 2KB。若数据成立，这将显著降低长上下文推理的显存占用，对高并发推理服务的成本结构有直接影响。对读者：KV缓存压缩是推理成本的关键杠杆，建议关注该方法的开源实现与在主流推理框架中的落地进度。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>CyberTofue 发布 72.9M 参数推理模型 Superintelligence 1</title>
+      <link>https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · CyberTofue 发布 Superintelligence 1，这是一个 72.9M 参数、在 20B tokens 上预训练的推理模型，1.1.0 版本报告 GSM8K 18.95%、SciQ 79.40%，并公开了训练代码。对读者：小参数推理模型适合做端侧或教学实验，可对照其训练代码复现基线，再判断是否值得替换现有小模型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>研究者剥离 Qwen 模型 97% 神经元，推理核心仍完好</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：The Decoder · The Decoder 报道，研究者从阿里巴巴 Qwen 模型中剥离 97% 的神经元后，发现其推理核心依然完整。这一结果对模型压缩、稀疏化部署与可解释性研究都有参考价值。对读者：关注稀疏化剪枝在自家模型上的复现实验，可能为端侧部署打开新空间。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · 蚂蚁百灵开源 Ling-3.3-flash：参数不变，智能指数从 30 升至 41，登顶开源 Flash 模型榜</title>
+      <link>https://www.qbitai.com/2026/12/519715.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519715.html</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：量子位 · 蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash，延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率上实现跃级提升。据 Artificial Analysis 智能指数 v5.1.1，其综合得分从 3.2 版本的 30 分升至 41 分，位居全球开源模型第二、开源 Flash 模型首位；定价为每百万 Token 输入 2.2 元、输出 8.8 元，缓存命中 0.22 元。对读者：若在评估高性价比 Agent 底座，可将其纳入开源 Flash 档位的首选对</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Ling-3.3-flash 复杂任务比肩前沿模型，Token 时延降低 50%，已完成平头哥真武适配</title>
+      <link>https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：InfoQ 中文 · InfoQ 报道称，Ling-3.3-flash 是蚂蚁百灵开源的新一代原生多模态 MoE 模型，聚焦复杂 Agent 任务执行与长上下文推理，在不增加总参量的前提下综合智能指数提升 37%，支持 100 万 Token 上下文并原生处理文本、图像、视频，MoE 架构下每 Token 激活 250 亿参数。报道还提到该模型已完成对平头哥真武系列 AI 芯片的适配，Token 时延降低 50%。对读者：关注国产芯片适配进展的团队可跟进其推理部署方案，评估在自有算力上的落地成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Neutrino-2 把 26.4B 推理模型塞进 4.8GB 文件，MacBook Air 上跑出 102 tokens/s</title>
+      <link>https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Tom&amp;#39;s Hardware · 据 Tom&apos;s Hardware 报道，一家 AI 初创公司将 26.4B 参数的推理模型压缩进 4.8GB 文件，面向无风扇 MacBook Air 与 8GB 显存 Nvidia GPU，Neutrino-2 实测达到 102 tokens/s，但早期测试者反馈存在无限循环问题。对读者：端侧推理的压缩收益值得关注，但上线前务必对循环与稳定性做压力测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>DeepSeek Search API 新增图像搜索，支持文本、图像与区域查询</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQeE5NN05ZS05KdUJEZ2w5RFI2c01jeDZoY1BnakNSblBJbHZ5WTlQNFFlZEIyYU9xaHF0UjFqdTdRUTVwakZDUUQ0T2c0R0xXbUhaTTQ1NmhNdEJVbzNrRkFOS2c1UUF1RGFYVC1HcmRFOXJtbXBJMXdJSHF1MGJPM2lvckJRclU0RGpQYWpSaVBaTnFBRXhfUXYtY0RuNFV4aWI0?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiowFBVV95cUxQeE5NN05ZS05KdUJEZ2w5RFI2c01jeDZoY1BnakNSblBJbHZ5WTlQNFFlZEIyYU9xaHF0UjFqdTdRUTVwakZDUUQ0T2c0R0xXbUhaTTQ1NmhNdEJVbzNrRkFOS2c1UUF1RGFYVC1HcmRFOXJtbXBJMXdJSHF1MGJPM2lvckJRclU0RGpQYWpSaVBaTnFBRXhfUXYtY0RuNFV4aWI0?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：news.lavx.hu · DeepSeek Search API 新增图像搜索能力，支持以文本、图像以及区域作为查询条件。对需要多模态检索的 Agent 应用，这意味着可以在同一搜索接口里组合图文与地域约束。对读者：若产品已有图文混合检索需求，可先小流量验证其区域查询的召回质量与延迟。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>范式智能开源 4B 端侧机器人规划模型 Phai-E1</title>
+      <link>https://www.qbitai.com/2026/12/519396.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519396.html</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：量子位 · 范式智能发布并开源端侧机器人规划模型 Phai-E1，参数量 4B，接入 PhanthyMotus 具身 Agent 框架，主打本地部署、快速响应与无网环境长程任务规划；后训练数据覆盖 100,000+ 条真机与仿真轨迹，训练目标含规划、任务分解、tool calling 与失败重规划。官方称无网环境可逼近 GPT-6.3 Astra 级机器人规划。对读者：端侧小模型做规划层是具身智能降本路径，可关注其开源权重与实机复现结果。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>单机 8×H20-3e 部署 DeepSeek-V4.1-Flash-1214 实录</title>
+      <link>https://juejin.cn/post/7723052722010964008</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723052722010964008</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 文章记录在单机 8×H20-3e 141GB 上，使用 GPUStack v2.3.1 与 vLLM 0.35.0 部署 DeepSeek-V4.1-Flash-1214 的完整过程，包含启动配置与踩坑细节。对读者：同类国产卡多机部署可参考其版本组合与显存分配思路，先小规模验证再扩容。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>PeerEval：用同行评审给 LLM 排名的开源工具与榜单</title>
+      <link>https://arxiv.org/abs/2612.39779</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：arXiv cs.CL · 论文提出 PeerEval，让每个模型回答相同问题、互相匿名评审成对答案并交换显示顺序，再用 PRD Peer Rank 按「评委自身答案被同行评价的好坏」加权聚合，以缓解单一评委的自我偏好，并报告 bootstrap 置信区间。对读者：自建评测时可用同行评审加权思路替代单一裁判模型，降低偏好偏差。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Helium：1M 上下文，定价 $1.50/$7.50</title>
+      <link>https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Google DeepMind 发布 Gemini Helium，一款面向编码与子 Agent 的快速 1M 上下文模型，在 Artificial Analysis Index 上得分 55，并维持 Hydrogen 的 $1.50/$7.50 定价，但 xhigh 思考模式输出较为冗长。对读者：长上下文编码场景可将其纳入候选，但需为冗长推理预留 token 预算并做输出裁剪。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-6.2 Cyber：ExploitBench Plus 得分 82.7%</title>
+      <link>https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · OpenAI 推出安全专用模型 GPT-6.2 Cyber，可发现漏洞、修补二进制文件并测试自身修复，在 ExploitBench Plus 上得分 82.7%，定价为每百万 token $40/$200，仅限部分 Daybreak Red 客户使用。对读者：安全自动化能力正在被封装为高价专用模型，企业需评估自建与采购的边界及数据出境风险。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>微软开源 Agensh 1.5：16 个编码 Agent 以更低成本胜过 1 个</title>
+      <link>https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 微软研究院发布开源多智能体框架 Agensh 1.5，采用无主 Agent 设计。在相同的 96 agent-hours 下，16 个 Claude Agent 在 5 个高难度 ProgramBench 任务上达到 75.7%，高于单 Agent 且成本更低。对读者：多 Agent 并行并非只堆算力，无主协作架构值得在编码流水线中做小规模对照实验。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Claude 5.6 的 JSON 输出不再保证合法，坏了照收钱：4 处必查</title>
+      <link>https://juejin.cn/post/7722734622572003362</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7722734622572003362</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 掘金文章指出，Claude 5.6 起结构化输出可能永远不符合你的 schema：接口返回 200、照常计费、SDK 不重试。作者给出 4 处必查项和一段可立即运行的自测。对读者：依赖 JSON 输出的服务应加 schema 校验与失败重试/降级逻辑，不能把“返回 200”当作成功。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · Claude Opus 5.6 与 Sonnet 5.6 被指「拒绝做数学」，Anthropic 安全护栏引争议</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：The Verge AI · Anthropic 周一发布 Claude Opus 5.6 与 Sonnet 5.6，称其为迄今最智能的公开模型，但同时封锁其协助预训练新模型，并在生物、数学等高风险领域实施「保守」防护。数学家反映新护栏让两款模型在部分研究中几乎不可用，Anthropic 尤其担心模型被用于破解加密。对读者：若依赖 Claude 做数学或密码学相关工作，需先实测 5.6 的拒答边界，并准备替代模型或本地部署方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Mistral 同日发布 74.99 美元 Max 档与「Bell Labs 式」科学团队</title>
+      <link>https://juejin.cn/post/7722374273641840666</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7722374273641840666</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 12 月 22 日 Mistral 发布 74.99 美元的 Vibe Max 订阅档，并宣布成立 Discovery 科学团队，作者对照两页公告与 423 条 HN 评论做了梳理。对读者：可关注 Mistral 高端档的定价与科学团队方向，判断其是否值得纳入多模型备选。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>模型内卷、MITNC 与 Kimi 3.2 Flash：三件事速览</title>
+      <link>https://juejin.cn/post/7722413897471803401</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7722413897471803401</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：掘金人工智能 · 作者认为模型跑分交替领先，不必追着新品换，手里有两家顺手的即可；同时提到支持 MITNC 抵制 Anthropic，并称 Kimi 3.2 Flash 快且便宜，日常任务推理开 high 档即可。对读者：选型上可优先稳定使用两家中意模型，把新模型当作按需试用而非必换。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，API 价格持平</title>
+      <link>https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：VentureBeat AI · Anthropic 推出 Claude Opus 5.6 和 Claude Sonnet 5.6，API 定价与前代保持一致，同时首发 Claude 3D Builds 与新的多智能体 Constitution。Artificial Analysis 数据显示 Opus 5.6 以 65 分登顶智能指数，较前代最高分 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分，且每任务成本不到 Fable 5.2 的一半。对读者：若在评估模型选型，可优先用 Opus 5.6 的低 effort 档位做成本对比测试。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Anthropic 新模型附带争议性 AI 研究限制</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：The Verge AI · Anthropic 在发布 Claude Opus 5.6 与 Sonnet 5.6 的同时，宣布从下一代 Opus 模型起扩大对 Claude 用于 AI 研究的限制，首先禁止预训练相关研究。联合创始人 Sam McCandlish 在博客中承认「我们预计这一做法不受欢迎」。对读者：依赖 Claude 做模型研究的团队需提前评估合规边界，避免关键实验被阻断。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Claude 5.6 双模型发布，但使用范围受新限制约束</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · Simon Willison 指出 Claude Sonnet 5.6 与 Opus 5.6 定价与前代相同但能力大幅提升，订阅用户假期期间可享 2 倍用量上限与一次免费重置。不过发布被 Anthropic 新的研究用途限制公告所笼罩。对读者：假期是低成本试用新模型的窗口，但需留意账户用途条款。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Artificial Analysis：Opus 5.6 智能指数登顶，成本减半</title>
+      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · Artificial Analysis 评测显示 Claude Opus 5.6（max）智能指数 65 分，较此前最高分 Fable 5.2 提升 3 分、较 Opus 5.5 提升 10 分，每任务成本不到 Fable 5.2 的一半；低 effort 档位 59 分已高于 Opus 5.5 的 max 档 55 分。对读者：低档位即可超越旧版顶配，值得重新校准默认推理档位以省成本。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>OpenAI 更新安全案例方法：如何决定训练启动或暂停</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：OpenAI Blog · OpenAI 说明其使用 safety cases 决定何时启动或暂停一次训练运行，并公开了团队如何评估对齐、遏制与监控三个维度，同时发布了脱敏版安全案例。对读者：做模型训练治理的团队可参考其评估框架设计内部上线门槛。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>头条 · Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Anthropic News · Anthropic 推出新一代 Claude Opus 5.6 与 Claude Sonnet 5.6，官方称两款模型在编程、分析与视觉工作上更智能：Opus 5.6 面向复杂编程、知识工作与交互式产物，Sonnet 5.6 则提升日常报告、评审与缺陷修复的质量。对读者：若团队重度依赖编码与文档工作流，可优先在 Opus 5.6 上做基准对比再决定升级节奏。</description>
+      <category>模型</category>
+    </item>
+  </channel>
+</rss>

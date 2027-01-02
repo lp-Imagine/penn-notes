@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态 · 前端</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 06:58:44 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>Chrome 157 默认启用 HTML-in-Canvas，Canvas 获得 HTML 交互能力</title>
+      <link>https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Chrome 157 正式推出 HTML-in-Canvas API，让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景，并保留无障碍、文本选择、查找、翻译等原生 Web 能力，支持 content=&quot;drawable&quot; 声明。同时该能力也带来新的隐私争议。对读者：做富交互可视化前先评估隐私与兼容性，别把关键交互只押在这一新 API 上。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Ladybird 放出 Windows 版：JS 引擎由 Claude Code 两周翻成 2.5 万行 Rust</title>
+      <link>https://juejin.cn/post/7725413599820709898</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725413599820709898</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 12 月 30 日 Ladybird 发布 Windows 版 2026.53.0，次日推送 2026.53.1。该浏览器不 fork Chromium、Gecko 或 WebKit，引擎从零编写；其 JS 引擎由 Claude Code 在两周内翻成 2.5 万行 Rust，0 回归。GitHub 上已有 73,411 星、963 个未关 issue，仓库语言标签已变为 Rust。对读者：可装来体验，但暂不宜作为主力浏览器。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>长任务：主线程上的 50ms 天花板</title>
+      <link>https://juejin.cn/post/7725377078680027155</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725377078680027155</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · W3C 规范定义，主线程上执行超过 50 毫秒的任务即为长任务。文章解释 60fps 下每帧只有 16.67ms，还要留给样式计算、布局、绘制与用户输入响应，一个 50ms 任务等于吃掉 3 帧预算。对读者：用 Long Tasks API 监控线上长任务，把重计算拆到 Worker 或分片调度。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>百万行日志别用 readFileSync 硬读：Node.js 流式分块 + Worker 池实测</title>
+      <link>https://juejin.cn/post/7725323486566547492</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725323486566547492</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者用 Node v22.23.4 在 10 核 macOS 上做对照：100 万行、124 MiB 日志用 readFileSync 加 split 的基线峰值常驻内存约 534 MB、耗时约 0.45 秒；改用流式分块加 Worker 池后耗时约为原来的 1/3，峰值内存降 44%。对读者：日志处理类脚本优先用流式读取与 Worker 池，别等内存先于 CPU 撑不住。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Storybook 11 发布：把 AI 编码智能体当一等用户</title>
+      <link>https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Chromatic 发布 Storybook 11，定位为人类与 AI 编码智能体共用的 UI 工作台，把智能体列为一等用户。新增四大官方工作流技能、无界面 CLI 与 CSF 4 Factory API，并支持多框架的智能体就绪文档生成。对读者：组件库团队可借无界面 CLI 把 Storybook 接入 CI 与 Agent 工作流，让 AI 改 UI 时有可验证的基线。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>backdrop-filter 为什么卡：毛玻璃的渲染成本与优化实测</title>
+      <link>https://juejin.cn/post/7725063359649677347</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725063359649677347</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章从现代 UI 标配的毛玻璃效果切入：CSS 里一行 backdrop-filter: blur(12px) 写起来毫无负担，但实际渲染成本不低。作者结合实测拆解了模糊层的合成开销与优化手段。对读者：导航栏、弹窗遮罩等大面积模糊区域应做性能预算，低端设备上考虑降级为半透明纯色。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Chrome 扩展直连桌面端与 PS：MV3 跨进程桥接与安全边界</title>
+      <link>https://juejin.cn/post/7725285847298686976</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725285847298686976</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章以设计师效率工具为例，讲 Chrome 扩展如何把浏览器里的高清参考图一键送进本机 Photoshop 或桌面设计客户端画板，涉及 MV3 下的跨进程桥接、二进制直传与安全边界设计。对读者：MV3 的 Service Worker 生命周期与本地通信限制是主要坑点，做类似桥接前应先定好权限与校验边界。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>一个人维护 50 多个投稿系统适配：978 条回归测试的活法</title>
+      <link>https://juejin.cn/post/7725268026102317082</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725268026102317082</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者维护一个盯投稿状态的浏览器扩展，需适配 50 多个投稿系统。文中记录如何用 node --test、mock fetch、linkedom 与离线浏览器回归攒下 978 条测试，做到改一个平台不连累其他平台。对读者：多站点适配类扩展的核心资产是回归测试而非适配代码本身，值得照搬这套分层测试结构。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Vite 开发服务器曝远程代码执行漏洞，请尽快升级</title>
+      <link>https://juejin.cn/post/7724927875980869651</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7724927875980869651</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 掘金前端文章提醒，Vite 启动的开发服务器（npm run dev）存在远程代码执行漏洞。该漏洞不影响站点访问者，但对开发者本机有风险，尚未修复的应尽快升级。对读者：立即检查项目依赖的 Vite 版本并升级，同时避免把开发服务器暴露在不可信网络。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Parcel 3 Alpha 用 Rust 重写，冷构建提速 100 倍</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXdiaXk4alhZSmhJZjhIdks2SGFPQ1owM3p6MUJFeVZQakZNVmZDM1RlS1Q2OU5FZTZSWDBxRFAyRzJMdmNDUURTV2VNQmIwRWp2T2dQN3QxeVdHVDJOVVFUdW1GQy1wQ2Utd2NTMWhCTWlhT3A5cVRPMWtsOHA3VENqeEhFaWJhaDVuN0twM3BaWHFIQUE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXdiaXk4alhZSmhJZjhIdks2SGFPQ1owM3p6MUJFeVZQakZNVmZDM1RlS1Q2OU5FZTZSWDBxRFAyRzJMdmNDUURTV2VNQmIwRWp2T2dQN3QxeVdHVDJOVVFUdW1GQy1wQ2Utd2NTMWhCTWlhT3A5cVRPMWtsOHA3VENqeEhFaWJhaDVuN0twM3BaWHFIQUE?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：news.lavx.hu · Parcel 3 Alpha 发布，核心以 Rust 重写，官方称冷构建速度提升 100 倍。这是继此前多轮构建工具 Rust 化之后的又一例。对读者：若项目仍受困于冷启动与 CI 构建时长，可关注 Alpha 的实测数据，但生产迁移建议等稳定版与插件生态补齐。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Rstest 1.0 发布：基于 Rspack 加速 JS 测试</title>
+      <link>https://juejin.cn/post/7724558571690475570</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7724558571690475570</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · Rstest 1.0 正式发布，这是基于 Rspack 的 JS 测试框架，兼容 Jest 与 Vitest，Reporter 与 JS API 已定稿；官方称典型耗时下降 5%–16%，jsdom 场景内存下降超 30%。对读者：已有 Jest/Vitest 项目可先在 CI 中并行试跑，重点对比冷启动与内存占用。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>前端处理大图预览与画布编辑的5个内存雷区</title>
+      <link>https://juejin.cn/post/7724200563361447963</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7724200563361447963</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 掘金文章指出，前端一旦涉及高清图片上传预览、局部涂抹选区或浏览器内直接编辑，最容易在开发机上跑得飞快，到用户那台8GB内存轻薄本或Safari上就整页白屏崩溃。原因往往不是逻辑写错，而是忽略了Canvas上限、WebGPU纹理释放等内存边界。对读者：图片与画布类功能应把内存上限与释放时机写进验收清单，并在低配设备与Safari上做专项回归。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>rAF 和 rIC：一个抢帧，一个捡漏</title>
+      <link>https://juejin.cn/post/7723511332868653110</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723511332868653110</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章梳理浏览器两个调度 API：requestAnimationFrame 与 requestIdleCallback，解释浏览器何时动手改样式、何时处理空闲任务，以及两者在帧预算中的分工。对读者：做动画与重计算任务时，把视觉更新交给 rAF、把非紧急工作交给 rIC，可减少掉帧与主线程阻塞。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>前端图片偏色踩坑：Display-P3、ICC 与 Canvas 导出 sRGB</title>
+      <link>https://juejin.cn/post/7723142026289004571</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723142026289004571</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章复盘电商后台与内容编辑器中常见的图片偏色问题：MacBook 与 iPhone 拍摄的广色域（Display-P3/AdobeRGB）图片经 Canvas 重编码后丢失 ICC 配置文件，浏览器默认按 sRGB 解释导致饱和度塌陷。文中从底层原理到可复用代码给出色彩保真与统一转 sRGB 的方案。对读者：上传压缩链路应显式读取并保留 ICC，或在导出前统一做色彩空间转换。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Pixel：用 React 开发终端内像素级图形化应用的开源工具包</title>
+      <link>https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · zenbu-labs 发布开源工具包 Pixel，基于 Rust 渲染引擎与 TypeScript React API，支持 kitty 图形协议实现真像素渲染与内嵌 Chromium WebView，支持 120 fps 像素级渲染。对读者：终端 TUI 与图形化混合场景可评估其渲染能力，但需确认目标终端对 kitty 图形协议的支持度。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>JSAPI 4.0 的 TypeScript 类型包要写进 tsconfig 的 types</title>
+      <link>https://juejin.cn/post/7723152609390477354</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723152609390477354</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章用 TypeScript 7.0.2 与官方类型包 @baidumap/jsapi-v4-types 4.0.6 搭最小项目，记录真实 tsc --noEmit 输出，解释为何装完类型包仍找不到 BM 全局对象——需要在 tsconfig 的 types 字段中显式声明。对读者：接入第三方全局类型包时先检查 types 配置，避免误判为类型包缺陷。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Canvas 与 WebGL 透明合成防白边：预乘 Alpha、羽化溢色与深底验收</title>
+      <link>https://juejin.cn/post/7723081720476729354</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723081720476729354</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章针对画布编辑器、海报合成与 WebGL 展示中透明 PNG 在 Canvas 缩放或贴到深色主题时出现白边的问题，拆解预乘 Alpha、羽化溢色处理与深底验收方法。对读者：把「深色底验收」加入素材与合成流程的检查项，比事后调参更省事。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>团队用上 AI 半年，加班时长没降反升</title>
+      <link>https://juejin.cn/post/7722742431653740570</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7722742431653740570</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 掘金文章通过考勤、需求与代码提交数据对比，展示团队接入 AI 后交付量增长 58%，但加班、评审时长与返工率同步上升，指出效率提升被排期压缩和需求扩张吞噬，需要靠管理分配产能。对读者：引入 AI 工具后应同步调整排期与评审资源，否则效率红利会被需求膨胀吃掉。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>从 Blender 到浏览器：Clipo 首页的纸张、丝带与 3D 实现</title>
+      <link>https://tympanus.net/codrops/2026/12/23/clipo/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/23/clipo/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Codrops · Codrops 拆解 Clipo 首页如何把 Blender 几何节点设计的场景导出为小型 JSON 配方，再在单一共享画布上用 Three.js 重建。对读者：若要做轻量 3D 首页，可借鉴「设计端导出配方、运行时统一画布」的管线以控制体积与性能。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>The Spark：用 WebGPU 计算与 TSL 重建可组合粒子系统</title>
+      <link>https://tympanus.net/codrops/2026/12/22/the-spark/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/22/the-spark/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Codrops · Codrops 介绍如何用 WebGPU compute 与 TSL 重建 The Monolith 的可组合粒子系统，并分享一个完整交互短片对该系统的实际需求。对读者：计划迁移粒子或大规模视觉效果的团队，可参考其 WebGPU 计算管线与 TSL 组织方式。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>AI 聊天点「停止」没反应？AbortController 的三个隐藏坑</title>
+      <link>https://juejin.cn/post/7722000163209150502</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7722000163209150502</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章指出取消上一个请求后新请求停不下来，问题不在 abort 本身，而在 controller 的所有权与 AbortSignal 的一次性语义，并给出可复现代码与自查清单。对读者：实现流式 AI 聊天时，应为每次请求独立创建 controller，并明确取消后的状态清理顺序。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Bun 1.5 将 JavaScript 编译为机器码</title>
+      <link>https://javascriptweekly.com/issues/816</link>
+      <guid isPermaLink="true">https://javascriptweekly.com/issues/816</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：JavaScript Weekly · Bun 1.5 引入提前编译，bun compile 可将 JS/TS 应用编译为原生可执行文件，启动更快、内存更省（预热后的 JIT 在吞吐上仍可能占优）；同时内置类型检查器、linter 与格式化器。对读者：CLI 工具与边缘部署场景可实测 AOT 带来的启动收益。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>datasette-lite 发布为可复用 Web Component</title>
+      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Simon Willison · Simon Willison 发布 datasette-lite npm 包，把基于 Pyodide 与 WebAssembly 的 Datasette Lite 封装为可复用 Web Component，可通过 npm 安装或 CDN 直接加载，并附带配置工具。对读者：想在静态站点内嵌浏览器端数据查询的开发者可直接试用该组件。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>will-change：是救命稻草，还是显存杀手？</title>
+      <link>https://juejin.cn/post/7720962766126989346</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7720962766126989346</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章延续“谁在执行”的合成线程话题，讨论 will-change 的取舍：transform 与 opacity 值得托付给合成线程，其他属性应留在主线程；但滥用 will-change 可能带来显存与层爆炸问题。内容聚焦动画性能与渲染管线。对读者：只在确有动画性能瓶颈的元素上短期使用 will-change，并在动画结束后移除。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>在 Vben Admin v5 中接入 FormMaking 表单设计器</title>
+      <link>https://juejin.cn/post/7720948298131947558</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7720948298131947558</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 教程介绍在 Vben Admin v5 中接入 FormMaking 表单设计器：从依赖、字段包、路由到主题逐步配置，并用 Vben 原生列表、弹窗与标签页打开设计器，实现拖拽配置、保存即得 Schema，且双组件库通用。对读者：若后台需要低代码表单，可参考其路由与主题集成方式，先验证 Schema 与现有表单渲染的兼容性。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>WebKit 为空间照片与全景图引入 &amp;lt;img controls&amp;gt;</title>
+      <link>https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：WebKit Blog · WebKit 博客介绍 visionOS 27 中的 &lt;img controls&gt; 支持，让在网页上展示空间照片与沉浸式全景图变得更容易。对读者：空间媒体正在进入标准 HTML 能力范围，做 visionOS 相关 Web 体验的团队可提前验证兼容性。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>2026 年最受欢迎的 React 链接，附 Node.js 关键安全修复</title>
+      <link>https://react.statuscode.com/issues/502</link>
+      <guid isPermaLink="true">https://react.statuscode.com/issues/502</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：React Status · React Status 年终刊回顾年度最受欢迎链接，并提示：Node 26 用户应升级到 26.15.1，修复存在 DoS 与远程代码执行风险的 JSON.parse 内存损坏漏洞（Node 24 与 22 不受影响）；Next.js 17 将移除 webpack。对读者：运行 Node 26 的团队应立即升级，并提前评估 Next.js 17 的构建链变化。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Safari 27.3 引入线程化动画</title>
+      <link>https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：WebKit Blog · WebKit 博客介绍 Safari 27.3 改变了 CSS Animations、CSS Transitions 与 Web Animations API 的运行方式，引入线程化动画以改善主线程繁忙时的动画表现。这属于 Web 平台层面的性能改进。对读者：做复杂动效的团队可在 Safari 27.3 上复测掉帧场景，并留意跨浏览器行为差异。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Vibe Coding 的“无障碍债”</title>
+      <link>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</link>
+      <guid isPermaLink="true">https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Smashing Magazine · Smashing Magazine 文章指出，vibe coding 加速开发的同时会快速累积无障碍债：AI 工具倾向复现不可访问的设计模式，而自动化测试能发现的问题有限。文章建议把无障碍检查嵌入工作流各阶段。对读者：用 AI 生成界面的团队应把键盘可达性与语义化检查纳入 CI，而非只依赖自动扫描。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Node 的 2026：供应链攻击、AI 角色与 Node 26 新发布节奏</title>
+      <link>https://nodeweekly.com/issues/652</link>
+      <guid isPermaLink="true">https://nodeweekly.com/issues/652</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Node Weekly · Node Weekly 年终回顾指出，2026 年 Node 没有单一决定性事件，但供应链攻击、AI 日益增长的角色、竞争运行时的影响以及 Node 26 与新发布节奏贯穿全年。对读者：维护 Node 服务的团队可借此复盘依赖安全与升级节奏，提前规划 Node 26 迁移。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>2026 前端年度回顾：更少 JavaScript、更多 CSS 与 AI 变量</title>
+      <link>https://frontendfoc.us/issues/771</link>
+      <guid isPermaLink="true">https://frontendfoc.us/issues/771</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Frontend Focus · Frontend Focus 年度回顾指出，2026 年前端的两大主线是 Web 平台持续成熟与 AI 使用增加，整体呈现「更少 JavaScript、更多 CSS」的趋势，同时行业在思考 AI 对前端开发者的意义。对读者：平台能力增强正在替代部分框架与脚本，值得重新审视项目中的 JS 依赖与 CSS 能力边界。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>State of JS 2026：Vite 首次在用量上超过 webpack</title>
+      <link>https://javascriptweekly.com/issues/815</link>
+      <guid isPermaLink="true">https://javascriptweekly.com/issues/815</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：JavaScript Weekly · State of JS 2026 结果显示，Vite 首次在用量上超过 webpack，十年来 webpack 首次不再是使用最多的构建工具；Rolldown 在满意度上领先，开发者自报 AI 生成代码的中位占比从 25% 跃升至 75%。对读者：构建工具选型可重新评估 Vite/Rolldown，同时正视 AI 生成代码占比上升带来的审查压力。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Safari 27.3 的 WebKit 新特性：Temporal、CSS @function 等 87 项</title>
+      <link>https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</link>
+      <guid isPermaLink="true">https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：WebKit Blog · Safari 27.3 今日发布，支持 JavaScript 的 Temporal，CSS 的 @function、if()、attr()、random-item() 与 corner-shape，HTML 的 popover=&quot;hint&quot;、closedby 与 interactive-widget，共 87 项新特性与 435 个 bug 修复。对读者：Temporal 与 CSS 条件函数值得提前做兼容性测试，评估能否在目标用户群中启用。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用 Storybook 与 Chromatic MCP 让编码 Agent 自查 UI</title>
+      <link>https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：Codrops · Codrops 介绍如何借助 Storybook stories、Chromatic 检查与 Chromatic MCP，让编码 Agent 具备检查自身 UI 产出的能力，从而在提交前发现视觉回归问题。对读者：前端团队可尝试把 Chromatic MCP 接入 Agent 工作流，把 UI 验收前移到编码阶段。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>dompdf.js v2.0.9 性能提升：万页矢量 PDF 导出不到 10 秒</title>
+      <link>https://juejin.cn/post/7719040580436918313</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7719040580436918313</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · dompdf.js 作者在压测中生成 10,000 页 A4 账单矢量 PDF（约 17 MB），v2.0.8 导出耗时 39.5 秒，v2.0.9 优化 JS 采集与 Rust/WASM 环节后耗时不到 10 秒，导出流程未改动。对读者：有大批量 PDF 导出需求的前端项目可升级验证，实际耗时仍取决于内容复杂度与 CPU 单核性能。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>CSS-Tricks：厘清 CSS random() 中的「缓存」含义</title>
+      <link>https://css-tricks.com/css-random-cache/</link>
+      <guid isPermaLink="true">https://css-tricks.com/css-random-cache/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks 文章指出，「缓存」在 CSS 随机返回值语境下与缓存样式表是两回事，需要换一套心智模型来理解 random() 的取值行为。对读者：在样式中使用 random() 时，应先确认其取值稳定性假设，避免把随机值误当作可缓存常量。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>基于 Web Component 自研富文本编辑器，摆脱框架绑定</title>
+      <link>https://juejin.cn/post/7718271479658135615</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7718271479658135615</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者在试过多个开源富文本编辑器后，用原生 Web Component 写了 widget-editor。它不绑定任何运行时，Vue、React、Svelte、jQuery 或纯静态页面引入一份 JS 写标签即可运行，无需适配器与框架生命周期处理，也规避了全局样式污染。对读者：多技术栈并存的后台系统可考虑 Web Component 方案，降低编辑器重复接入成本。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>C 在 TIOBE 接近腰斩，但不等于 .NET 退场</title>
+      <link>https://www.cnblogs.com/shanyou/p/23960044</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/shanyou/p/23960044</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：博客园首页 · TIOBE 2026 年 12 月榜单显示 C# 评分降至 2.99%，较上年同期减少 4.27 个百分点。作者张善友指出该指数只衡量公开搜索热度，不代表开发者人数；GitHub 数据显示 C# 在 AI 工作流中渗透偏慢，但 NuGet 周下载量仍在增长。对读者：技术选型时避免用单一榜单下结论，应结合包下载量与招聘需求交叉验证。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>别让动画卡在主线程：用 transform 解锁高性能 Web 动画</title>
+      <link>https://juejin.cn/post/7718001625168674851</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7718001625168674851</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章从「同样位移 200px，top 卡顿而 transform 顺滑」出发，结合渲染流水线 Layout→Paint→Composite 解释原因，并分享无人机航迹回放中飞行图标抖动的真实踩坑。对读者：动画性能问题优先检查是否触发了布局与重绘，能用 transform/opacity 就不要动布局属性。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>用CSS给audio和video做样式：可行边界与技巧</title>
+      <link>https://css-tricks.com/styling-audio-video-css/</link>
+      <guid isPermaLink="true">https://css-tricks.com/styling-audio-video-css/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：CSS-Tricks · CSS-Tricks文章探讨用CSS为audio与video元素做样式。我们习惯用CSS处理图片，但音视频控件的原生影子DOM让定制更棘手，文章梳理了可用的伪元素与限制。对读者：做自定义播放器前先确认目标浏览器的可定制范围，避免为不可控的原生控件写无效样式。</description>
+      <category>前端</category>
+    </item>
+  </channel>
+</rss>

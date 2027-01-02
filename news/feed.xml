@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<rss version="2.0">
+  <channel>
+    <title>Penn Notes · AI 动态</title>
+    <link>https://penn-notes.draftly.cn/news/</link>
+    <description>每日 AI 与前端精选动态 —— Penn Notes</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 06:58:44 GMT</lastBuildDate>
+    <generator>Penn Notes news feed</generator>
+    <item>
+      <title>2027 年新科技法规生效：算法信息流、前沿模型透明度与 AI 聊天机器人受限</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · The Verge 梳理，从加州到纽约的多州新规于 1 月 1 日生效，涉及限制面向儿童的算法社交媒体信息流、要求前沿 AI 模型公司提高透明度、限制 AI 聊天机器人与儿童互动，以及未披露 AI 深度伪造和能源成本等问题。纽约的算法信息流规则将于 1 月 25 日生效。对读者：面向美国用户的产品需尽快核对各州合规清单，尤其是儿童与深度伪造相关条款。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Manifold AI 流形空间获超 3 亿元 A1 轮融资，构建国产「具身 Astra」</title>
+      <link>https://www.qbitai.com/2026/12/520317.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520317.html</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：量子位 · Manifold AI 流形空间宣布完成超 3 亿元 A1 轮融资，新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金等，累计融资超 10 亿元，估值超 10 亿美金。资金将用于物理智能模型的 Scaling，计划 2027 年第一季度发布 PhyCoder 2.0（参数量超 100B）与 PhyCoder 2.0 flash（超 30B），Day0 适配国产芯片。对读者：具身智能基础模型赛道融资仍在加速，可关注其国产芯片适配进展。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>头条 · SpaceX 推出 Grok 5 测试版，首次回复速度提升约六成</title>
+      <link>http://www.geekpark.net/news/376244</link>
+      <guid isPermaLink="true">http://www.geekpark.net/news/376244</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：极客公园 · SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，称其在 Grok Bot 中生成首次回复的速度提高约 60%。Grok 5 主要面向编码和工程场景，覆盖芯片设计、车辆仿真与开放性研究问题；SpaceX 表示其在 SpaceX 和特斯拉的真实工程基准测试中超过其他所有前沿模型，Artificial Analysis 智能指数得分为 60，上一代 Grok 4.7 为 34。对读者：工程团队可关注其真实工程基准表现，但需等待第三方复现后再纳入选型。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Grok 5 在 FrontierRSI 登顶：综合第 3，知识与 AI 研究第 1</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Latent Space · Latent Space 的 AINews 指出，Grok 5 在 FrontierRSI 上拿下第 1，综合排名第 3，在知识工作与 AI 研究两个维度位列第 1，并超过 Gemini 4 Neon。文章同时提出一个值得追问的问题：如果去掉 Claude 拒绝的四个任务，Grok 5 是否仍然胜出。对读者：看榜单时留意任务集是否被筛选，别只看总排名。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Grok 5 与 River-1-Base：两家实验室在年末同日发模型</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Simon Willison · Simon Willison 记录，2026 年最后一天两家实验室同时发布新模型。SpaceX Super Intelligence 宣布 Grok 5，内部基准称其在 SpaceX 与特斯拉真实工程基准上超过所有公开模型；Artificial Analysis 将其与 Gemini 4 Neon 评为持平，略低于 OpenAI 与 Anthropic 最强模型，得分 60 比 SpaceX 上一代最强模型高 25 分。对读者：年末集中发版容易造成评测噪声，建议等一周再对比。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>CMU 提出 Latent Space Programming，MiniMax-H3 在 Physics-IQ 从 39.8% 升至 64.9%</title>
+      <link>https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 卡内基梅隆大学研究人员提出 Latent Space Programming，一种无需训练的方法：由 LLM 编辑冻结生成模型的潜空间。作者报告 MiniMax-H3 在 Physics-IQ Verified 上从 39.8% 提升到 64.9%。对读者：训练无关的潜空间编辑为视频生成模型的能力提升提供了低成本路径，值得复现验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Sabi 发布非接触式 EEG 芯片 Nimbus-1，输入电容 0.5 pF</title>
+      <link>https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · Sabi 公布 Nimbus-1，一款无需凝胶、可隔着头发读取脑信号的非接触式 EEG 芯片，其 0.5 pF 输入电容比 TI 的 ADS1299 低 40 倍。但公司尚未公布人体记录数据。对读者：硬件参数亮眼但缺少人体实测，评估时需等待第三方验证。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>unkernel：编译到 WebAssembly 的真实 Linux 内核</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：Simon Willison · Pooya Parsa（Nitro、H3、UnJS 的维护者）发布 unkernel，自称「编译到 WebAssembly 的真实 Linux 内核」。与 v86 模拟整台计算机不同，unkernel 由以原生 WASM 运行的内核直接处理系统调用，机制更小更快。项目 11 月启动，已吸引大量关注，在浏览器中运行良好。对读者：关注 WASM 与内核边界的团队可跟进其系统调用处理方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>motty：把 SSH、SFTP、VNC/RDP、AI 助手与 MCP 装进一个原生窗口</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：t8y2/motty · motty 是一个 Go 桌面应用，在单个原生窗口中集成 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP，基于 Viva 构建且不使用 webview，也可通过 Docker 在浏览器中运行。对读者：需要统一远程运维与 AI 助手的团队可评估其 MCP 集成方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech：用开源模型构建语音 Agent</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="true">https://github.com/huggingface/speech-to-speech</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：huggingface/speech-to-speech · Hugging Face 开源 speech-to-speech 项目，目标是让开发者用开源模型搭建语音 Agent。对读者：做语音交互产品时可作为自托管基线，先评估延迟与模型组合再决定是否替换商用方案。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Stack Overflow：什么是 MCP server，为什么我要关心</title>
+      <link>https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/</link>
+      <guid isPermaLink="true">https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：Stack Overflow Blog · Stack Overflow 新栏目「No Dumb Questions」首期由生态战略总监 Ben Marconi 讲解 MCP server 的基础概念与意义。对读者：还没接触 MCP 的开发者可用这篇快速建立概念，再决定是否接入现有工具链。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Strands Evals 治理框架优化：提升智能体成功率同时减少 token 用量</title>
+      <link>https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · 亚马逊云科技为 Strands Evals 推出治理框架优化功能，可在 token 预算等约束下自动搜索提示指令、摘要阈值等治理参数的最优组合，提升任务通过率与 token 效率，已在 τ²-bench telecom 等多个基准上验证。对读者：Agent 调参可从手工试错转向约束下的自动搜索。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Honeycomb 从 Lambda 函数迁至托管实例，最高降本 56%</title>
+      <link>https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · 可观测性供应商 Honeycomb 发布案例报告，将其大部分查询计算从 AWS Lambda 函数迁移至运行在客户自有 EC2 上的 Lambda 托管实例，实现最高 56% 成本降低。迁移动因包括 Lambda 并发限制引发的 429 错误，以及 Graviton 实例代际成本差距扩大。对读者：高并发无服务器负载可评估托管实例作为降本与限流替代方案。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Claude Code 创始人用 AI 治理祖传代码：未达拦截目标但发现线上隐患</title>
+      <link>https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Claude Code 作者提出用 AI 分析历史提交以构建低成本静态检查机制，目标拦截 90% 复发 Bug。在 Actual Budget 项目实测中虽未达拦截目标，但意外发现多个未报告的线上隐患。对读者：AI 驱动的 Bug 模式回溯可作为防御性检查的补充，但泛化能力有限，人工验证仍不可替代。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Jira 创始人亲测无人软件工厂：烧掉十万美元 Token 却全盘搞砸</title>
+      <link>https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · InfoQ 报道，AI 编程普及率已达近 70%，但盲目扩大 Agent 使用规模引发成本失控与交付瓶颈。Atlassian CEO 基于实测指出，微小错误在高频迭代中会指数级放大，导致整批产出失效，CI 等待时间反成新瓶颈。对读者：Agent 需经严格小规模验证再推广，高代码采纳率不等于高交付效率。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Chrome 157 默认启用 HTML-in-Canvas，Canvas 获得 HTML 交互能力</title>
+      <link>https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Chrome 157 正式推出 HTML-in-Canvas API，让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景，并保留无障碍、文本选择、查找、翻译等原生 Web 能力，支持 content=&quot;drawable&quot; 声明。同时该能力也带来新的隐私争议。对读者：做富交互可视化前先评估隐私与兼容性，别把关键交互只押在这一新 API 上。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Ladybird 放出 Windows 版：JS 引擎由 Claude Code 两周翻成 2.5 万行 Rust</title>
+      <link>https://juejin.cn/post/7725413599820709898</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725413599820709898</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 12 月 30 日 Ladybird 发布 Windows 版 2026.53.0，次日推送 2026.53.1。该浏览器不 fork Chromium、Gecko 或 WebKit，引擎从零编写；其 JS 引擎由 Claude Code 在两周内翻成 2.5 万行 Rust，0 回归。GitHub 上已有 73,411 星、963 个未关 issue，仓库语言标签已变为 Rust。对读者：可装来体验，但暂不宜作为主力浏览器。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>长任务：主线程上的 50ms 天花板</title>
+      <link>https://juejin.cn/post/7725377078680027155</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725377078680027155</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · W3C 规范定义，主线程上执行超过 50 毫秒的任务即为长任务。文章解释 60fps 下每帧只有 16.67ms，还要留给样式计算、布局、绘制与用户输入响应，一个 50ms 任务等于吃掉 3 帧预算。对读者：用 Long Tasks API 监控线上长任务，把重计算拆到 Worker 或分片调度。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>百万行日志别用 readFileSync 硬读：Node.js 流式分块 + Worker 池实测</title>
+      <link>https://juejin.cn/post/7725323486566547492</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725323486566547492</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者用 Node v22.23.4 在 10 核 macOS 上做对照：100 万行、124 MiB 日志用 readFileSync 加 split 的基线峰值常驻内存约 534 MB、耗时约 0.45 秒；改用流式分块加 Worker 池后耗时约为原来的 1/3，峰值内存降 44%。对读者：日志处理类脚本优先用流式读取与 Worker 池，别等内存先于 CPU 撑不住。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>传 SpaceX 用 Claude 输出训练 Grok，马斯克炮轰《纽约时报》</title>
+      <link>http://www.geekpark.net/news/376183</link>
+      <guid isPermaLink="true">http://www.geekpark.net/news/376183</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：极客公园 · 《纽约时报》报道称 SpaceX 工程师曾用 Anthropic 模型训练 Grok：原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，最终在约 10 万个后停止，Anthropic 服务条款禁止此类「蒸馏」。马斯克称 Grok 使用约 130 万亿个词元训练，少量 Claude 样例无关紧要，并称已恢复访问、特斯拉上周与 Anthropic 签署长期使用协议。对读者：模型输出用于训练竞品的合规边界正在收紧，企业应提前梳理供应商条款。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>OpenAI 让 Codex 直接在 iPhone 上构建并预览 App</title>
+      <link>http://www.geekpark.net/news/376182</link>
+      <guid isPermaLink="true">http://www.geekpark.net/news/376182</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[产品] · 来源：极客公园 · 12 月 29 日 OpenAI Developers 放出新功能：在手机或电脑上用文字描述想做的应用，ChatGPT 里的 Codex 接手写代码，聊天窗口旁直接给出实时预览，可边聊边改，无需先配置 Xcode。消息发出 9 小时后查看次数约 270 万、约 1 万人收藏。对读者：移动端原型验证的成本被大幅压缩，但 iOS 侧载与分发限制仍是这类「一句话生成 App」落地的真正瓶颈。</description>
+      <category>产品</category>
+    </item>
+    <item>
+      <title>Qwen Image 3.5 与 Audio 4 发布，但 Qwen 不再开源</title>
+      <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：Latent Space · Latent Space 的 AI 新闻梳理指出，阿里一次性推出图像模型 Qwen Image 3.5（位列第三）与语音模型 Qwen Audio 4（TTS 第一），但新一代模型「不再开源」。这与 Qwen 此前以开源建立生态的路线形成明显转折。对读者：依赖 Qwen 开源权重做本地部署或微调的团队，需要重新评估后续版本的许可与可得性。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 三款托管语音模型上线：Live 每分钟 0.039 美元</title>
+      <link>https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[模型] · 来源：MarkTechPost · 阿里 Qwen 发布 Qwen-Audio-4 系列三款托管语音模型：Live 支持全双工对话，按活跃分钟计费 0.039 美元；ASR 覆盖 153 种语言；TTS 覆盖 138 种语言，并支持声音与风格分离控制。对读者：全双工实时语音的按分钟计价方式便于估算客服、陪伴类场景的单位成本，可先做小流量压测再决定是否替换现有方案。</description>
+      <category>模型</category>
+    </item>
+    <item>
+      <title>Google Cloud 开源 SpannerCG：给编码 Agent 用的代码图</title>
+      <link>https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：MarkTechPost · Google Cloud 开源 SpannerCG，一个供 AI 编码 Agent 通过 MCP 查询的代码图，用以替代逐文件搜索。Google 声称可减少最多 50% 的 token 消耗，但外部测试结果不一。对读者：MCP 接入成本低，建议在自己的仓库上实测 token 节省与召回质量，再决定是否替换现有检索方式。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>hatchet：面向后台任务、AI Agent 与持久化工作流的编排引擎</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：hatchet-dev/hatchet · hatchet 是一个开源编排引擎，覆盖后台任务、AI Agent 与持久化工作流三类场景。对读者：若自建 Agent 需要可靠的重试、调度与状态持久化，可把它列入与 Temporal 等方案的对比清单。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>字节开源 deer-flow：长时程 SuperAgent harness</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <guid isPermaLink="true">https://github.com/bytedance/deer-flow</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开源] · 来源：bytedance/deer-flow · bytedance/deer-flow 是一个开源的长时程 SuperAgent harness，具备沙箱、记忆、工具、技能、子智能体与消息网关，可处理耗时从数分钟到数小时的不同层级任务，覆盖研究、编码与创作。对读者：需要长时程自主任务编排的团队可直接参考其子智能体与沙箱设计，避免从零搭轮子。</description>
+      <category>开源</category>
+    </item>
+    <item>
+      <title>Anthropic 用基于结果的策略做代码审核，回滚数量减少三分之二</title>
+      <link>https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · Anthropic 工程团队重新设计代码审核工作流：此前 Claude Code CLI 及 Claude 网页版、桌面版、移动版的拉取请求量约每 45 天翻一番，6 个月内周合并量增 12 倍，人工审核成为瓶颈。团队设计确定性策略引擎 Claude Approvals 替代碎片化流程，最终将回滚数量减少三分之二。对读者：当 AI 让 PR 量指数增长时，把审核规则前置为确定性策略比堆人力更可持续。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>15 款 Agent Harness 横评：同一模型，账单可差 4 倍</title>
+      <link>https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</link>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：MarkTechPost · MarkTechPost 对 15 款 agent harness 按「每个已解决任务的成本」、权限、模型选择、许可证与提示词体积排名，结论是同一模型下不同 harness 的成本可相差 4 倍，Codex CLI 位列第一。对读者：选型时别只看模型，harness 的提示词开销与权限设计直接决定单位任务成本，值得纳入评测清单。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Senpex 在 Amazon Bedrock AgentCore 上搭物流 MCP Server</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · 北美最后一公里配送平台 Senpex 基于 Amazon Bedrock AgentCore 构建自助式物流 Agent：调度员用自然语言查询实时运营数据，常在 60 秒内返回，司机绩效报告自动生成。案例由 New Math Data 完成 MCP Server 搭建。对读者：这是 MCP + 托管 Agent 平台落地业务查询的完整样本，可参考其数据接入与权限划分。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>SageMaker 推理推荐上 HyperPod：按真实流量给出可部署清单</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：AWS Machine Learning · Amazon SageMaker AI 的生成式 AI 推理推荐功能现可在 SageMaker HyperPod 集群上运行：推荐任务会在集群中新增一个节点，用你自己的流量对候选服务配置做基准测试，并为每个配置返回排序后的、可直接部署的 Kubernetes manifest。对读者：推理调优从「拍脑袋选配置」转向按真实流量实测，适合在成本敏感的大模型服务上线前跑一轮。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>groundcover 推出 Investigations：值班工程师与 AI 代理协同排障</title>
+      <link>https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[开发者工具] · 来源：InfoQ 中文 · groundcover 于 11 月 19 日发布 Investigations，这是一个供值班工程师与 AI 代理一起处理生产故障的协作空间：以假设树驱动遥测查询，并由 LLM 协调员审查结论有效性。对读者：把 AI 代理放进 on-call 流程的关键是让结论可被审查，这套假设树结构值得借鉴。</description>
+      <category>开发者工具</category>
+    </item>
+    <item>
+      <title>Storybook 11 发布：把 AI 编码智能体当一等用户</title>
+      <link>https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：InfoQ 中文 · Chromatic 发布 Storybook 11，定位为人类与 AI 编码智能体共用的 UI 工作台，把智能体列为一等用户。新增四大官方工作流技能、无界面 CLI 与 CSF 4 Factory API，并支持多框架的智能体就绪文档生成。对读者：组件库团队可借无界面 CLI 把 Storybook 接入 CI 与 Agent 工作流，让 AI 改 UI 时有可验证的基线。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>backdrop-filter 为什么卡：毛玻璃的渲染成本与优化实测</title>
+      <link>https://juejin.cn/post/7725063359649677347</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725063359649677347</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章从现代 UI 标配的毛玻璃效果切入：CSS 里一行 backdrop-filter: blur(12px) 写起来毫无负担，但实际渲染成本不低。作者结合实测拆解了模糊层的合成开销与优化手段。对读者：导航栏、弹窗遮罩等大面积模糊区域应做性能预算，低端设备上考虑降级为半透明纯色。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>Chrome 扩展直连桌面端与 PS：MV3 跨进程桥接与安全边界</title>
+      <link>https://juejin.cn/post/7725285847298686976</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725285847298686976</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 文章以设计师效率工具为例，讲 Chrome 扩展如何把浏览器里的高清参考图一键送进本机 Photoshop 或桌面设计客户端画板，涉及 MV3 下的跨进程桥接、二进制直传与安全边界设计。对读者：MV3 的 Service Worker 生命周期与本地通信限制是主要坑点，做类似桥接前应先定好权限与校验边界。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>一个人维护 50 多个投稿系统适配：978 条回归测试的活法</title>
+      <link>https://juejin.cn/post/7725268026102317082</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7725268026102317082</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[前端] · 来源：掘金前端 · 作者维护一个盯投稿状态的浏览器扩展，需适配 50 多个投稿系统。文中记录如何用 node --test、mock fetch、linkedom 与离线浏览器回归攒下 978 条测试，做到改一个平台不连累其他平台。对读者：多站点适配类扩展的核心资产是回归测试而非适配代码本身，值得照搬这套分层测试结构。</description>
+      <category>前端</category>
+    </item>
+    <item>
+      <title>头条 · 谷歌 Gemini 4 代码泄露事件由 FBI 介入调查</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：The Verge AI · 据 The Verge 报道，FBI 正在调查针对谷歌的网络攻击，黑客从两个新发布的 Gemini AI 模型（Gemini 4 Hydrogen 与 Carbon）中窃取了代码。谷歌正配合调查，但被窃内容范围尚未确认；由于官方信息模糊，社交平台上已出现模型权重可能被窃的猜测。对读者：若你的团队使用 Gemini 系列，应关注官方后续披露，并评估测试环境与生产环境的隔离策略。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>攻击者从谷歌测试环境复制 Gemini 4 代码，VentureBeat 给出三项安全检查</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：VentureBeat AI · VentureBeat 报道称，一名攻击者从谷歌测试环境中复制了 Gemini 4 代码，并据此整理出三项面向企业自身环境的安全检查建议。该报道与 FBI 介入调查的 Gemini 代码泄露事件相互印证，强调测试环境同样可能成为攻击入口。对读者：可对照这三项检查审视自家测试/预发环境的访问控制与凭据管理。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Helen Toner 评谷歌泄露公告：若权重未被窃应立刻澄清</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：Simon Willison · Simon Willison 引述 Helen Toner 对谷歌 Gemini 泄露公告的评论：如果模型权重没有被窃，谷歌应立即明确说明；当前公告的措辞反而让人以为权重可能已被拿走，而这将是领先 AI 公司首次发生此类事件。对读者：在官方澄清前，对“权重是否泄露”保持审慎判断，不要基于猜测做过度反应。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>英伟达 2023 年以来最大手笔的初创投资：从 AI 实验室到机器人</title>
+      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 梳理称，英伟达近年来已投资超过 100 家 AI 初创公司，覆盖 AI 实验室、机器人等方向，并列出其最大几笔投资。这反映出芯片巨头正通过资本布局巩固生态。对读者：关注英伟达投资版图，可作为判断哪些 AI 基础设施与机器人赛道被看好的参考。</description>
+      <category>业界</category>
+    </item>
+    <item>
+      <title>Meta 对外讲 AI 好故事，AI 负责人私下说法不同</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>[业界] · 来源：TechCrunch AI · TechCrunch 报道称，Meta 对外一直描绘乐观的 AI 叙事，但其首席 AI 官 Alexandr Wang 在私下场合的表述与此不同。报道以“如果你以为还有什么是私密的，问问 Alexandr Wang”作引，指向其私下言论被曝光。对读者：评估大厂 AI 战略时，留意公开叙事与内部判断之间的落差。</description>
+      <category>业界</category>
+    </item>
+  </channel>
+</rss>
